@@ -1,40 +1,42 @@
-# radar empleos
+# radar
 
-Buscador de empleo que lee las ofertas directo de las empresas, con foco en Latinoamérica.
-En vivo: **https://jobs.chaskilabs.com**
+A job search engine that reads openings straight from employers' own career sites, focused on Latin America.
+Live at **https://jobs.chaskilabs.com** (the site itself is in Spanish).
 
-*A job search engine that reads openings straight from employers' own career sites, focused on Latin America. Source available for review only; see [LICENSE](LICENSE).*
+Source available for review only. This is not open source; see [LICENSE](LICENSE).
 
-## Qué hace
+## What it does
 
-- **Lee ofertas en la fuente.** Más de 15 plataformas de postulación (Greenhouse, Lever, Ashby, Workable, Workday, Personio, Teamtailor, Recruitee, Oracle HCM, SAP SuccessFactors y otras) y cualquier bolsa de trabajo propia que publique datos estándar `schema.org/JobPosting` (JSON-LD o microdata).
-- **Respeta a las fuentes.** Lee `robots.txt` en cada consulta, va despacio por servidor y no usa portales cuyos términos lo prohíben. De cada oferta muestra un resumen corto y el enlace a la postulación oficial.
-- **Mantiene la lista limpia.** Cierra ofertas que desaparecen, marca anuncios fantasma (republicados o abiertos por meses), detecta señales de estafa y excluye agencias que duplican avisos.
-- **Clasifica sin IA.** Habilidades (taxonomía ESCO más términos propios), área y especialidad (17 áreas con áreas relacionadas) y nivel del puesto (de prácticas a dirección), con reglas en español, inglés y portugués. Cada clasificador tiene un conjunto de evaluación etiquetado a ciegas en `engine/tests/*_eval`.
-- **"Ofertas para ti".** Sueltas tu CV y ves las ofertas que encajan, con el porqué. El CV se lee **en el navegador** (PDF con orden por columnas, DOCX, DOC, ODT, RTF, HTML, texto y fotos o escaneos con OCR) y nunca se envía al servidor: solo viaja un perfil anónimo de etiquetas.
-- **Sin recargas.** Filtros por país, modalidad, fecha, área y nivel que actualizan la lista en el lugar.
+- **Reads jobs at the source.** More than 15 applicant tracking platforms (Greenhouse, Lever, Ashby, Workable, Workday, Personio, Teamtailor, Recruitee, Oracle HCM, SAP SuccessFactors and others), plus any company career site that publishes standard `schema.org/JobPosting` data (JSON-LD or microdata).
+- **Respects its sources.** Checks `robots.txt` on every run, paces requests per host, and never uses portals whose terms forbid it. Each listing shows a short summary and links to the official application page.
+- **Keeps the list clean.** Closes listings that disappear, flags ghost postings (reposted or open for months), detects scam signals and excludes agencies that flood duplicate ads.
+- **Classifies without AI.** Skills (ESCO taxonomy plus curated terms), functional area and specialty (17 areas with a related-area map) and job level (internship to executive), with rules for Spanish, English and Portuguese. Each classifier has a blind-labeled evaluation set under `engine/tests/*_eval`.
+- **CV matching ("Ofertas para ti").** Drop a CV and see the openings that fit, with the reasons. The CV is parsed **in the browser** (column-aware PDF, DOCX, DOC, ODT, RTF, HTML, plain text, and photos or scans via OCR) and is never sent to the server: only an anonymous profile of taxonomy ids is.
+- **No page reloads.** Country, workplace, date, area and level filters update the list in place.
 
-## Arquitectura
+## Architecture
 
-Python 3 con solo la librería estándar, SQLite en modo WAL, sin frameworks.
+Python 3 standard library only, SQLite in WAL mode, no frameworks.
 
 ```
-engine/   rastreo, fuentes, calidad, habilidades, áreas y niveles (pasadas incrementales con tiempo límite)
-web/      servidor http.server, índice en memoria con caché en disco, páginas y JS sin dependencias
-deploy/   unidades systemd (web, rastreo cada 15 min, respaldo diario) y empaquetado
+engine/   crawling, sources, quality, skills, areas and levels (incremental, time-boxed passes)
+web/      http.server app, in-memory index with an on-disk cache, server-rendered pages, dependency-free JS
+deploy/   systemd units (web, crawl every 15 min, daily backup) and packaging
 ```
 
-## Pruebas
+See [engine/README.md](engine/README.md) for sources, crawl rules and the data model.
+
+## Tests
 
 ```
 cd engine && python -m pytest -q tests
 cd web && python -m pytest -q tests
 ```
 
-Las pinturas de dominio público del diseño no están en el repositorio (`python web/tools/atlas_download.py`); sin ellas, las pruebas que las usan se omiten.
+The public-domain paintings used by the design are not in the repository (`python web/tools/atlas_download.py`); without them, the tests that need them are skipped.
 
-## Licencia
+## License
 
-Código visible solo para lectura y evaluación. No se permite usarlo, copiarlo, modificarlo ni redistribuirlo sin permiso escrito de Chaski Labs. Los componentes de terceros conservan sus licencias. Detalle en [LICENSE](LICENSE).
+Viewing and evaluation only. Using, copying, modifying or redistributing this code requires written permission from Chaski Labs. Third-party components keep their own licenses. Details in [LICENSE](LICENSE).
 
-Contacto: hello@chaskilabs.com
+Contact: hello@chaskilabs.com

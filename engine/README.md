@@ -1,331 +1,330 @@
-# Motor de datos de empleo (v0, local)
+# Job data engine (v0, local)
 
-Junta ofertas publicas de los ATS de las empresas, las normaliza y clasifica quien puede postular (pais o region), guardando la cita exacta de la oferta que lo justifica.
+Collects public job postings from company ATSs, normalizes them and classifies who can apply (country or region), storing the exact quote from the posting that justifies it.
 
-Fuentes: Ashby, Greenhouse, Lever, Workable, Workday, Personio, Teamtailor, Recruitee, JazzHR, JOIN, Pinpoint, Solides (Brasil), BambooHR, HiringRoom (Argentina) y Oracle HCM Candidate Experience (`oracle_ce`, Interbank). BambooHR y HiringRoom son `link_only`. Dover solo como censo (ver abajo). SmartRecruiters no se usa: su API tiene `Disallow: /` para bots genericos.
+Sources: Ashby, Greenhouse, Lever, Workable, Workday, Personio, Teamtailor, Recruitee, JazzHR, JOIN, Pinpoint, Solides (Brazil), BambooHR, HiringRoom (Argentina) and Oracle HCM Candidate Experience (`oracle_ce`, Interbank). BambooHR and HiringRoom are `link_only`. Dover only as a census (see below). SmartRecruiters is not used: its API has `Disallow: /` for generic bots.
 
-- Python 3, solo libreria estandar (`urllib`, `json`, `sqlite3`, `html.parser`, `xml.etree`). Pensado para portarlo despues a un Cloudflare Worker.
-- Memoria baja: un board a la vez por hilo (un hilo por ATS en `--due`), una transaccion por board, Lever paginado de a 100, Workday de a 20, sitemaps leidos en streaming (64 KB por bloque; el feed 0 de JazzHR pesa 19 MB y nunca se carga entero).
-- Cortesia: maximo 1 request por segundo por host, User-Agent `JobRadarResearch/0.1` sin datos personales, respeta robots.txt (con comodines `*` y `$`, y `Crawl-delay`) en cada corrida.
-- El texto de las ofertas es dato no confiable: solo se le aplican regex fijas y se copian citas. Nunca se ejecuta ni se sigue nada de lo que diga. Los XML se parsean sin DTD: un feed con `<!DOCTYPE` o `<!ENTITY` se rechaza.
+- Python 3, standard library only (`urllib`, `json`, `sqlite3`, `html.parser`, `xml.etree`). Designed to be ported later to a Cloudflare Worker.
+- Low memory: one board at a time per thread (one thread per ATS in `--due`), one transaction per board, Lever paginated by 100, Workday by 20, sitemaps read as a stream (64 KB per block; JazzHR feed 0 weighs 19 MB and is never loaded whole).
+- Politeness: at most 1 request per second per host, User-Agent `JobRadarResearch/0.1` with no personal data, respects robots.txt (with `*` and `$` wildcards, and `Crawl-delay`) on every run.
+- Posting text is untrusted data: only fixed regexes are applied to it and quotes are copied. Nothing it says is ever executed or followed. XML is parsed without DTD: a feed with `<!DOCTYPE` or `<!ENTITY` is rejected.
 
-## Archivos
+## Files
 
-| Archivo | Que hace |
+| File | What it does |
 |---|---|
-| `sources/workable_feed.py` | Feed XML global de Workable (`www.workable.com/boards/workable.xml`): todas las ofertas publicadas por clientes de Workable. Se lee en streaming (gzip + `iterparse`, un `<job>` a la vez), como mucho una vez por hora |
-| `sources/ashby.py`, `greenhouse.py`, `lever.py`, `workable.py` | `fetch(slug)` devuelve las ofertas crudas, `normalize(raw, slug)` devuelve un Job, `probe(slug, client)` confirma si el board existe |
-| `sources/workday.py` | `POST /wday/cxs/{tenant}/{site}/jobs` (20 por pagina) + detalle por oferta. slug `tenant.wdN/site` |
-| `sources/personio.py` | Feed XML `https://{slug}.jobs.personio.de/xml` |
+| `sources/workable_feed.py` | Workable global XML feed (`www.workable.com/boards/workable.xml`): every posting published by Workable customers. Read as a stream (gzip + `iterparse`, one `<job>` at a time), at most once per hour |
+| `sources/ashby.py`, `greenhouse.py`, `lever.py`, `workable.py` | `fetch(slug)` returns the raw postings, `normalize(raw, slug)` returns a Job, `probe(slug, client)` confirms whether the board exists |
+| `sources/workday.py` | `POST /wday/cxs/{tenant}/{site}/jobs` (20 per page) + detail per posting. slug `tenant.wdN/site` |
+| `sources/personio.py` | XML feed `https://{slug}.jobs.personio.de/xml` |
 | `sources/teamtailor.py` | RSS `https://{slug}.teamtailor.com/jobs.rss` |
 | `sources/recruitee.py` | `https://{slug}.recruitee.com/api/offers/` |
-| `sources/jazzhr.py` | Empresas desde el sitemap publico de JazzHR; listado `{slug}.applytojob.com/apply` + JSON-LD de cada oferta |
-| `sources/join.py` | Empresas desde `join.com/companies/sitemap.xml`; datos embebidos en la pagina de la empresa y de cada oferta |
-| `sources/dover.py` | Censo desde el sitemap de Dover (empresas y cantidad de ofertas). No guarda ofertas |
-| `sources/pinpoint.py` | `https://{slug}.pinpointhq.com/postings.json` (documentado por Pinpoint): todo el board en un request, con descripcion, `workplace_type` y compensacion |
-| `sources/oracle_ce.py` | Oracle HCM Candidate Experience: el JSON que llama el propio sitio (`recruitingCEJobRequisitions`, paginas de 25) + detalle por oferta (`recruitingCEJobRequisitionDetails`) solo para ofertas nuevas o con campos de lista cambiados (cache en `site_pages`, tope `--oracle-details` por corrida). Board `oracle_ce:{host}/{site}`, nombre con `--board ... --name`. 2 s entre requests, solo hosts `*.oraclecloud.com`. Evidencia de terminos en `policy.py` |
-| `sources/solides.py` | Solides (Brasil): `apigw.solides.com.br/jobs/v3/companies/{slug}/vacancies?take=25&page=N` (lo que lee la pagina de empleo de la empresa); oferta publica en `{slug}.vagas.solides.com.br/vaga/{id}` |
-| `sources/bamboohr.py` | `https://{slug}.bamboohr.com/careers/list` + `/careers/{id}/detail` (hasta 60 detalles por board, siempre los primeros). `link_only` |
-| `sources/hiringroom.py` | HiringRoom (Argentina): HTML de `{slug}.hiringroom.com/jobs` (20 por pagina; las siguientes con el mismo POST que hace la pagina) + detalle para la descripcion (solo para clasificar). `link_only` |
-| `agency_report.py` | Reporte (no excluye nada): boards con lenguaje de agencia ("our client is", "for one of our clients", "nuestro cliente", "nosso cliente", "on behalf of a client") o titulos repetidos. Solo lectura |
-| `sources/sitemap.py`, `jsonld.py` | Lector de sitemaps en streaming y lector de `JobPosting` schema.org |
-| `sources/common.py` | Arma el Job comun, llama al clasificador; `Batch` (lista con `complete`) y `safe_xml` |
-| `classify.py` | Elegibilidad por reglas: strings de ubicacion + titulo + descripcion; `eligible_for(job, pais)` para consultas |
-| `geo.py` | Diccionario de paises (ISO-2), regiones, estados de EE.UU., provincias de Canada y ciudades |
-| `policy.py` | `SOURCE_POLICY`: por fuente, modo de distribucion (`full` o `link_only`), etiqueta, atribucion, rate limit, precision de fecha y `ai_train` |
-| `net.py` | Cliente HTTP con rate limit por host, robots.txt, `Content-Signal` y reintentos |
-| `db.py` | Esquema SQLite (`jobs`, `job_sources`, `companies`, `crawl_runs`, `feeds`, vista `jobs_v`), upsert con dedupe y migracion, barrido de ofertas viejas, exclusiones; `python db.py slim` |
-| `companies.py` | Descubre empresas desde la lista de YC y adivina el slug (Ashby, Greenhouse, Lever, Personio, Teamtailor, Recruitee); semillas de Workday |
-| `crawl.py` | CLI: descubrir, bajar boards, upsert, cerrar ofertas que ya no estan. `--due`: corrida programada en paralelo (un hilo por host de ATS) por niveles; reglas de cierre; registro en `crawl_runs` |
-| `discover.py` | Descubrimiento a escala: lee el indice de URLs de Common Crawl (archivos crudos en data.commoncrawl.org), saca el slug de cada board de Greenhouse, Lever, Ashby, Workable, Recruitee, Teamtailor, Personio y Workday, lo guarda en `discovery_candidates` y lo confirma con un GET por board (y lo baja si existe) |
-| `reclassify.py` | Reclasifica sin red las filas ya guardadas (ubicacion, titulo, descripcion) y repara mojibake; `--dry-run` solo reporta. Copia la base a `data/jobs.pre-reclassify-<hora>.db` antes de escribir |
-| `display_names.py` | Nombre visible de la empresa: marca de cada tenant de Workday (`WORKDAY_NAMES`, verificada), nombre real si existe (YC, board, JSON-LD), y si no el slug legible ("acme-labs" a "Acme Labs"). Lo usa `build_job` en cada bajada |
-| `names.py` | Corrige `company_name` (y la parte empresa de `dedupe_key`) de las ofertas ya guardadas; idempotente. `--fetch-names N` lee antes el nombre de boards Ashby/Lever sin nombre. Copia la base a `data/jobs.pre-names-<hora>.db` antes de escribir |
-| `stats.py` | Conteos por fuente, modalidad, alcance, paises, regiones, precision de fecha, frescura, fallas y `needs_review` |
+| `sources/jazzhr.py` | Companies from the public JazzHR sitemap; listing `{slug}.applytojob.com/apply` + JSON-LD of each posting |
+| `sources/join.py` | Companies from `join.com/companies/sitemap.xml`; data embedded in the company page and in each posting page |
+| `sources/dover.py` | Census from the Dover sitemap (companies and number of postings). Does not store postings |
+| `sources/pinpoint.py` | `https://{slug}.pinpointhq.com/postings.json` (documented by Pinpoint): the whole board in one request, with description, `workplace_type` and compensation |
+| `sources/oracle_ce.py` | Oracle HCM Candidate Experience: the JSON the site itself calls (`recruitingCEJobRequisitions`, pages of 25) + detail per posting (`recruitingCEJobRequisitionDetails`) only for new postings or postings whose list fields changed (cache in `site_pages`, cap `--oracle-details` per run). Board `oracle_ce:{host}/{site}`, name with `--board ... --name`. 2 s between requests, only `*.oraclecloud.com` hosts. Terms evidence in `policy.py` |
+| `sources/solides.py` | Solides (Brazil): `apigw.solides.com.br/jobs/v3/companies/{slug}/vacancies?take=25&page=N` (what the company's careers page reads); public posting at `{slug}.vagas.solides.com.br/vaga/{id}` |
+| `sources/bamboohr.py` | `https://{slug}.bamboohr.com/careers/list` + `/careers/{id}/detail` (up to 60 details per board, always the first ones). `link_only` |
+| `sources/hiringroom.py` | HiringRoom (Argentina): HTML of `{slug}.hiringroom.com/jobs` (20 per page; the following pages with the same POST the page makes) + detail for the description (only for classification). `link_only` |
+| `agency_report.py` | Report (excludes nothing): boards with agency language ("our client is", "for one of our clients", "nuestro cliente", "nosso cliente", "on behalf of a client") or repeated titles. Read only |
+| `sources/sitemap.py`, `jsonld.py` | Streaming sitemap reader and schema.org `JobPosting` reader |
+| `sources/common.py` | Builds the common Job, calls the classifier; `Batch` (list with `complete`) and `safe_xml` |
+| `classify.py` | Rule-based eligibility: location strings + title + description; `eligible_for(job, pais)` for queries |
+| `geo.py` | Dictionary of countries (ISO-2), regions, US states, Canadian provinces and cities |
+| `policy.py` | `SOURCE_POLICY`: per source, distribution mode (`full` or `link_only`), label, attribution, rate limit, date precision and `ai_train` |
+| `net.py` | HTTP client with per-host rate limit, robots.txt, `Content-Signal` and retries |
+| `db.py` | SQLite schema (`jobs`, `job_sources`, `companies`, `crawl_runs`, `feeds`, view `jobs_v`), upsert with dedupe and migration, sweep of old postings, exclusions; `python db.py slim` |
+| `companies.py` | Discovers companies from the YC list and guesses the slug (Ashby, Greenhouse, Lever, Personio, Teamtailor, Recruitee); Workday seeds |
+| `crawl.py` | CLI: discover, fetch boards, upsert, close postings that are gone. `--due`: scheduled parallel run (one thread per ATS host) by tiers; closing rules; record in `crawl_runs` |
+| `discover.py` | Discovery at scale: reads the Common Crawl URL index (raw files on data.commoncrawl.org), extracts the slug of each Greenhouse, Lever, Ashby, Workable, Recruitee, Teamtailor, Personio and Workday board, stores it in `discovery_candidates` and confirms it with one GET per board (and fetches it if it exists) |
+| `reclassify.py` | Reclassifies already stored rows without network (location, title, description) and repairs mojibake; `--dry-run` only reports. Copies the database to `data/jobs.pre-reclassify-<hora>.db` before writing |
+| `display_names.py` | Display name of the company: brand of each Workday tenant (`WORKDAY_NAMES`, verified), real name if it exists (YC, board, JSON-LD), otherwise the readable slug ("acme-labs" to "Acme Labs"). Used by `build_job` on every fetch |
+| `names.py` | Fixes `company_name` (and the company part of `dedupe_key`) of already stored postings; idempotent. `--fetch-names N` first reads the name of Ashby/Lever boards that have none. Copies the database to `data/jobs.pre-names-<hora>.db` before writing |
+| `stats.py` | Counts by source, work mode, scope, countries, regions, date precision, freshness, failures and `needs_review` |
 
-## Uso
+## Usage
 
-Todo se corre desde esta carpeta (`radar/engine`). La base por defecto es `data/jobs.db`. Se pueden correr varios `crawl.py` a la vez sobre la misma base si cada uno ataca hosts distintos (WAL + `busy_timeout`).
+Everything is run from this folder (`radar/engine`). The default database is `data/jobs.db`. Several `crawl.py` can run at once on the same database if each one hits different hosts (WAL + `busy_timeout`).
 
 ```
-python -m pytest -q tests                             # tests sin red (fixtures en tests/fixtures)
-python crawl.py --due --max-minutes 12                # corrida programada (la que corre el timer cada 15 min)
-python crawl.py --feed workable                       # feed de Workable ahora (nunca dos veces en una hora)
-python crawl.py --exclude lever:x --reason "agregador: ..."   # excluir un board con su evidencia
-python db.py slim --db data/jobs.db                   # copia reducida en data/jobs.slim.db (el original no se toca)
-python crawl.py --discover 150                        # 150 empresas YC nuevas en Ashby/Greenhouse/Lever
+python -m pytest -q tests                             # tests without network (fixtures in tests/fixtures)
+python crawl.py --due --max-minutes 12                # scheduled run (the one the timer runs every 15 min)
+python crawl.py --feed workable                       # Workable feed now (never twice within an hour)
+python crawl.py --exclude lever:x --reason "agregador: ..."   # exclude a board with its evidence
+python db.py slim --db data/jobs.db                   # reduced copy in data/jobs.slim.db (the original is untouched)
+python crawl.py --discover 150                        # 150 new YC companies on Ashby/Greenhouse/Lever
 python crawl.py --discover 150 --ats personio,teamtailor,recruitee --europe-first
-python crawl.py --workday-seeds 30 --details 15       # sitios Workday de companies.WORKDAY_SEEDS
+python crawl.py --workday-seeds 30 --details 15       # Workday sites from companies.WORKDAY_SEEDS
 python crawl.py --jazzhr 80 --jazzhr-feed 3 --details 10
 python crawl.py --join 150 --details 5
-python crawl.py --dover-census                        # solo cuenta empresas y ofertas de Dover
-python crawl.py --recrawl --only ashby,greenhouse     # vuelve a bajar boards ya encontrados
+python crawl.py --dover-census                        # only counts Dover companies and postings
+python crawl.py --recrawl --only ashby,greenhouse     # re-fetches boards already found
 python crawl.py --board workday:nvidia.wd5/NVIDIAExternalCareerSite --board recruitee:bunq
-python discover.py harvest --ats greenhouse,lever,ashby --crawl CC-MAIN-2026-47   # candidatos desde Common Crawl
+python discover.py harvest --ats greenhouse,lever,ashby --crawl CC-MAIN-2026-47   # candidates from Common Crawl
 python discover.py probe --ats greenhouse,lever,ashby --limit 3000 --max-minutes 120
-python discover.py status                             # candidatos por ATS y cuantos faltan probar
-python discover.py harvest --ats pinpoint,bamboohr,hiringroom,solides             # ATS agregados el 2026-12-03
+python discover.py status                             # candidates per ATS and how many are left to probe
+python discover.py harvest --ats pinpoint,bamboohr,hiringroom,solides             # ATSs added on 2026-12-03
 python discover.py probe --ats solides,hiringroom,pinpoint,bamboohr --limit 300 --max-minutes 15
-python agency_report.py --min-jobs 10 --top 40          # posibles agencias para revisar a mano
-python stats.py                                       # resumen de ofertas abiertas
+python agency_report.py --min-jobs 10 --top 40          # possible agencies to review by hand
+python stats.py                                       # summary of open postings
 python stats.py --all --top 20
 ```
 
-Opciones utiles de `crawl.py`: `--due`, `--no-feed`, `--subdomain-workers N` (hilos por ATS de subdominios, 1 por defecto), `--verify N` (ofertas no vistas que se revisan una por una en un board parcial, 25 por defecto), `--db ruta`, `--remote-first`, `--europe-first`, `--workable-details N` (25 por defecto), `--details N` (detalles por board en Workday, JazzHR y JOIN, 15 por defecto; cada detalle es un request), `--max-minutes N` (no empieza boards nuevos pasado ese tiempo), `--join-skip N`.
+Useful `crawl.py` options: `--due`, `--no-feed`, `--subdomain-workers N` (threads per subdomain ATS, 1 by default), `--verify N` (unseen postings checked one by one on a partial board, 25 by default), `--db ruta`, `--remote-first`, `--europe-first`, `--workable-details N` (25 by default), `--details N` (details per board on Workday, JazzHR and JOIN, 15 by default; each detail is one request), `--max-minutes N` (does not start new boards after that time), `--join-skip N`.
 
-## Como se encuentran las empresas
+## How companies are found
 
-| Fuente | Descubrimiento |
+| Source | Discovery |
 |---|---|
-| Ashby, Greenhouse, Lever, Workable | Lista de YC + adivinanza de slug |
-| Personio, Teamtailor, Recruitee | Lista de YC (primero las de Europa con `--europe-first`) + adivinanza de slug. No tienen sitemap global de clientes |
-| Workday | Lista de semillas en `companies.WORKDAY_SEEDS`, cada una confirmada con un probe. No hay sitemap global y el tenant (`wdN` + sitio) no se puede adivinar |
-| JazzHR | Sitemap publico `app.jazz.co/feeds/google/xml/0..4` (declarado en el robots de cada host applytojob). Sin adivinanza |
-| JOIN | Sitemap `join.com/companies/sitemap.xml`. Sin adivinanza |
-| Dover | Sitemap `jobs.dover.com/feed/jobs_sitemap`. Solo censo |
-| Pinpoint, BambooHR, HiringRoom, Solides | `discover.py` (Common Crawl, un subdominio por empresa). Candidatos el 2026-12-03: Pinpoint 371, BambooHR 3.529, HiringRoom 139, Solides 551 (crawls CC-MAIN-2026-47, 2026-30, 2026-08, 2025-47) |
-| Todos los anteriores salvo JazzHR, JOIN y Dover | `discover.py`: indice de URLs de Common Crawl (ver abajo) |
+| Ashby, Greenhouse, Lever, Workable | YC list + slug guess |
+| Personio, Teamtailor, Recruitee | YC list (European ones first with `--europe-first`) + slug guess. They have no global customer sitemap |
+| Workday | Seed list in `companies.WORKDAY_SEEDS`, each confirmed with a probe. There is no global sitemap and the tenant (`wdN` + site) cannot be guessed |
+| JazzHR | Public sitemap `app.jazz.co/feeds/google/xml/0..4` (declared in the robots of each applytojob host). No guessing |
+| JOIN | Sitemap `join.com/companies/sitemap.xml`. No guessing |
+| Dover | Sitemap `jobs.dover.com/feed/jobs_sitemap`. Census only |
+| Pinpoint, BambooHR, HiringRoom, Solides | `discover.py` (Common Crawl, one subdomain per company). Candidates on 2026-12-03: Pinpoint 371, BambooHR 3,529, HiringRoom 139, Solides 551 (crawls CC-MAIN-2026-47, 2026-30, 2026-08, 2025-47) |
+| All of the above except JazzHR, JOIN and Dover | `discover.py`: Common Crawl URL index (see below) |
 
 ### Common Crawl (`discover.py`)
 
-- Common Crawl es un archivo publico y gratuito de la web; sus terminos permiten reusar los datos. Su indice de URLs lista cada pagina que capturo en los hosts de los ATS, y el slug del board esta en la URL (`boards.greenhouse.io/{slug}`, `jobs.lever.co/{slug}`, `{slug}.recruitee.com`, `{tenant}.wdN.myworkdayjobs.com/{locale}/{sitio}`).
-- El servidor del indice (`index.commoncrawl.org`) responde 504 a estas consultas, asi que se leen los archivos crudos: `cluster.idx` (unos 100 MB, ordenado por clave SURT) se busca en forma binaria con lecturas `Range` de 64 KB, y de los `cdx-*.gz` solo se bajan los bloques (unos 250 KB comprimidos) que cruzan de un board a otro. Un bloque cuya primera clave y la del bloque siguiente son del mismo board no se baja. Una cosecha de Greenhouse + Lever + Ashby de un crawl son unas pocas decenas de requests.
-- El robots de `index.commoncrawl.org` y `data.commoncrawl.org` dice `Disallow: /` con el comentario "this disallow is for crawlers. of course you are welcome to download our data via https". Por eso esos archivos se leen sin chequeo de robots, a 1 request por segundo. Todo request a un ATS sigue pasando por `net.Client` (robots, 1 por segundo por host).
-- Los candidatos van a la tabla `discovery_candidates` (`ats`, `slug`, `origin`, `hits` = capturas vistas, se usa para ordenar). El resultado del probe va a `companies` como cualquier otro descubrimiento, y un slug que ya esta en `companies` (sin importar mayusculas) no se vuelve a probar. Los slugs se guardan en minuscula: Lever solo acepta minuscula y Ashby, Greenhouse y Workday aceptan cualquiera (verificado el 2026-12-03).
-- Ashby y Lever: el GET del board es el probe, asi que un board encontrado no cuesta un request extra. Greenhouse: el probe trae el nombre del board (`board_name`) y despues se baja con `content=true`.
-- `probe` corre un hilo por ATS (cada ATS es otro host, y cada hilo tiene su cliente y su conexion sqlite); nunca hay mas de un request por segundo al mismo host.
-- Se descarto la lista de `github.com/Riley-Dorrington/job-board-aggregator` (`data/*_companies.json`, unos 28.000 slugs): el codigo es MIT pero los datos son CC BY-NC 4.0 (uso comercial pide permiso). Sale del mismo metodo (Common Crawl), que se puede repetir sin esa restriccion.
+- Common Crawl is a free public archive of the web; its terms allow reusing the data. Its URL index lists every page it captured on the ATS hosts, and the board slug is in the URL (`boards.greenhouse.io/{slug}`, `jobs.lever.co/{slug}`, `{slug}.recruitee.com`, `{tenant}.wdN.myworkdayjobs.com/{locale}/{sitio}`).
+- The index server (`index.commoncrawl.org`) answers 504 to these queries, so the raw files are read instead: `cluster.idx` (about 100 MB, sorted by SURT key) is binary-searched with 64 KB `Range` reads, and from the `cdx-*.gz` files only the blocks (about 250 KB compressed) that cross from one board to another are downloaded. A block whose first key and the next block's first key belong to the same board is not downloaded. A harvest of Greenhouse + Lever + Ashby from one crawl is a few dozen requests.
+- The robots of `index.commoncrawl.org` and `data.commoncrawl.org` say `Disallow: /` with the comment "this disallow is for crawlers. of course you are welcome to download our data via https". So those files are read without a robots check, at 1 request per second. Every request to an ATS still goes through `net.Client` (robots, 1 per second per host).
+- Candidates go to the `discovery_candidates` table (`ats`, `slug`, `origin`, `hits` = captures seen, used for ordering). The probe result goes to `companies` like any other discovery, and a slug already in `companies` (case-insensitive) is not probed again. Slugs are stored in lowercase: Lever only accepts lowercase and Ashby, Greenhouse and Workday accept either (verified on 2026-12-03).
+- Ashby and Lever: the board GET is the probe, so a found board costs no extra request. Greenhouse: the probe returns the board name (`board_name`) and the board is then fetched with `content=true`.
+- `probe` runs one thread per ATS (each ATS is a different host, and each thread has its own client and its own sqlite connection); there is never more than one request per second to the same host.
+- The list from `github.com/Riley-Dorrington/job-board-aggregator` (`data/*_companies.json`, about 28,000 slugs) was discarded: the code is MIT but the data is CC BY-NC 4.0 (commercial use requires permission). It comes from the same method (Common Crawl), which can be repeated without that restriction.
 
-### Reanudar el descubrimiento
+### Resuming discovery
 
-`probe` toma siempre los candidatos que faltan, de mayor a menor `hits`; se puede cortar y volver a correr sin repetir nada:
+`probe` always takes the remaining candidates, from highest to lowest `hits`; it can be stopped and run again without repeating anything:
 
 ```
 python discover.py status
 python discover.py probe --ats greenhouse,lever,ashby --limit 5000 --max-minutes 120
 python discover.py probe --ats workable,recruitee,teamtailor,personio --limit 2000 --max-minutes 60
 python discover.py probe --ats workday --limit 500 --details 5 --max-minutes 60
-python discover.py harvest --crawl CC-MAIN-2026-30 --ats greenhouse,lever,ashby   # crawls mas viejos suman slugs
+python discover.py harvest --crawl CC-MAIN-2026-30 --ats greenhouse,lever,ashby   # older crawls add slugs
 ```
 
-## Esquema
+## Schema
 
-### `jobs` (una fila por oferta, despues de dedupe)
+### `jobs` (one row per posting, after dedupe)
 
-`id` (`fuente:slug:job_id` de la primera fuente que la vio), `source`, `company_slug`, `company_name`, `title`, `department`, `employment_type`, `url`, `apply_url`, `posted_at`, `updated_at` (ISO UTC), `posted_precision` (exact, approx, unknown), `workplace` (remote, hybrid, onsite, unknown), `location_raw`, `description_text` (texto plano, maximo 4.000 caracteres guardados; el clasificador lee hasta 20.000), `salary_min`, `salary_max`, `salary_currency`, `salary_period` (year, month, hour; si no se sabe el periodo no se guarda el monto), `eligibility_scope` (global, countries, regions, unknown), `eligibility_countries` (JSON ISO-2), `eligibility_regions` (JSON: LATAM, EU, NA, EMEA, APAC, AMER, MENA, AFRICA), `timezones`, `evidence` (citas exactas separadas por ` || `), `needs_review`, `distribution`, `source_label`, `canonical_url`, `dedupe_key` (empresa normalizada, titulo normalizado, alcance), `first_seen`, `last_seen`, `is_open`.
+`id` (`fuente:slug:job_id` of the first source that saw it), `source`, `company_slug`, `company_name`, `title`, `department`, `employment_type`, `url`, `apply_url`, `posted_at`, `updated_at` (ISO UTC), `posted_precision` (exact, approx, unknown), `workplace` (remote, hybrid, onsite, unknown), `location_raw`, `description_text` (plain text, at most 4,000 characters stored; the classifier reads up to 20,000), `salary_min`, `salary_max`, `salary_currency`, `salary_period` (year, month, hour; if the period is unknown the amount is not stored), `eligibility_scope` (global, countries, regions, unknown), `eligibility_countries` (JSON ISO-2), `eligibility_regions` (JSON: LATAM, EU, NA, EMEA, APAC, AMER, MENA, AFRICA), `timezones`, `evidence` (exact quotes separated by ` || `), `needs_review`, `distribution`, `source_label`, `canonical_url`, `dedupe_key` (normalized company, normalized title, scope), `first_seen`, `last_seen`, `is_open`.
 
-### `job_sources` (una fila por fuente que lista la oferta)
+### `job_sources` (one row per source that lists the posting)
 
-`source_id` (`fuente:slug:job_id` como lo reporta esa fuente), `job_id` (la fila de `jobs` a la que pertenece), `source`, `company_slug`, `url`, `first_seen`, `last_seen`, `is_open`.
+`source_id` (`fuente:slug:job_id` as reported by that source), `job_id` (the `jobs` row it belongs to), `source`, `company_slug`, `url`, `first_seen`, `last_seen`, `is_open`.
 
-### `companies` (un board por fila)
+### `companies` (one board per row)
 
-Columnas de siempre (`ats`, `slug`, `status`, `checked_at`, `http_status`, `yc_slug`, `name`, `board_name`, `website`, `jobs_count`, `last_crawled_at`, `crawl_status`) y las del crawl por niveles:
+The usual columns (`ats`, `slug`, `status`, `checked_at`, `http_status`, `yc_slug`, `name`, `board_name`, `website`, `jobs_count`, `last_crawled_at`, `crawl_status`) and the ones for the tiered crawl:
 
-- `status`: `found` (se baja), `not_found`, `blocked`, `error`, `census` (Dover), `feed` (empresa que solo llega por el feed de Workable), `gone` (desaparecio: 404 dos veces), `excluded` (agregador, nunca se baja). Un probe nuevo no puede sacar a un board de `excluded`.
-- `status_reason`: por que esta `gone` o `excluded` (con la evidencia).
-- `tier` (`hot`, `warm`, `quiet`), `next_due_at`, `first_crawled_at`, `last_new_at` (ultima bajada que trajo una oferta nueva), `last_ok_at`, `gone_first_at` (primer 404 de la racha actual).
-- Indice `companies_due (status, next_due_at)`.
-- `kind`: NULL = empleador, `recruiter` = publica ofertas de otras empresas (la web lo dice: "Publicada por una reclutadora"; no se excluye por eso). `config`: JSON por board para fuentes que necesitan mas que un slug (jsonld).
+- `status`: `found` (fetched), `not_found`, `blocked`, `error`, `census` (Dover), `feed` (company that only arrives through the Workable feed), `gone` (disappeared: 404 twice), `excluded` (aggregator, never fetched). A new probe cannot take a board out of `excluded`.
+- `status_reason`: why it is `gone` or `excluded` (with the evidence).
+- `tier` (`hot`, `warm`, `quiet`), `next_due_at`, `first_crawled_at`, `last_new_at` (last fetch that brought a new posting), `last_ok_at`, `gone_first_at` (first 404 of the current streak).
+- Index `companies_due (status, next_due_at)`.
+- `kind`: NULL = employer, `recruiter` = publishes postings for other companies (the site says so: "Publicada por una reclutadora" (Posted by a recruiter); it is not excluded for that). `config`: per-board JSON for sources that need more than a slug (jsonld).
 
-### `crawl_runs` (una fila por corrida, para el panel)
+### `crawl_runs` (one row per run, for the dashboard)
 
-`started_at`, `finished_at`, `mode`, `boards_due`, `boards_crawled`, `boards_failed`, `jobs_seen`, `jobs_new`, `closed_missing`, `closed_verified`, `closed_gone`, `closed_stale`, `closed_excluded`, `boards_gone`, `feed_jobs`, `requests`, `duration_s`, `notes` (JSON con los mismos conteos por hilo/ATS).
+`started_at`, `finished_at`, `mode`, `boards_due`, `boards_crawled`, `boards_failed`, `jobs_seen`, `jobs_new`, `closed_missing`, `closed_verified`, `closed_gone`, `closed_stale`, `closed_excluded`, `boards_gone`, `feed_jobs`, `requests`, `duration_s`, `notes` (JSON with the same counts per thread/ATS).
 
 ### `feeds`
 
 `name` (`workable`), `last_run_at`, `last_status` (`running`, `ok`, `partial`, `error N`), `jobs_seen`, `next_due_at`.
 
-### Vista `jobs_v`
+### View `jobs_v`
 
-`jobs` + `hours_since_posted` (ahora menos `posted_at`, calculado al consultar), `found_after_hours` (`first_seen` menos `posted_at`), `new_since_first_crawl` (1 si la oferta aparecio despues de la primera bajada de su board), `n_sources` y `stale` (1 si `last_seen` tiene mas de 72 h).
+`jobs` + `hours_since_posted` (now minus `posted_at`, computed at query time), `found_after_hours` (`first_seen` minus `posted_at`), `new_since_first_crawl` (1 if the posting appeared after the first fetch of its board), `n_sources` and `stale` (1 if `last_seen` is more than 72 h old).
 
-### Para la web: que ofertas mostrar
+### For the site: which postings to show
 
-Mostrar solo `is_open = 1 AND last_seen >= :corte`, con `:corte = db.visible_cutoff()` (ahora menos 72 h, en el mismo formato ISO `YYYY-MM-DDTHH:MM:SSZ`). Usa el indice `jobs_last_seen (last_seen)` (no crear un indice `(is_open, last_seen)`: SQLite lo elige para cualquier `is_open=1` y las busquedas por url o dedupe pasan a recorrer todas las ofertas abiertas). En `jobs_v` lo mismo es `is_open = 1 AND stale = 0` (sin indice: mejor el filtro directo sobre `jobs`). Nunca comparar contra `datetime('now')` de SQLite: usa espacio en vez de `T` y la comparacion de texto falla. "Verificada hace X h" = ahora menos `last_seen`.
+Show only `is_open = 1 AND last_seen >= :corte`, with `:corte = db.visible_cutoff()` (now minus 72 h, in the same ISO format `YYYY-MM-DDTHH:MM:SSZ`). It uses the index `jobs_last_seen (last_seen)` (do not create an `(is_open, last_seen)` index: SQLite picks it for any `is_open=1` and lookups by url or dedupe end up scanning every open posting). In `jobs_v` the same thing is `is_open = 1 AND stale = 0` (no index: the direct filter on `jobs` is better). Never compare against SQLite's `datetime('now')`: it uses a space instead of `T` and the text comparison fails. "Verificada hace X h" (Verified X h ago) = now minus `last_seen`.
 
-## Frescura
+## Freshness
 
-- `first_seen` se fija la primera vez que cualquier fuente muestra la oferta y no se mueve nunca. `last_seen` se actualiza en cada bajada.
-- `posted_precision` dice cuanto creerle a `posted_at`: `exact` (timestamp del ATS: Ashby, Greenhouse, Lever, Workable, Personio, Teamtailor, Recruitee, JOIN), `approx` (solo dia, o relativo tipo "Posted 3 Days Ago": Workday, JazzHR), `unknown` (sin fecha: JazzHR sin detalle).
-- "La encontramos X horas despues de publicada" = `found_after_hours` con `posted_precision='exact'` y `new_since_first_crawl=1`. Las ofertas que ya estaban en la primera bajada de un board no cuentan: ya existian cuando llegamos. Esta cifra solo tiene sentido despues de varias bajadas periodicas.
+- `first_seen` is set the first time any source shows the posting and never moves. `last_seen` is updated on every fetch.
+- `posted_precision` says how much to trust `posted_at`: `exact` (ATS timestamp: Ashby, Greenhouse, Lever, Workable, Personio, Teamtailor, Recruitee, JOIN), `approx` (day only, or relative like "Posted 3 Days Ago": Workday, JazzHR), `unknown` (no date: JazzHR without detail).
+- "La encontramos X horas despues de publicada" (We found it X hours after it was posted) = `found_after_hours` with `posted_precision='exact'` and `new_since_first_crawl=1`. Postings that were already in a board's first fetch do not count: they already existed when we arrived. This figure only makes sense after several periodic fetches.
 
 ## Dedupe
 
-- Cuando una oferta llega de una fuente nueva se busca una oferta abierta de OTRA fuente con la misma `canonical_url` o el mismo `dedupe_key`. Si existe, no se crea otra fila en `jobs`: se agrega una fila en `job_sources` con la url de esa fuente.
-- Dentro de una misma fuente no se fusiona nada (un board puede tener dos vacantes con el mismo titulo).
-- Una oferta se cierra solo cuando todas las fuentes que la listaban la dejaron de mostrar.
-- Una base vieja se migra sola al abrirla: se agrega `posted_precision` y cada oferta recibe su fila en `job_sources`.
+- When a posting arrives from a new source, an open posting from ANOTHER source with the same `canonical_url` or the same `dedupe_key` is looked up. If it exists, no new row is created in `jobs`: a row is added to `job_sources` with that source's url.
+- Within a single source nothing is merged (a board can have two openings with the same title).
+- A posting is closed only when every source that listed it has stopped showing it.
+- An old database migrates itself when opened: `posted_precision` is added and each posting gets its row in `job_sources`.
 
-## Cierre de ofertas (nunca mostrar ofertas muertas)
+## Closing postings (never show dead postings)
 
-Todas las horas se guardan como `YYYY-MM-DDTHH:MM:SSZ` y los cortes se calculan en Python en ese mismo formato.
+All times are stored as `YYYY-MM-DDTHH:MM:SSZ` and cutoffs are computed in Python in that same format.
 
-| Regla | Umbral exacto | Donde |
+| Rule | Exact threshold | Where |
 |---|---|---|
-| Falta en una bajada completa de su board | se cierra en esa corrida | `db.close_missing` |
-| Board parcial (Workday con mas de 2000 ofertas, una pagina que fallo) | de la lista no se cierra nada; se revisan una por una hasta 25 ofertas no vistas (la mas vieja primero): 404/410 la cierra, abierta le renueva `last_seen`, cualquier otra respuesta no cambia nada. Solo Workday tiene `check_job` | `crawl.verify_unseen` |
-| Board que desaparece | 404 o 410 en dos bajadas, la segunda 20 h o mas despues de la primera de la racha: se cierran todas sus ofertas y el board pasa a `status='gone'`. 429, 5xx, errores de red y robots nunca cuentan; tampoco cortan la racha. Solo una bajada exitosa la reinicia | `crawl.record_failure` |
-| Sin verla | mas de 72 h: oculta (no se cierra) | `jobs_v.stale`, `db.visible_cutoff()` |
-| Sin verla | mas de 14 dias: `is_open=0` (fuente y oferta), en el barrido al final de cada corrida | `db.sweep_stale` |
-| Board excluido (agregador) | sus ofertas se cierran al conectar; nunca se vuelve a bajar | `policy.EXCLUDED_BOARDS`, `db.apply_exclusions` |
+| Missing from a complete fetch of its board | closed in that run | `db.close_missing` |
+| Partial board (Workday with more than 2000 postings, a page that failed) | nothing is closed from the list; up to 25 unseen postings are checked one by one (oldest first): 404/410 closes it, open renews its `last_seen`, any other response changes nothing. Only Workday has `check_job` | `crawl.verify_unseen` |
+| Board that disappears | 404 or 410 on two fetches, the second 20 h or more after the first of the streak: all its postings are closed and the board moves to `status='gone'`. 429, 5xx, network errors and robots never count; they do not break the streak either. Only a successful fetch resets it | `crawl.record_failure` |
+| Not seen | more than 72 h: hidden (not closed) | `jobs_v.stale`, `db.visible_cutoff()` |
+| Not seen | more than 14 days: `is_open=0` (source and posting), in the sweep at the end of each run | `db.sweep_stale` |
+| Excluded board (aggregator) | its postings are closed on connect; it is never fetched again | `policy.EXCLUDED_BOARDS`, `db.apply_exclusions` |
 
-Una oferta que vuelve a aparecer se reabre (`is_open=1`). Una oferta vista por varias fuentes se cierra solo cuando todas la dejaron de listar.
+A posting that reappears is reopened (`is_open=1`). A posting seen by several sources is closed only when all of them have stopped listing it.
 
-Workday: el listado ahora se pide entero hasta el tope de 2000 de Workday (antes 400), asi que casi todos sus boards son completos. Los de mas de 2000 quedan parciales: verificacion uno por uno y, para el resto, la regla de 14 dias. No hay forma documentada de partir la busqueda en Workday sin adivinar facetas por tenant.
+Workday: the listing is now requested in full up to Workday's cap of 2000 (previously 400), so almost all its boards are complete. Those over 2000 stay partial: one-by-one verification and, for the rest, the 14-day rule. There is no documented way to split the Workday search without guessing facets per tenant.
 
-Bajada solo de listado (se acabo el presupuesto de detalles): si la oferta ya tenia descripcion, se conservan la descripcion y los campos que salen de ella (elegibilidad, salario, cita, `posted_at`); solo se renuevan `last_seen` y lo que trae el listado.
+Listing-only fetch (the detail budget ran out): if the posting already had a description, the description and the fields derived from it (eligibility, salary, quote, `posted_at`) are kept; only `last_seen` and what the listing provides are renewed.
 
-## Crawl por niveles (`--due`)
+## Tiered crawl (`--due`)
 
-- El timer corre `crawl.py --due --max-minutes 12` cada 15 minutos. Cada corrida toma los boards `found` con `next_due_at` vencido, el mas atrasado primero (los que nunca se programaron, antes), y no empieza boards nuevos pasados los 12 minutos.
-- Niveles (`crawl.tier_for`): `hot` cada 1 h si tuvo una oferta nueva en los ultimos 7 dias o lista mas de 100 ofertas; `quiet` cada 24 h si lo seguimos hace 30 dias o mas y no tuvo ofertas nuevas en 30 dias; `warm` cada 6 h el resto (y todo board sin historia). En la primera bajada de un board todas las ofertas son "nuevas", asi que esa no cuenta.
-- Tras un error: 429, 5xx o red se reintenta en 1 h; robots en 24 h; el primer 404/410 en 20 h (para la segunda prueba de "desaparecio").
-- Paralelo: un hilo por ATS de host unico (Ashby, Greenhouse, Lever, Workable, JOIN) y uno por ATS de subdominios (Personio, Teamtailor, Recruitee, JazzHR, Workday; `--subdomain-workers N` reparte por host). Cada hilo tiene su `net.Client` y su conexion SQLite (WAL, `busy_timeout` 60 s, transacciones cortas). Asi nunca hay mas de 1 request por segundo al mismo host (Workable 4 s), y robots se revisa en cada corrida.
-- Ofertas sin cambios: se guarda un hash de cada oferta cruda (`job_sources.raw_hash`). Si en la bajada siguiente llega igual, solo se renueva `last_seen` (no se vuelve a normalizar ni clasificar). Esto baja mucho el CPU por corrida. Un cambio en el clasificador no reclasifica esas filas solo: para eso esta `reclassify.py`.
-- Escritura: lotes de 200 ofertas por transaccion (el candado de escritura de SQLite dura poco) y hasta 3 reintentos si otro hilo lo tiene. Con transacciones de un board entero, un hilo con el candado quedaba sin GIL frente a los otros hilos ocupados en CPU y los demas pasaban el `busy_timeout` de 60 s ("database is locked").
-- Cada corrida deja su fila en `crawl_runs`.
+- The timer runs `crawl.py --due --max-minutes 12` every 15 minutes. Each run takes the `found` boards whose `next_due_at` has passed, most overdue first (never-scheduled ones before that), and does not start new boards after 12 minutes.
+- Tiers (`crawl.tier_for`): `hot` every 1 h if it had a new posting in the last 7 days or lists more than 100 postings; `quiet` every 24 h if we have tracked it for 30 days or more and it had no new postings in 30 days; `warm` every 6 h for the rest (and any board with no history). On a board's first fetch every posting is "new", so that one does not count.
+- After an error: 429, 5xx or network retries in 1 h; robots in 24 h; the first 404/410 in 20 h (for the second "disappeared" check).
+- Parallel: one thread per single-host ATS (Ashby, Greenhouse, Lever, Workable, JOIN) and one per subdomain ATS (Personio, Teamtailor, Recruitee, JazzHR, Workday; `--subdomain-workers N` splits by host). Each thread has its own `net.Client` and its own SQLite connection (WAL, `busy_timeout` 60 s, short transactions). This way there is never more than 1 request per second to the same host (Workable 4 s), and robots is checked on every run.
+- Unchanged postings: a hash of each raw posting is stored (`job_sources.raw_hash`). If it arrives identical on the next fetch, only `last_seen` is renewed (it is not normalized or classified again). This cuts CPU per run a lot. A classifier change does not reclassify those rows by itself: that is what `reclassify.py` is for.
+- Writing: batches of 200 postings per transaction (SQLite's write lock is held briefly) and up to 3 retries if another thread holds it. With whole-board transactions, a thread holding the lock was starved of the GIL by the other CPU-busy threads and the rest exceeded the 60 s `busy_timeout` ("database is locked").
+- Each run leaves its row in `crawl_runs`.
 
-## Feed global de Workable
+## Workable global feed
 
-- `https://www.workable.com/boards/workable.xml`: Workable lo documenta para bolsas de empleo con las que no tiene integracion (help.workable.com, articulo 4420464031767): hay que leer el archivo entero y filtrar de nuestro lado, maximo un request por hora, con `Accept-Encoding: gzip` (sin eso responde 403) y sin alterar las URLs de las ofertas. robots de www.workable.com lo permite (`Content-Signal: search=yes, ai-input=yes, ai-train=no`). Los terminos de www.workable.com/terms son para clientes y no hablan de esto.
-- Primero se baja el archivo comprimido a un archivo temporal anonimo (de a 1 MB, la memoria no crece) y despues se parsea desde disco en streaming (gzip + `xml.etree.iterparse`, cada `<job>` se borra al usarlo), en lotes de 500 por transaccion. Parsear mientras se baja era demasiado lento: el 2026-12-03 el servidor corto la conexion a los 2 minutos (20.071 ofertas). Un `<!DOCTYPE`/`<!ENTITY>` se rechaza.
-- Una descarga cortada o un XML roto guardan lo que llego pero no cierran nada (`feeds.last_status='partial'`).
-- Las ofertas de boards que ya bajamos directo (`status` `found`, `gone` o `excluded`) se saltan: las maneja su board. El resto queda como `workable:{empresa-normalizada}:{shortcode}` y la empresa en `companies` con `status='feed'`.
-- Cierre: solo si el archivo se leyo completo (hasta `</source>`) y trajo al menos la mitad de las ofertas de la corrida anterior; entonces se cierran las ofertas de empresas `feed` que no vinieron. Un archivo cortado no cierra nada.
-- El intento queda en `feeds` antes de pedir, asi que ni un error ni `--feed workable` repiten el pedido dentro de la hora.
+- `https://www.workable.com/boards/workable.xml`: Workable documents it for job boards it has no integration with (help.workable.com, article 4420464031767): the whole file must be read and filtered on our side, at most one request per hour, with `Accept-Encoding: gzip` (without it, it answers 403) and without altering the posting URLs. The robots of www.workable.com allow it (`Content-Signal: search=yes, ai-input=yes, ai-train=no`). The terms at www.workable.com/terms are for customers and do not address this.
+- The compressed file is first downloaded to an anonymous temporary file (1 MB at a time, memory does not grow) and then parsed from disk as a stream (gzip + `xml.etree.iterparse`, each `<job>` is deleted after use), in batches of 500 per transaction. Parsing while downloading was too slow: on 2026-12-03 the server cut the connection after 2 minutes (20,071 postings). A `<!DOCTYPE`/`<!ENTITY>` is rejected.
+- A cut download or broken XML stores what arrived but closes nothing (`feeds.last_status='partial'`).
+- Postings from boards we already fetch directly (`status` `found`, `gone` or `excluded`) are skipped: their board handles them. The rest are stored as `workable:{empresa-normalizada}:{shortcode}` and the company in `companies` with `status='feed'`.
+- Closing: only if the file was read completely (up to `</source>`) and brought at least half the postings of the previous run; then postings from `feed` companies that did not come are closed. A cut file closes nothing.
+- The attempt is recorded in `feeds` before the request, so neither an error nor `--feed workable` repeats the request within the hour.
 
-## Distribucion y uso de datos (politica por fuente)
+## Distribution and data use (per-source policy)
 
-- `full`: board propio de la empresa (todos los ATS de arriba). Se guarda y se puede mostrar titulo, ubicacion, salario y descripcion.
-- `link_only`: bolsas de terceros con terminos restrictivos (Get on Board, Remotive, LinkedIn mas adelante). Solo titulo, empresa, `location_raw`, elegibilidad, cita corta (200 caracteres), url original y `source_label`. `description_text` queda vacio y el salario se descarta. Lo aplica `policy.apply_policy` en un solo lugar. Fetchers `link_only`: BambooHR y HiringRoom (la descripcion se lee solo para clasificar y no se guarda; como no se guarda, sus detalles van siempre a las mismas ofertas, para que la elegibilidad no cambie de una corrida a otra).
-- Teamtailor, Lever y Workable mandan `Content-Signal: ... ai-train=no`: se indexa y se muestra, nunca se usa para entrenar modelos (`ai_train: "no"` en `SOURCE_POLICY`). No entrenamos modelos con texto de ofertas; el campo solo deja constancia.
-- Descripciones: el clasificador lee el texto completo (hasta 20.000 caracteres) y despues se guarda solo hasta 4.000 (`sources/common.STORE_DESC_CAP`). La web muestra como mucho 600.
+- `full`: the company's own board (all the ATSs above). Title, location, salary and description are stored and can be shown.
+- `link_only`: third-party job boards with restrictive terms (Get on Board, Remotive, LinkedIn later). Only title, company, `location_raw`, eligibility, short quote (200 characters), original url and `source_label`. `description_text` stays empty and the salary is discarded. Applied by `policy.apply_policy` in a single place. `link_only` fetchers: BambooHR and HiringRoom (the description is read only for classification and is not stored; since it is not stored, their details always go to the same postings, so eligibility does not change from one run to the next).
+- Teamtailor, Lever and Workable send `Content-Signal: ... ai-train=no`: indexed and shown, never used to train models (`ai_train: "no"` in `SOURCE_POLICY`). We do not train models on posting text; the field is only a record.
+- Descriptions: the classifier reads the full text (up to 20,000 characters) and then only up to 4,000 is stored (`sources/common.STORE_DESC_CAP`). The site shows at most 600.
 
-## Exclusiones (no son empleadores)
+## Exclusions (not employers)
 
-`policy.EXCLUDED_BOARDS` lista boards que republican ofertas de otros. Quedan `status='excluded'` con la evidencia en `status_reason`, no se bajan nunca y sus ofertas se cierran. Solo se agrega uno con evidencia.
+`policy.EXCLUDED_BOARDS` lists boards that republish other companies' postings. They stay `status='excluded'` with the evidence in `status_reason`, are never fetched and their postings are closed. One is added only with evidence.
 
-| Board | Evidencia |
+| Board | Evidence |
 |---|---|
-| `lever:jobgether` | 4.700 de 4.799 ofertas dicen "This position is listed on behalf of a partner company" |
+| `lever:jobgether` | 4,700 of 4,799 postings say "This position is listed on behalf of a partner company" |
+| `workable:uptalent-io` | Staffing marketplace: 272 of 661 postings with client/staffing language ("Our client, a US-based engineering company ...") |
+| `lever:bluelightconsulting` | Staff augmentation: 14 titles published 1,036 times (about 74 copies of each, one per city/country) |
+| `recruitee:altiussearchgroup` | Search firm: 54 of 67 ("searching for an Account Executive for one of our clients") |
+| `ashby:onhires` | Agency: "We're hiring for our client, a fast-growing B2B growth agency ..." (24 of 40) |
+| `ashby:pragmatike` | Agency: "on behalf of" / "Our client is ..." (56 of 63) |
+| `ashby:multiplymii` | Remote staffing: "Our client is ..." with different clients (43 of 46) |
+| `lever:aogarciaagency` | 3,161 near-identical work-from-home insurance sales ads (156 titles, about 21 copies of each) |
+| `recruitee:eworgmbh` | Not jobs: 500 "Co-Founder (100 % remote)" calls from a founders program |
+| `recruitee:tgs`, `recruitee:transperfect4` | Duplicates of `recruitee:transperfect` (the same 803 postings); `transperfect` is kept |
 
-| `workable:uptalent-io` | Marketplace de staffing: 272 de 661 ofertas con lenguaje de cliente/staffing ("Our client, a US-based engineering company ...") |
-| `lever:bluelightconsulting` | Staff augmentation: 14 titulos publicados 1.036 veces (unas 74 copias de cada uno, una por ciudad/pais) |
-| `recruitee:altiussearchgroup` | Firma de busqueda: 54 de 67 ("searching for an Account Executive for one of our clients") |
-| `ashby:onhires` | Agencia: "We're hiring for our client, a fast-growing B2B growth agency ..." (24 de 40) |
-| `ashby:pragmatike` | Agencia: "on behalf of" / "Our client is ..." (56 de 63) |
-| `ashby:multiplymii` | Staffing remoto: "Our client is ..." con clientes distintos (43 de 46) |
-| `lever:aogarciaagency` | 3.161 avisos casi iguales de venta de seguros desde casa (156 titulos, unas 21 copias de cada uno) |
-| `recruitee:eworgmbh` | No son empleos: 500 llamados "Co-Founder (100 % remote)" de un programa de fundadores |
-| `recruitee:tgs`, `recruitee:transperfect4` | Duplicados de `recruitee:transperfect` (las mismas 803 ofertas); se queda `transperfect` |
+Reviewed and NOT excluded: `greenhouse:agency` (Meridial): hires freelancers for AI training projects it runs for its clients; it is the employer of the work, it does not republish other companies' postings. TransPerfect (`recruitee:transperfect`): a real translation company, "our clients" are its clients.
 
-Revisado y NO excluido: `greenhouse:agency` (Meridial): contrata freelancers para proyectos de entrenamiento de IA que ejecuta para sus clientes; es el empleador del trabajo, no republica ofertas de otros. TransPerfect (`recruitee:transperfect`): empresa de traduccion real, "our clients" son sus clientes.
+To find new ones: `python agency_report.py` (read only). Lists boards with more than 25% of postings containing strong agency phrases ("our client is", "for one of our clients", "hiring for our client", "on behalf of a client", "nuestro cliente busca", "para un cliente", "nosso cliente") or with 3 or more postings per distinct title. It does not count "staffing", "headhunter" or "Talent Partner": they appear mostly in the employer's own legal notices ("we do not accept agency CVs") and in the internal recruiter's job title. Candidates that came up on 2026-12-03 (not excluded, to review): `ashby:themuralgroup`, `ashby:lavendo`, `workable:avomind`, `workable:catilas-resources-limited`, `workable:apply2day`, `workable:total-resourcing-ltd`, `teamtailor:trevorfrances`, `recruitee:resourcefultalentgroup`, `recruitee:themortgagetalentnetwork`, `greenhouse:sustainabletalent`, `workable:cross-border-talents`, `workable:speakit`, `workable:rockstar`, `ashby:the-rec-hub`, `ashby:designworkstalent`, `ashby:latamcent`; and by repeated titles `workable:america-s-pharmacy-group-llc` (308 postings, 1 title), `greenhouse:n2publishingglassdoor` (242, 1), `jazzhr:proautomated` (114, 1), `workable:top-shelf-trivia` (258, 3).
+- JOIN: the posting's contact person is not stored.
 
-Para encontrar nuevas: `python agency_report.py` (solo lectura). Lista boards con mas del 25% de ofertas con frases fuertes de agencia ("our client is", "for one of our clients", "hiring for our client", "on behalf of a client", "nuestro cliente busca", "para un cliente", "nosso cliente") o con 3 o mas ofertas por titulo distinto. No cuenta "staffing", "headhunter" ni "Talent Partner": aparecen sobre todo en avisos legales del propio empleador ("no aceptamos CVs de agencias") y en el cargo del reclutador interno. Candidatos que salieron el 2026-12-03 (sin excluir, para revisar): `ashby:themuralgroup`, `ashby:lavendo`, `workable:avomind`, `workable:catilas-resources-limited`, `workable:apply2day`, `workable:total-resourcing-ltd`, `teamtailor:trevorfrances`, `recruitee:resourcefultalentgroup`, `recruitee:themortgagetalentnetwork`, `greenhouse:sustainabletalent`, `workable:cross-border-talents`, `workable:speakit`, `workable:rockstar`, `ashby:the-rec-hub`, `ashby:designworkstalent`, `ashby:latamcent`; y por titulos repetidos `workable:america-s-pharmacy-group-llc` (308 ofertas, 1 titulo), `greenhouse:n2publishingglassdoor` (242, 1), `jazzhr:proautomated` (114, 1), `workable:top-shelf-trivia` (258, 3).
-- JOIN: no se guarda la persona de contacto de la oferta.
+## New sources (2026-12-03): evidence
 
-## Fuentes nuevas (2026-12-03): evidencia
+Each new source meets: public data meant to be consumed (documented public JSON or the company's own careers page), robots allows it, the terms do not prohibit it and there is no login. Reviewed on 2026-12-03.
 
-Cada fuente nueva cumple: datos publicos pensados para consumirse (JSON publico documentado o la pagina de empleo de la propia empresa), robots lo permite, los terminos no lo prohiben y no hay login. Revisado el 2026-12-03.
-
-| Fuente | Datos | robots | Terminos | Modo |
+| Source | Data | robots | Terms | Mode |
 |---|---|---|---|---|
-| Pinpoint | `postings.json`, documentado: https://developers.pinpointhq.com/docs/jobs-json-endpoint ("can be fetched client side", sin key) | `{slug}.pinpointhq.com/robots.txt`: solo `Disallow: /mydata, /admin, /companies` | https://www.pinpointhq.com/legal : contrato con clientes, sin clausula sobre lectura automatizada | full |
-| Solides | JSON que lee la pagina de empleo de la empresa (`apigw.solides.com.br/jobs/v3/...`) | `{slug}.vagas.solides.com.br/robots.txt` 404, `apigw.solides.com.br/robots.txt` 403 (sin restriccion, RFC 9309); `vagas.solides.com.br` permite `/` a `*` | https://solides.com.br/termos-de-uso/ : contrato con empresas cliente (3.3 prohibe al cliente copiar textos del software); nada para visitantes. Solides ofrece ademas un MCP de vagas para candidatos (https://solides.com.br/lp/mcp-solides-vagas/) | full |
-| BambooHR | `/careers/list` y `/careers/{id}/detail` del tenant, los que usa su pagina de empleo | tenant: `User-Agent: * / Disallow:` (todo permitido) | https://www.bamboohr.com/legal/terms-of-service 4.2: prohibe a los CLIENTES copiar contenido del Servicio con robots. No somos clientes, pero por prudencia `link_only` | link_only |
-| HiringRoom | HTML de `{slug}.hiringroom.com/jobs` y de cada vacante (sin JSON-LD) | tenant 404 (sin restriccion); `hiringroom.com`: `Allow: /`, solo `Disallow` de `/demo/api-next/` y `/home/api-next/` | https://hiringroom.com/hiringroom/terminos_y_condiciones : la "reproduccion y/o comercializacion no autorizada del Contenido" es ilegal. Por eso `link_only` (no guardamos el texto) | link_only |
+| Pinpoint | `postings.json`, documented: https://developers.pinpointhq.com/docs/jobs-json-endpoint ("can be fetched client side", no key) | `{slug}.pinpointhq.com/robots.txt`: only `Disallow: /mydata, /admin, /companies` | https://www.pinpointhq.com/legal : contract with customers, no clause on automated reading | full |
+| Solides | JSON read by the company's careers page (`apigw.solides.com.br/jobs/v3/...`) | `{slug}.vagas.solides.com.br/robots.txt` 404, `apigw.solides.com.br/robots.txt` 403 (no restriction, RFC 9309); `vagas.solides.com.br` allows `/` to `*` | https://solides.com.br/termos-de-uso/ : contract with customer companies (3.3 forbids the customer from copying text from the software); nothing for visitors. Solides also offers a job-openings MCP for candidates (https://solides.com.br/lp/mcp-solides-vagas/) | full |
+| BambooHR | The tenant's `/careers/list` and `/careers/{id}/detail`, the ones its careers page uses | tenant: `User-Agent: * / Disallow:` (everything allowed) | https://www.bamboohr.com/legal/terms-of-service 4.2: forbids CUSTOMERS from copying Service content with robots. We are not customers, but out of caution `link_only` | link_only |
+| HiringRoom | HTML of `{slug}.hiringroom.com/jobs` and of each opening (no JSON-LD) | tenant 404 (no restriction); `hiringroom.com`: `Allow: /`, only `Disallow` of `/demo/api-next/` and `/home/api-next/` | https://hiringroom.com/hiringroom/terminos_y_condiciones : "reproduccion y/o comercializacion no autorizada del Contenido" (unauthorized reproduction and/or commercialization of the Content) is illegal. Hence `link_only` (we do not store the text) | link_only |
 
-Primera corrida local (2026-12-03, `discover.py probe` 10 min + HiringRoom paginado): Pinpoint 39 boards / 3.623 ofertas (46 elegibles para Peru), Solides 228 / 2.450 (9), BambooHR 83 / 1.137 (0), HiringRoom 71 / 1.128 (85). Quedan candidatos sin probar (BambooHR unos 3.400, Pinpoint unos 330, Solides unos 225): `python discover.py probe --ats bamboohr,pinpoint,solides --limit 4000`.
+First local run (2026-12-03, `discover.py probe` 10 min + paginated HiringRoom): Pinpoint 39 boards / 3,623 postings (46 eligible for Peru), Solides 228 / 2,450 (9), BambooHR 83 / 1,137 (0), HiringRoom 71 / 1,128 (85). Candidates still unprobed (BambooHR about 3,400, Pinpoint about 330, Solides about 225): `python discover.py probe --ats bamboohr,pinpoint,solides --limit 4000`.
 
-Evaluadas y NO implementadas:
+Evaluated and NOT implemented:
 
-| Fuente | Por que |
+| Source | Why |
 |---|---|
-| Gupy (Brasil, la mas grande de LATAM) | Datos y robots si: `{slug}.gupy.io` trae todas las vacantes en `__NEXT_DATA__` y robots solo prohibe `/companies` y `/candidates`. Pero los terminos (https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos, que aplican tambien a "Usuarios em geral") prohiben "agregar, copiar ou duplicar partes do Gupy ..., incluindo oportunidades de trabalho". Camino: pedir permiso o una integracion de distribucion de vacantes a Gupy |
-| Breezy HR | `{slug}.breezy.hr/json` funciona y robots lo permite, pero los terminos (https://breezy.hr/terms, seccion 5) prohiben "access or search the Service by any means other than our publicly supported interfaces (for example, scraping)" y el `/json` no esta documentado |
-| Rippling | `ats.rippling.com/api/v2/board/{slug}/jobs` funciona y robots solo prohibe `/internal/`. Terminos no verificados: https://app.rippling.com/legal/user no carga sin JavaScript. Pendiente de leer antes de implementar |
-| Buk | robots `User-agent: * Disallow: /` (solo permite bots nombrados) |
-| Factorial | robots `Disallow: /` en `api.factorialhr.com` y en los tenants `*.factorialhr.com` |
-| iCIMS | 2.746 hosts en Common Crawl; robots permite `/jobs/*` y publica sitemap; cada oferta trae JSON-LD, pero cuesta un request por oferta. Terminos sin revisar. Candidato siguiente (GitHub usa iCIMS) |
-| Jobvite, Comeet, Homerun | Volumen bajo en Common Crawl (Homerun 48 hosts) o sin revisar terminos; no se implementaron |
+| Gupy (Brazil, the largest in LATAM) | Data and robots yes: `{slug}.gupy.io` has every opening in `__NEXT_DATA__` and robots only forbids `/companies` and `/candidates`. But the terms (https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos, which also apply to "Usuarios em geral") forbid "agregar, copiar ou duplicar partes do Gupy ..., incluindo oportunidades de trabalho". Path: ask Gupy for permission or for a job-distribution integration |
+| Breezy HR | `{slug}.breezy.hr/json` works and robots allows it, but the terms (https://breezy.hr/terms, section 5) forbid "access or search the Service by any means other than our publicly supported interfaces (for example, scraping)" and `/json` is not documented |
+| Rippling | `ats.rippling.com/api/v2/board/{slug}/jobs` works and robots only forbids `/internal/`. Terms not verified: https://app.rippling.com/legal/user does not load without JavaScript. Must be read before implementing |
+| Buk | robots `User-agent: * Disallow: /` (only allows named bots) |
+| Factorial | robots `Disallow: /` on `api.factorialhr.com` and on the `*.factorialhr.com` tenants |
+| iCIMS | 2,746 hosts in Common Crawl; robots allows `/jobs/*` and publishes a sitemap; each posting has JSON-LD, but it costs one request per posting. Terms not reviewed. Next candidate (GitHub uses iCIMS) |
+| Jobvite, Comeet, Homerun | Low volume in Common Crawl (Homerun 48 hosts) or terms not reviewed; not implemented |
 
-## Sitios de empleo propios con schema.org JobPosting (fuente `jsonld`, 2026-12-04)
+## Company career sites with schema.org JobPosting (source `jsonld`, 2026-12-04)
 
-`sources/jsonld_site.py` lee el sitio de empleo de una empresa (o reclutadora) que publica `JobPosting` en JSON-LD. Un board por host (`jsonld:niuro.io`); su configuracion va en `companies.config` y se agrega a mano, despues de leer el robots.txt del sitio:
+`sources/jsonld_site.py` reads the career site of a company (or recruiter) that publishes `JobPosting` in JSON-LD. One board per host (`jsonld:niuro.io`); its configuration goes in `companies.config` and it is added by hand, after reading the site's robots.txt:
 
 ```
 python crawl.py --add-jsonld https://niuro.io/jobs/ --jobs-sitemap https://niuro.io/sitemap-jobs.xml --recruiter
 ```
 
-- URLs de ofertas: del sitemap (o indice de sitemaps del mismo host); si no hay, de la pagina de listado (su `ItemList`, o sus enlaces bajo la ruta del listado), o las `JobPosting` incrustadas en el listado. `--job-pattern` (regex sobre la ruta) es opcional; sin el, se descarta la URL que es prefijo de otras (la pagina indice `/jobs/`).
-- Cada pagina se baja una vez y su JobPosting queda en `site_pages`; se vuelve a bajar solo si es nueva, si cambio su `<lastmod>`, si fallo la ultima vez, o (sin lastmod) cada 72 h. Tope 200 paginas por corrida, nuevas primero. 2 s entre requests al sitio, robots en cada host, nuestro User-Agent.
-- Cierre: el listado es completo, asi que una oferta que sale del sitemap se cierra al instante; tambien una pagina 404/410, una sin JobPosting o con `validThrough` vencido. Un sitemap vacio o un sitemap hijo que falla no cierra nada.
-- Nunca se baja nada de Indeed, LinkedIn, Computrabajo, Bumeran, Get on Board, Gupy, Breezy, Buk ni Factorial (`BLOCKED_DOMAINS`), ni URLs de otro host que el del board.
-- Mapeo: `title`, `description` (texto, 4.000 caracteres guardados, la web muestra 600), `datePosted` (exact; approx si es solo un dia), `validThrough`, `employmentType`, `hiringOrganization.name`, `jobLocation`, `jobLocationType` TELECOMMUTE = remoto, `applicantLocationRequirements` (nombres o codigos ISO; en un remoto son los paises que pueden postular y la direccion de oficina no se clasifica), `baseSalary`; `apply_url` = el enlace "Apply/Postular" de la pagina.
+- Posting URLs: from the sitemap (or a sitemap index on the same host); if there is none, from the listing page (its `ItemList`, or its links under the listing path), or the `JobPosting` entries embedded in the listing. `--job-pattern` (regex on the path) is optional; without it, the URL that is a prefix of the others (the `/jobs/` index page) is discarded.
+- Each page is fetched once and its JobPosting is kept in `site_pages`; it is fetched again only if it is new, if its `<lastmod>` changed, if it failed last time, or (without lastmod) every 72 h. Cap of 200 pages per run, new ones first. 2 s between requests to the site, robots on each host, our User-Agent.
+- Closing: the listing is complete, so a posting that leaves the sitemap is closed immediately; also a 404/410 page, one without JobPosting or with an expired `validThrough`. An empty sitemap or a failing child sitemap closes nothing.
+- Nothing is ever fetched from Indeed, LinkedIn, Computrabajo, Bumeran, Get on Board, Gupy, Breezy, Buk or Factorial (`BLOCKED_DOMAINS`), nor URLs on a host other than the board's.
+- Mapping: `title`, `description` (text, 4,000 characters stored, the site shows 600), `datePosted` (exact; approx if it is only a day), `validThrough`, `employmentType`, `hiringOrganization.name`, `jobLocation`, `jobLocationType` TELECOMMUTE = remote, `applicantLocationRequirements` (names or ISO codes; on a remote posting these are the countries that can apply and the office address is not classified), `baseSalary`; `apply_url` = the page's "Apply/Postular" link.
 
-Niuro (niuro.io), primera corrida 2026-12-04: robots permite `*` salvo `/cdn-cgi/` (Content-Signal search=yes, ai-train=no, use=reference). 45 URLs en el sitemap, 11 con JobPosting (las 11 remotas para 18 paises de LATAM); las otras 34 paginas son ofertas reales sin datos estructurados (por ejemplo presenciales en Santa Clara) y no se guardan. Niuro recluta para terceros: `kind='recruiter'`.
+Niuro (niuro.io), first run 2026-12-04: robots allows `*` except `/cdn-cgi/` (Content-Signal search=yes, ai-train=no, use=reference). 45 URLs in the sitemap, 11 with JobPosting (all 11 remote for 18 LATAM countries); the other 34 pages are real postings without structured data (for example on-site in Santa Clara) and are not stored. Niuro recruits for third parties: `kind='recruiter'`.
 
-Microdata (SAP SuccessFactors Career Site Builder): si una pagina no trae `JobPosting` en JSON-LD, `sources/microdata.py` lee `itemscope`/`itemtype`/`itemprop` (HTMLParser de la stdlib) y entrega el mismo dict, asi que `jsonld_site` sirve para los dos. Antamina (mastalento.antamina.com), primera corrida 2026-12-04: robots solo prohibe `/applybutton/`, `/talentcommunity/`, `/services/`, `/preapply/` y similares; `/sitemap.xml` lista las 6 ofertas, las 6 en Peru y en castellano. Se agrega con `--jobs-sitemap https://mastalento.antamina.com/sitemap.xml --job-pattern '^/job/'`.
+Microdata (SAP SuccessFactors Career Site Builder): if a page has no `JobPosting` in JSON-LD, `sources/microdata.py` reads `itemscope`/`itemtype`/`itemprop` (stdlib HTMLParser) and returns the same dict, so `jsonld_site` works for both. Antamina (mastalento.antamina.com), first run 2026-12-04: robots only forbids `/applybutton/`, `/talentcommunity/`, `/services/`, `/preapply/` and similar; `/sitemap.xml` lists the 6 postings, all 6 in Peru and in Spanish. Added with `--jobs-sitemap https://mastalento.antamina.com/sitemap.xml --job-pattern '^/job/'`.
 
-URLs: `net.Client` envia toda URL codificada (`net.safe_url`: ruta y query en UTF-8 con %, host en IDNA, idempotente si ya venia codificada); las reglas de robots.txt se comparan con esa ruta codificada.
+URLs: `net.Client` sends every URL encoded (`net.safe_url`: path and query in UTF-8 with %, host in IDNA, idempotent if already encoded); robots.txt rules are compared against that encoded path.
 
-## Robots y fuentes saltadas
+## Robots and skipped sources
 
-- SmartRecruiters: `api.smartrecruiters.com` tiene `User-agent: * Disallow: /`. No hay modulo.
-- Dover: robots permite los sitemaps y las paginas de oferta, pero las paginas son un cascaron JavaScript sin datos (sin JSON-LD) y los datos viven en `/api/`, que robots prohibe (tambien `/.well-known/`). Solo se guarda el censo en `companies` (`status='census'`, `jobs_count`).
-- JOIN: el sitemap `sitemap-jobs-index.xml` responde 403; se usa el de empresas.
-- El parser de robots entiende comodines: antes `Disallow: /*/lp/` de join.com se leia como `Disallow: /`.
+- SmartRecruiters: `api.smartrecruiters.com` has `User-agent: * Disallow: /`. There is no module.
+- Dover: robots allows the sitemaps and the posting pages, but the pages are a JavaScript shell with no data (no JSON-LD) and the data lives in `/api/`, which robots forbids (also `/.well-known/`). Only the census is stored in `companies` (`status='census'`, `jobs_count`).
+- JOIN: the sitemap `sitemap-jobs-index.xml` answers 403; the companies one is used.
+- The robots parser understands wildcards: previously join.com's `Disallow: /*/lp/` was read as `Disallow: /`.
 
-## Reglas de elegibilidad (resumen)
+## Eligibility rules (summary)
 
-- "North America", "NAMER": US + CA (MX solo si el texto lo dice). No incluye LATAM.
-- "Remote (US)", "Remote - USA", "US Only": solo US.
-- "Americas", "AMER": se guarda region AMER con `needs_review=1`, nunca como LATAM ni como lista de paises. Solo si la descripcion nombra paises se guardan esos paises.
-- "LATAM" sin paises: region LATAM. "LATAM (Brasil, Mexico)": esos paises.
-- "must reside in X", "authorized to work in X", "debe residir en X": restringe a X.
-- "worldwide", "anywhere in the world", "Remote, Global": global, pero en la descripcion solo cuenta si la frase habla del candidato o del puesto ("you can work from anywhere", "we hire anywhere", "open to candidates anywhere"). Si el sujeto es la empresa, sus clientes o negocios ("powering businesses all over the world", "start a business from anywhere") no cuenta.
-- Ubicaciones de relleno (`N/A`, `na`, `LOCATION`, `TBD`, vacio) se ignoran; sin otra pista queda `unknown` y `needs_review`.
-- "Remote" solo: se lee la descripcion; si no dice nada, `unknown` y `needs_review`.
-- Titulo: una palabra del titulo describe el alcance del puesto, no quien puede postular. El titulo nunca hace una oferta global ni de region ("Global Portfolio Manager", "Sr. Director, Americas Partner Sales", "Sr Manager, LATAM Controller", "... - EMEA Remote" quedan sin alcance). Solo aporta un PAIS cuando un trozo del titulo es nada mas que un lugar: "(Remote, Peru)", "- Lima", ", UK", "Syracuse, NY". "Account Manager India" no cuenta. Si el titulo es la unica fuente, `needs_review=1`; lo confirma la descripcion o el pais del ATS. En remotas, un pais del titulo manda sobre la ciudad de la oficina (tambien con `needs_review`).
-- Ashby: se usa `workplaceType`, nunca `isRemote` (falla en 68% de los casos).
-- Workable: si todas las ubicaciones son `hidden`, el pais es solo un ancla; se usa el pais del titulo o la descripcion, y si no alcanza queda `needs_review`.
-- Si el string de ubicacion y la descripcion no coinciden, se mantiene el string, se guardan ambas citas y se marca `needs_review`.
-- Consultas: `classify.eligible_for(job, "PE")`, sobre los campos guardados (nunca relee `evidence`, que puede ser el titulo). Sin `needs_review`: global, el pais listado, o una region guardada que lo contiene (LATAM, EU, NA, EMEA, MENA, AFRICA, APAC; `geo.QUERY_REGION_MEMBERS`). Con `needs_review=1`: solo el pais listado o LATAM, EU, NA. AMER nunca alcanza. El filtro `pais` de `radar/web/queries.py` es la misma regla en SQL.
-- Charset: el texto se decodifica con el charset de la respuesta (UTF-8 si no declara; un cuerpo UTF-8 valido rotulado latin-1 se lee como UTF-8) y el JSON siempre como UTF-8. `build_job` repara mojibake ("Ã©" a "é"), asi que una nueva bajada corrige la fila.
+- "North America", "NAMER": US + CA (MX only if the text says so). Does not include LATAM.
+- "Remote (US)", "Remote - USA", "US Only": US only.
+- "Americas", "AMER": stored as region AMER with `needs_review=1`, never as LATAM or as a country list. Only if the description names countries are those countries stored.
+- "LATAM" without countries: region LATAM. "LATAM (Brasil, Mexico)": those countries.
+- "must reside in X", "authorized to work in X", "debe residir en X": restricts to X.
+- "worldwide", "anywhere in the world", "Remote, Global": global, but in the description it only counts if the phrase is about the candidate or the role ("you can work from anywhere", "we hire anywhere", "open to candidates anywhere"). If the subject is the company, its customers or businesses ("powering businesses all over the world", "start a business from anywhere") it does not count.
+- Placeholder locations (`N/A`, `na`, `LOCATION`, `TBD`, empty) are ignored; with no other clue it stays `unknown` and `needs_review`.
+- "Remote" alone: the description is read; if it says nothing, `unknown` and `needs_review`.
+- Title: a word in the title describes the scope of the role, not who can apply. The title never makes a posting global or regional ("Global Portfolio Manager", "Sr. Director, Americas Partner Sales", "Sr Manager, LATAM Controller", "... - EMEA Remote" stay without scope). It only contributes a COUNTRY when a piece of the title is nothing but a place: "(Remote, Peru)", "- Lima", ", UK", "Syracuse, NY". "Account Manager India" does not count. If the title is the only source, `needs_review=1`; the description or the ATS country confirms it. On remote postings, a country in the title overrides the office city (also with `needs_review`).
+- Ashby: `workplaceType` is used, never `isRemote` (wrong in 68% of cases).
+- Workable: if all locations are `hidden`, the country is only an anchor; the country from the title or the description is used, and if that is not enough it stays `needs_review`.
+- If the location string and the description disagree, the string is kept, both quotes are stored and it is marked `needs_review`.
+- Queries: `classify.eligible_for(job, "PE")`, on the stored fields (never rereads `evidence`, which may be the title). Without `needs_review`: global, the listed country, or a stored region that contains it (LATAM, EU, NA, EMEA, MENA, AFRICA, APAC; `geo.QUERY_REGION_MEMBERS`). With `needs_review=1`: only the listed country or LATAM, EU, NA. AMER never qualifies. The `pais` filter in `radar/web/queries.py` is the same rule in SQL.
+- Charset: text is decoded with the response charset (UTF-8 if none is declared; a valid UTF-8 body labeled latin-1 is read as UTF-8) and JSON always as UTF-8. `build_job` repairs mojibake ("Ã©" to "é"), so a new fetch fixes the row.
 
-## Habilidades, cargos y seniority (`skillmatch.py`, `skills_pass.py`)
+## Skills, job titles and seniority (`skillmatch.py`, `skills_pass.py`)
 
-Sin IA: diccionario + reglas, deterministico y explicable. El mismo algoritmo se portara 1:1 al navegador (fase 2, el CV se lee en el cliente y nunca se sube), por eso todo son datos en tres JSON:
+No AI: dictionary + rules, deterministic and explainable. The same algorithm will be ported 1:1 to the browser (phase 2, the CV is read on the client and never uploaded), which is why everything is data in three JSON files:
 
-| Archivo | Que es |
+| File | What it is |
 |---|---|
-| `skills/skills.json` | 624 habilidades (id, categoria, etiqueta es/en, id ESCO si existe, `broad`, `implies`), ~7.000 frases en en/es/pt/de/fr/nl con sus reglas y 230 patrones de parafrasis |
-| `skills/titles.json` | ~80 familias de cargos con ~4.000 frases (incluye formas de ESCO) |
-| `skills/rules.json` | grupos de contexto, palabras de seniority, patrones de anos de experiencia, encabezados de secciones, guardas |
-| `skills/curated_*.txt` | fuente escrita a mano (una linea por habilidad: `id\|cat\|es\|en\|terminos\|pista ESCO`) |
-| `skills/curated_para.txt` | patrones de parafrasis verbo + objeto (`id \| manag*/own ~3 key/strategic accounts`) |
-| `skills/curated_meta.txt` | metadatos para el matching de la fase 2: `broad` (habilidad generica, pesa menos) e `implies` (postgresql -> sql, react -> javascript, pytorch -> machine_learning) |
-| `skills/esco_labels.json`, `skills/fetch_esco.py` | etiquetas multilingues de ESCO usadas (API publica, sin cuenta) |
-| `skills/build.py` | compila curated + ESCO a `skills.json` / `titles.json` con un hash de version |
+| `skills/skills.json` | 624 skills (id, category, es/en label, ESCO id if any, `broad`, `implies`), ~7,000 phrases in en/es/pt/de/fr/nl with their rules and 230 paraphrase patterns |
+| `skills/titles.json` | ~80 job title families with ~4,000 phrases (includes ESCO forms) |
+| `skills/rules.json` | context groups, seniority words, years-of-experience patterns, section headings, guards |
+| `skills/curated_*.txt` | hand-written source (one line per skill: `id\|cat\|es\|en\|terminos\|pista ESCO`) |
+| `skills/curated_para.txt` | verb + object paraphrase patterns (`id \| manag*/own ~3 key/strategic accounts`) |
+| `skills/curated_meta.txt` | metadata for phase 2 matching: `broad` (generic skill, weighs less) and `implies` (postgresql -> sql, react -> javascript, pytorch -> machine_learning) |
+| `skills/esco_labels.json`, `skills/fetch_esco.py` | multilingual ESCO labels used (public API, no account) |
+| `skills/build.py` | compiles curated + ESCO into `skills.json` / `titles.json` with a version hash |
 
-Algoritmo (detalle exacto en el docstring de `skillmatch.py`): tokens del texto original (`node.js`, `c++`, `.net`, `r&d` quedan enteros; las elisiones `l'anglais` se cortan), plegado sin acentos, busqueda de la frase mas larga en un trie (con plural `-s`/`-es`), y reglas por termino: mayusculas exactas (`=Go`, `=R`, `=Swift`), vetos por palabra anterior/siguiente, y contexto (por ejemplo `Go` solo cerca de otro lenguaje o de palabras de programacion; `Excel` no en "excel at"; `English` solo cerca de "fluent", "nivel", "C1"). Capa de parafrasis (paso 5b): patrones precisos verbo + objeto en en/es/pt/de/fr ("manage/grow key accounts", "gerir a carteira de clientes", "build dashboards", "write SQL queries", "on-call rotation", "ship features in React"), con huecos de 0 a 3 tokens que nunca cruzan un punto, dos puntos ni salto de linea; cada patron se conservo solo si en los conjuntos de ajuste aporto mas aciertos que errores. `technical_support` ya no sale de cualquier "troubleshoot": pide "technical support / soporte tecnico" o "troubleshooting" cerca de palabras de soporte (grupo `techsupport`: support, tickets, helpdesk, Zendesk...). Guardas globales: nombres de equipos o empresas ("Product Management team", "equipo de reclutamiento", "... Solutions"), campos de estudio ("degree in Nursing", "... or a related field"). Secciones: requisitos / deseable / funciones / empresa-beneficios / formacion; lo que solo aparece en el bloque de la empresa o beneficios se descarta. Seniority por palabras del titulo (o por anos: 0-1 junior, 2-4 mid, 5+ senior) y `years_min` por frases "N+ years / N anos de experiencia".
+Algorithm (exact detail in the `skillmatch.py` docstring): tokens from the original text (`node.js`, `c++`, `.net`, `r&d` stay whole; elisions like `l'anglais` are split), accent folding, longest-phrase lookup in a trie (with `-s`/`-es` plural), and per-term rules: exact case (`=Go`, `=R`, `=Swift`), vetoes by previous/next word, and context (for example `Go` only near another language or programming words; `Excel` not in "excel at"; `English` only near "fluent", "nivel", "C1"). Paraphrase layer (step 5b): precise verb + object patterns in en/es/pt/de/fr ("manage/grow key accounts", "gerir a carteira de clientes", "build dashboards", "write SQL queries", "on-call rotation", "ship features in React"), with gaps of 0 to 3 tokens that never cross a period, colon or line break; each pattern was kept only if it added more hits than errors on the tuning sets. `technical_support` no longer comes from any "troubleshoot": it requires "technical support / soporte tecnico" or "troubleshooting" near support words (group `techsupport`: support, tickets, helpdesk, Zendesk...). Global guards: team or company names ("Product Management team", "equipo de reclutamiento", "... Solutions"), fields of study ("degree in Nursing", "... or a related field"). Sections: requirements / nice-to-have / duties / company-benefits / education; anything that only appears in the company or benefits block is discarded. Seniority from title words (or from years: 0-1 junior, 2-4 mid, 5+ senior) and `years_min` from phrases like "N+ years / N anos de experiencia".
 
-    python skills/build.py                      # recompila los JSON despues de editar curated_*.txt o rules.json
-    python skills_pass.py --db data/jobs.db     # incremental (huella de texto + version de taxonomia)
+    python skills/build.py                      # recompiles the JSON after editing curated_*.txt or rules.json
+    python skills_pass.py --db data/jobs.db     # incremental (text fingerprint + taxonomy version)
     python tests/skills_eval/eval_skills.py --split heldout [--adjudicated] [--errors]
 
-Tabla `job_skills(job_id, skills, required, nice, titles, seniority, years_min, checked_at, text_fp)`. `crawl.py` corre `quality.run` y luego `skills_pass.run` al final de cada corrida, con la misma conexion y un tope `--post-minutes` (4 por defecto; `--no-post` los salta). Una corrida completa cortada por el tope sigue donde quedo (`skills_meta.all_cursor`). Velocidad: ~6 ms por oferta en local con la capa de parafrasis (~25 min para 263k ofertas la primera vez tras un cambio de taxonomia, repartidos en varias corridas por el tope; despues solo las nuevas o cambiadas).
+Table `job_skills(job_id, skills, required, nice, titles, seniority, years_min, checked_at, text_fp)`. `crawl.py` runs `quality.run` and then `skills_pass.run` at the end of each run, with the same connection and a `--post-minutes` cap (4 by default; `--no-post` skips them). A full pass cut by the cap resumes where it stopped (`skills_meta.all_cursor`). Speed: ~6 ms per posting locally with the paraphrase layer (~25 min for 263k postings the first time after a taxonomy change, spread over several runs by the cap; afterwards only new or changed ones).
 
-Precision (evaluacion con etiquetas a mano, ver `tests/skills_eval/`; taxonomia v2 del 2026-12-03): el conjunto reservado nuevo `heldout2` (60 ofertas: 25 en, 15 es, 8 pt, 6 de, 6 fr, 11 familias, muestra con semilla fija, etiquetado a ciegas y evaluado una sola vez) da precision 0,80 y recall 0,73 crudos; 0,84 / 0,75 con adjudicacion ciega de los desacuerdos. Ingles 0,81 / 0,77, espanol 0,88 / 0,79, aleman 0,94 / 0,78, frances 0,78 / 0,76, portugues 0,88 / 0,61 (adjudicado). La taxonomia anterior en las mismas 60 ofertas: 0,82 / 0,69 crudos. La meta (0,90 / 0,75 en en y es) se cumple en recall pero no en precision: `tests/test_skills_eval.py` la marca como fallo esperado sobre `heldout2` y protege los niveles actuales de todos los conjuntos contra regresiones. El `heldout` anterior ya se habia mirado en informes y ahora es un conjunto de ajuste mas (con `dev3`, `dev4`, `dev5`, cada uno medido a ciegas antes de ajustar). Velocidad tras v2: ~6 ms por oferta.
+Precision (evaluation with hand labels, see `tests/skills_eval/`; taxonomy v2 of 2026-12-03): the new held-out set `heldout2` (60 postings: 25 en, 15 es, 8 pt, 6 de, 6 fr, 11 families, fixed-seed sample, labeled blind and evaluated only once) gives precision 0.80 and recall 0.73 raw; 0.84 / 0.75 with blind adjudication of disagreements. English 0.81 / 0.77, Spanish 0.88 / 0.79, German 0.94 / 0.78, French 0.78 / 0.76, Portuguese 0.88 / 0.61 (adjudicated). The previous taxonomy on the same 60 postings: 0.82 / 0.69 raw. The target (0.90 / 0.75 on en and es) is met for recall but not for precision: `tests/test_skills_eval.py` marks it as an expected failure on `heldout2` and guards the current levels of all sets against regressions. The previous `heldout` had already been looked at in reports and is now one more tuning set (with `dev3`, `dev4`, `dev5`, each measured blind before tuning). Speed after v2: ~6 ms per posting.
 
-Fuente y licencia: ESCO (European Skills, Competences, Qualifications and Occupations), Comision Europea, https://esco.ec.europa.eu, contenido de la UE bajo CC BY 4.0 (aviso https://esco.ec.europa.eu/en/copyright-notice-esco-skills-competences). Atribucion a mostrar en la web: "Este servicio usa la clasificacion ESCO de la Comision Europea." Cambios: subconjunto seleccionado, etiquetas filtradas y combinadas con terminos escritos a mano.
+Source and license: ESCO (European Skills, Competences, Qualifications and Occupations), European Commission, https://esco.ec.europa.eu, EU content under CC BY 4.0 (notice https://esco.ec.europa.eu/en/copyright-notice-esco-skills-competences). Attribution to show on the site: "Este servicio usa la clasificacion ESCO de la Comision Europea." (This service uses the European Commission's ESCO classification.) Changes: selected subset, labels filtered and combined with hand-written terms.
 
-## Limites conocidos
+## Known limits
 
-- La adivinanza de slug puede dar con otra empresa que usa el mismo slug (se guarda `board_name` de Greenhouse para revisar).
-- Workday: la API no documentada puede cambiar; el listado se topa en 2000; `posted_at` es solo el dia. Responde 429 aun a 1 request por segundo: en la corrida del 2026-12-02, 14 de 18 sitios quedaron parciales (nada se cerro). Sin detalle no hay descripcion y muchas ofertas no traen ubicacion ("2 Locations"), por eso su `needs_review` es alto. Un codigo ISO al inicio ("PH, Taguig") se usa como pais.
-- Personio, Teamtailor y Recruitee por adivinanza de slug sobre YC: 6 boards en 212 empresas, y slugs genericos (`escape`, `picnic`, `joy`) pueden ser otra empresa. Un tenant inexistente de Personio responde robots `Disallow: /` y queda como `blocked`.
-- JazzHR y JOIN: sin detalle (por el tope `--details`) no hay descripcion; la elegibilidad sale solo de la ubicacion.
-- El salario en texto libre solo se toma si hay un rango con simbolo de moneda, palabras de contexto y periodo claro.
-- Ciudades: solo una lista de ciudades comunes en tech. Extender `geo.py` segun lo que salga en `needs_review`.
+- The slug guess can hit another company that uses the same slug (Greenhouse `board_name` is stored for review).
+- Workday: the undocumented API may change; the listing is capped at 2000; `posted_at` is only the day. It answers 429 even at 1 request per second: in the 2026-12-02 run, 14 of 18 sites stayed partial (nothing was closed). Without detail there is no description and many postings have no location ("2 Locations"), which is why its `needs_review` is high. An ISO code at the start ("PH, Taguig") is used as the country.
+- Personio, Teamtailor and Recruitee by slug guess over YC: 6 boards in 212 companies, and generic slugs (`escape`, `picnic`, `joy`) may be another company. A nonexistent Personio tenant answers robots `Disallow: /` and is stored as `blocked`.
+- JazzHR and JOIN: without detail (due to the `--details` cap) there is no description; eligibility comes only from the location.
+- Free-text salary is only taken if there is a range with a currency symbol, context words and a clear period.
+- Cities: only a list of cities common in tech. Extend `geo.py` based on what shows up in `needs_review`.
