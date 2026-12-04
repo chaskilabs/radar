@@ -1,0 +1,917 @@
+{
+ "_doc": "Functional area (two levels: area and specialty) and level of a job, by rules over the title, the ATS department and the job's detected skills (engine/areamatch.py; JS port in web/tools/skillmatch.src.js). No AI. Phrases are written in plain text and tokenised + folded like skillmatch (accents and case do not matter); a token ending in '*' matches any folded token starting with the text before it (3+ characters); a token starting with '=' must equal the original token exactly (case-sensitive, used for roman numerals). terms weigh 2, weak terms 1, department matches count dept_weight times. 'void' phrases only consume their tokens; 'veto' phrases also turn off the department and skills fallbacks (open applications, talent pools). A target is 'area' or 'area.specialty'.",
+ "areas": [
+  {"id": "tecnologia", "es": "Tecnología", "specs": [
+   {"id": "software", "es": "Desarrollo de software"},
+   {"id": "datos", "es": "Datos e IA"},
+   {"id": "infra", "es": "Infraestructura y cloud"},
+   {"id": "seguridad", "es": "Ciberseguridad"},
+   {"id": "qa", "es": "Calidad de software (QA)"},
+   {"id": "soporte_ti", "es": "Soporte TI"},
+   {"id": "producto", "es": "Producto"},
+   {"id": "erp", "es": "Sistemas empresariales (ERP, CRM)"}]},
+  {"id": "operaciones", "es": "Operaciones", "specs": [
+   {"id": "procesos", "es": "Procesos y mejora continua"},
+   {"id": "logistica", "es": "Logística y cadena de suministro"},
+   {"id": "calidad", "es": "Calidad"},
+   {"id": "produccion", "es": "Producción y manufactura"},
+   {"id": "compras", "es": "Compras y abastecimiento"},
+   {"id": "proyectos", "es": "Gestión de proyectos"},
+   {"id": "hse", "es": "Seguridad y salud en el trabajo"}]},
+  {"id": "finanzas", "es": "Finanzas", "specs": [
+   {"id": "contabilidad", "es": "Contabilidad"},
+   {"id": "tesoreria", "es": "Tesorería y cobranzas"},
+   {"id": "auditoria", "es": "Auditoría y control interno"},
+   {"id": "planeamiento", "es": "Planeamiento financiero"},
+   {"id": "impuestos", "es": "Impuestos"},
+   {"id": "riesgos", "es": "Riesgos y crédito"},
+   {"id": "inversiones", "es": "Inversiones y banca"}]},
+  {"id": "personas", "es": "Personas (RR. HH.)", "specs": [
+   {"id": "reclutamiento", "es": "Reclutamiento y selección"},
+   {"id": "compensaciones", "es": "Compensaciones y nómina"},
+   {"id": "desarrollo", "es": "Capacitación y desarrollo"},
+   {"id": "gestion", "es": "Gestión de personas y relaciones laborales"}]},
+  {"id": "comercial", "es": "Comercial y ventas", "specs": [
+   {"id": "ventas", "es": "Ventas y cuentas"},
+   {"id": "desarrollo_negocio", "es": "Desarrollo de negocios y alianzas"},
+   {"id": "preventa", "es": "Preventa y soluciones"},
+   {"id": "operaciones_comerciales", "es": "Operaciones comerciales"},
+   {"id": "tienda", "es": "Venta en tienda"}]},
+  {"id": "marketing", "es": "Marketing", "specs": [
+   {"id": "digital", "es": "Marketing digital y crecimiento"},
+   {"id": "contenido", "es": "Contenido y comunicación"},
+   {"id": "marca", "es": "Marca y marketing de producto"},
+   {"id": "investigacion", "es": "Investigación de mercados"}]},
+  {"id": "atencion", "es": "Atención al cliente", "specs": [
+   {"id": "soporte", "es": "Servicio y soporte al cliente"},
+   {"id": "exito", "es": "Éxito del cliente"},
+   {"id": "implementacion", "es": "Implementación y onboarding"}]},
+  {"id": "salud", "es": "Salud", "specs": [
+   {"id": "medicina", "es": "Medicina"},
+   {"id": "enfermeria", "es": "Enfermería"},
+   {"id": "terapias", "es": "Terapias, psicología y rehabilitación"},
+   {"id": "farmacia", "es": "Farmacia"},
+   {"id": "diagnostico", "es": "Laboratorio clínico y diagnóstico"},
+   {"id": "cuidado", "es": "Cuidado y asistencia"},
+   {"id": "odontologia", "es": "Odontología"},
+   {"id": "veterinaria", "es": "Veterinaria"}]},
+  {"id": "ciencia", "es": "Ciencia e investigación", "specs": [
+   {"id": "laboratorio", "es": "Laboratorio e investigación científica"},
+   {"id": "clinica", "es": "Investigación clínica"},
+   {"id": "regulatorio", "es": "Asuntos regulatorios"}]},
+  {"id": "legal", "es": "Legal", "specs": [
+   {"id": "corporativo", "es": "Derecho corporativo y contratos"},
+   {"id": "cumplimiento", "es": "Cumplimiento y privacidad"},
+   {"id": "litigios", "es": "Litigios"},
+   {"id": "propiedad_intelectual", "es": "Propiedad intelectual"}]},
+  {"id": "educacion", "es": "Educación", "specs": [
+   {"id": "docencia", "es": "Docencia"},
+   {"id": "diseno_instruccional", "es": "Diseño instruccional y e-learning"},
+   {"id": "gestion_educativa", "es": "Gestión educativa"}]},
+  {"id": "ingenieria", "es": "Ingeniería", "specs": [
+   {"id": "mecanica", "es": "Mecánica"},
+   {"id": "electrica", "es": "Eléctrica y electrónica"},
+   {"id": "civil", "es": "Civil y construcción"},
+   {"id": "quimica", "es": "Química y procesos"},
+   {"id": "industrial", "es": "Industrial y manufactura"},
+   {"id": "mantenimiento", "es": "Mantenimiento"},
+   {"id": "energia", "es": "Energía y medio ambiente"},
+   {"id": "minas", "es": "Minería y geología"}]},
+  {"id": "administracion", "es": "Administración", "specs": [
+   {"id": "asistencia", "es": "Asistencia y secretariado"},
+   {"id": "servicios_generales", "es": "Servicios generales e instalaciones"},
+   {"id": "recepcion", "es": "Recepción"}]},
+  {"id": "diseno", "es": "Diseño", "specs": [
+   {"id": "ux", "es": "UX/UI y diseño de producto"},
+   {"id": "grafico", "es": "Diseño gráfico y visual"},
+   {"id": "audiovisual", "es": "Audiovisual y animación"},
+   {"id": "arquitectura", "es": "Arquitectura e interiores"},
+   {"id": "industrial", "es": "Diseño industrial y moda"}]},
+  {"id": "hosteleria", "es": "Hostelería y turismo", "specs": [
+   {"id": "cocina", "es": "Cocina"},
+   {"id": "servicio", "es": "Sala y bar"},
+   {"id": "alojamiento", "es": "Hotelería y alojamiento"},
+   {"id": "turismo", "es": "Turismo y viajes"}]},
+  {"id": "oficios", "es": "Oficios y servicios", "specs": [
+   {"id": "tecnicos", "es": "Técnicos y mantenimiento"},
+   {"id": "construccion", "es": "Construcción y obra"},
+   {"id": "limpieza", "es": "Limpieza"},
+   {"id": "seguridad", "es": "Seguridad y vigilancia"},
+   {"id": "conduccion", "es": "Conducción y reparto"}]},
+  {"id": "estrategia", "es": "Estrategia y consultoría", "specs": [
+   {"id": "consultoria", "es": "Consultoría"},
+   {"id": "estrategia", "es": "Estrategia y desarrollo corporativo"},
+   {"id": "analisis_negocio", "es": "Análisis de negocio"}]}
+ ],
+ "levels": [
+  {"id": "practicas", "es": "Prácticas"},
+  {"id": "junior", "es": "Junior"},
+  {"id": "analista", "es": "Analista"},
+  {"id": "senior", "es": "Senior"},
+  {"id": "jefatura", "es": "Jefatura"},
+  {"id": "gerencia", "es": "Gerencia"},
+  {"id": "direccion", "es": "Dirección"}
+ ],
+ "dept_weight": 0.5,
+ "veto": [
+  "banco de talentos", "banco de talento", "banco de candidatura", "banco de curriculos", "talent pool", "talent community",
+  "unsolicited application*", "spontaneous application*", "open application*", "general application*",
+  "candidatura espontanea", "candidaturas espontaneas", "postulacion espontanea", "build your own role", "postulate aqui",
+  "postulate", "initiativbewerbung", "candidature spontanee", "future opportunities", "future opening*",
+  "programa de talento*", "programa de talentos", "talent program", "programa de trainee*", "programa trainee",
+  "early talent program"],
+ "void": [
+  "training provided", "signing bonus", "hiring now", "hiring immediately", "all genders", "m f d", "f m d", "m w d", "h m",
+  "h m x", "engineer", "engineers", "internship program", "summer internship program", "programa de practicas",
+  "programa de estagio", "internship"],
+ "terms": {
+  "tecnologia.software": [
+   "software", "software engineer", "software engineering", "software development", "software developer", "developer",
+   "developers", "desarrollador*", "desenvolvedor*", "programador*", "programmer", "full stack", "fullstack", "frontend",
+   "front end", "backend", "back end", "web developer", "mobile developer", "ios", "android", "ingeniero de software",
+   "ingeniera de software", "engenheiro de software", "engenheira de software", "engenharia de software",
+   "desarrollo de software", "sde", "swe", "tech lead", "technical lead", "lider tecnico", "engineering manager",
+   "founding engineer", "product engineer", "java", "python", "golang", "react", "node.js", "nodejs", ".net", "php", "ruby",
+   "rails", "c++", "c#", "typescript", "javascript", "angular", "vue", "flutter", "kotlin", "swift", "scala", "rust",
+   "game developer", "game programmer", "gameplay", "embedded software", "firmware", "software architect",
+   "arquitecto de software", "arquiteto de software", "devsecops", "entwickler*", "softwareentwickler*", "developpeur*",
+   "applications developer", "quarkus", "forward deployed", "web3", "blockchain", "smart contract*"],
+  "tecnologia.datos": [
+   "data scientist", "data science", "data engineer", "data engineering", "data analyst", "data analytics",
+   "analytics engineer", "business intelligence", "bi", "machine learning", "ml", "ai", "ia", "ai engineer", "ai research",
+   "ml research", "ml engineer", "inteligencia artificial", "artificial intelligence", "deep learning", "nlp",
+   "computer vision", "llm", "llms", "mlops", "genai", "generative ai", "cientifico de datos", "cientista de dados",
+   "engenheiro de dados", "engenheira de dados", "ingeniero de datos", "ingeniera de datos", "analista de datos",
+   "analista de dados", "big data", "data architect", "data platform", "data governance", "data quality", "product analyst",
+   "statistician", "estadistic*", "power bi", "tableau", "analytics", "datos", "dados", "data"],
+  "tecnologia.infra": [
+   "devops", "sre", "site reliability", "cloud engineer", "cloud", "infrastructure", "infraestructura", "infraestrutura",
+   "platform engineer", "platform engineering", "plataformas", "plataforma", "network engineer", "network", "networking",
+   "redes", "systems administrator", "system administrator", "sysadmin", "sysops", "administrador de sistemas", "linux",
+   "kubernetes", "aws", "azure", "gcp", "database administrator", "dba", "observability", "noc", "systems engineer",
+   "network architecture", "telecom*", "datacenter", "data center", "storage engineer", "virtualization", "middleware"],
+  "tecnologia.seguridad": [
+   "cybersecurity", "cyber security", "cyber", "ciberseguridad", "ciberseguranca", "seguridad de la informacion",
+   "seguranca da informacao", "information security", "infosec", "soc analyst", "soc", "pentest*", "penetration tester",
+   "security engineer", "security analyst", "security architect", "appsec", "application security", "cloud security",
+   "secops", "identity and access", "iam", "technology risk", "it risk", "cyber risk", "threat*", "offensive security",
+   "security research", "security researcher", "detection engineer", "detection engineering"],
+  "tecnologia.qa": [
+   "qa", "qa engineer", "qa automation", "test engineer", "tester", "testing", "test automation", "automation tester", "sdet",
+   "software quality", "quality engineer software", "analista qa", "analista de pruebas", "analista de testes",
+   "quality assurance engineer", "software test engineer", "software tester", "software test", "software testing",
+   "software qa"],
+  "tecnologia.soporte_ti": [
+   "it support", "help desk", "helpdesk", "service desk", "desktop support", "soporte tecnico", "suporte tecnico",
+   "soporte ti", "suporte de ti", "suporte ti", "it technician", "it specialist", "it manager", "it administrator",
+   "it field technician", "mdm", "intune", "endpoint", "it operations", "it analyst", "analista de ti",
+   "analista de sistemas", "soporte de sistemas", "it service", "itsm", "service now", "servicenow", "end user",
+   "mesa de ayuda", "mesa de servicio"],
+  "tecnologia.producto": [
+   "product manager", "product owner", "product lead", "technical product", "head of product", "product management",
+   "gerente de producto", "gerente de produto", "product director", "director of product", "vp product", "vp of product",
+   "chief product officer", "product operations", "technical program manager", "tpm", "group product manager", "product ops"],
+  "tecnologia.erp": [
+   "sap", "s 4", "s 4hana", "hana", "abap", "erp", "salesforce developer", "salesforce administrator", "salesforce admin",
+   "salesforce consultant", "salesforce", "dynamics", "microsoft dynamics", "dynamics 365", "netsuite", "murex", "odoo",
+   "totvs", "oracle ebs", "oracle fusion", "workday consultant", "crm developer", "crm consultant", "crm administrator",
+   "sap fico", "sap mm", "sap sd", "guidewire", "pega"],
+  "tecnologia": [
+   "member of technical staff", "information technology", "tecnologia da informacao", "tecnologias de la informacion",
+   "solutions architect", "solution architect", "technical architect", "enterprise architect", "it", "ti", "tic", "tics",
+   "cto", "chief technology officer", "technology", "tecnologia", "tech", "technical staff", "systems", "sistemas",
+   "it consultant", "digital engineering"],
+  "operaciones.procesos": [
+   "continuous improvement", "mejora continua", "melhoria continua", "process improvement", "process excellence",
+   "operational excellence", "operations excellence", "excelencia operacional", "excelencia operativa",
+   "excelencia de procesos", "excelencia en procesos", "excelencia operacional", "lean", "six sigma", "lean six sigma",
+   "black belt", "green belt", "kaizen", "process engineer", "process engineering", "ingeniero de procesos",
+   "ingeniera de procesos", "ingeniero procesos", "engenheiro de processos", "bpm", "business process", "procesos y mejora",
+   "process analyst", "analista de procesos", "analista de processos", "procesos", "processos", "process manager",
+   "gestion de procesos", "gestao de processos", "process owner"],
+  "operaciones.logistica": [
+   "logistica", "logistico", "logistica", "logistics", "logistic", "logistik", "supply chain", "cadena de suministro",
+   "cadena de abastecimiento", "cadeia de suprimentos", "cadeia de abastecimento", "warehouse", "warehousing", "almacen",
+   "almacenes", "armazem", "almoxarifado", "inventory", "inventario", "inventarios", "fulfillment", "fulfilment", "despacho",
+   "shipping", "freight", "demand planning", "demand planner", "planificacion de la demanda", "planeamiento de la demanda",
+   "s&op", "picker", "picking", "packer", "forklift", "montacargas", "order picker", "material handler", "comercio exterior",
+   "customs", "aduanas", "aduana", "3pl", "last mile", "ultima milla", "dispatcher", "despachador", "stock", "repositor",
+   "reposicion", "inbound", "import export", "importacion", "importaciones", "exportacion", "exportaciones",
+   "transport planner", "transportation", "transporte", "distribution center", "centro de distribucion", "cd", "trafico",
+   "lagerist*", "lager", "magasinier*", "materials management", "materiales", "supply planner", "supply planning",
+   "planner de demanda", "planificador de demanda", "analista de demanda", "planejamento de demanda", "production planner",
+   "planificador de produccion", "pcp", "operador logistico", "receiving", "recibo", "carretillero", "carretillera",
+   "carretilleros", "forklift operator", "reach truck", "order selector"],
+  "operaciones.calidad": [
+   "quality engineer", "quality control", "control de calidad", "quality assurance", "aseguramiento de la calidad",
+   "aseguramiento de calidad", "garantia de calidad", "garantia da qualidade", "controle de qualidade", "qc",
+   "quality inspector", "inspector de calidad", "inspeccion", "quality manager", "supplier quality", "quality auditor",
+   "quality specialist", "quality analyst", "analista de calidad", "analista de qualidade", "calidad", "qualidade", "quality",
+   "qualitat*", "metrolog*", "iso 9001", "sistema de gestion"],
+  "operaciones.produccion": [
+   "production", "produccion", "producao", "produktion", "manufacturing", "manufactura", "fabricacion", "fabrica",
+   "plant manager", "jefe de planta", "gerente de planta", "planta", "plant", "operario", "operaria", "operarios",
+   "machine operator", "production operator", "operador de maquina", "operador de produccion", "operador de producao",
+   "assembler", "ensamblador*", "montador*", "general laborer", "laborer", "line worker", "envasado", "envase",
+   "packaging operator", "production supervisor", "production lead", "shift supervisor", "supervisor de produccion",
+   "supervisor de turno", "maquinista", "cell manufacturing", "fertigung", "produktionsmitarbeiter*", "machine shop",
+   "machining", "mecanizado", "cnc", "cnc operator", "shop floor"],
+  "operaciones.compras": [
+   "procurement", "purchasing", "buyer", "comprador", "compradora", "compras", "compra", "sourcing", "strategic sourcing",
+   "category manager", "commodity", "commodities", "vendor management", "vendor manager", "vendor performance", "supplier",
+   "proveedores", "fornecedores", "abastecimiento", "abastecimento", "suprimentos", "einkauf*", "einkaufer*", "acheteur*",
+   "achats", "buying", "contract manager procurement", "outsourcing", "supply manager", "global supply", "supply management",
+   "proveeduria"],
+  "operaciones.proyectos": [
+   "project manager", "project management", "gerente de proyecto", "gerente de proyectos", "jefe de proyecto",
+   "jefe de proyectos", "lider de proyecto", "lider de proyectos", "gestor de projetos", "gestor de proyectos",
+   "gerente de projetos", "gerente de projeto", "coordinador de proyectos", "coordinadora de proyectos", "pmo",
+   "program manager", "programme manager", "project coordinator", "project lead", "delivery manager", "scrum master",
+   "agile coach", "projektmanager*", "projektleiter*", "chef de projet", "chefe de projetos", "proyectos", "projetos",
+   "projects", "project", "proyecto", "projeto", "portafolio de proyectos", "capital projects", "project development",
+   "project controls", "project engineer", "program management", "programme management", "project management office"],
+  "operaciones.hse": [
+   "hse", "ehs", "she", "sso", "ssoma", "sst", "sms", "seguridad y salud", "salud ocupacional", "seguranca do trabalho",
+   "seguranca no trabalho", "seguridad industrial", "health and safety", "health safety", "occupational health",
+   "safety officer", "safety manager", "safety specialist", "safety engineer", "safety coordinator", "prevencion de riesgos",
+   "prevencionista", "environmental health and safety", "hseq", "qhse", "hsse", "arbeitssicherheit"],
+  "operaciones": [
+   "operations manager", "head of operations", "business operations", "gerente de operaciones", "jefe de operaciones",
+   "coordinador de operaciones", "operations associate", "operations specialist", "operations analyst",
+   "analista de operaciones", "analista de operacoes", "fraud operations"],
+  "finanzas.contabilidad": [
+   "accountant", "accounting", "contador", "contadora", "contadores", "contabilidad", "contable", "contabil", "contabilidade",
+   "contador publico", "accounts payable", "accounts receivable", "cuentas por pagar", "cuentas por cobrar", "contas a pagar",
+   "contas a receber", "bookkeeper", "bookkeeping", "general ledger", "cost accountant", "costos", "custos", "costing",
+   "billing", "facturacion", "faturamento", "controladoria", "ifrs", "gaap", "buchhalter*", "buchhaltung", "comptable",
+   "comptabilite", "staff accountant", "revenue accountant", "tax accountant", "consolidation", "cierre contable",
+   "conciliacion*"],
+  "finanzas.tesoreria": [
+   "treasury", "tesoreria", "tesouraria", "tesorero", "tesorera", "cash management", "cobranza", "cobranzas", "cobranca",
+   "cobrancas", "collections", "collector", "credit and collections", "recaudo", "recaudacion", "payments", "pagos",
+   "treasurer", "cash manager"],
+  "finanzas.auditoria": [
+   "audit", "auditor", "auditora", "auditores", "auditing", "auditoria", "internal audit", "auditoria interna",
+   "control interno", "controles internos", "internal control", "internal controls", "sox", "revisor fiscal",
+   "wirtschaftsprufer*"],
+  "finanzas.planeamiento": [
+   "fp&a", "fp a", "financial planning", "planeamiento financiero", "planejamento financeiro", "planificacion financiera",
+   "business finance", "budget", "budgeting", "presupuesto", "presupuestos", "orcamento", "financial analyst",
+   "finance analyst", "analista financiero", "analista financiera", "analista financeiro", "analista de finanzas",
+   "analista de financas", "controller", "controlling", "control de gestion", "controle de gestao", "strategic finance",
+   "financial controller", "forecasting", "finance business partner", "pricing analyst", "pricing", "precificacao",
+   "rentabilidad"],
+  "finanzas.impuestos": [
+   "tax", "taxes", "taxation", "impuestos", "impuesto", "tributario", "tributaria", "tributos", "tributacion", "tributacao",
+   "fiscal", "transfer pricing", "precios de transferencia", "vat", "iva", "steuer*", "fiscalite"],
+  "finanzas.riesgos": [
+   "risk", "risks", "riesgo", "riesgos", "risco", "riscos", "credit", "credito", "credit analyst", "analista de credito",
+   "credit risk", "riesgo de credito", "fraud", "fraude", "underwriter", "underwriting", "suscripcion", "actuary",
+   "actuarial", "actuario", "atuario", "loan", "loans", "prestamos", "emprestimos", "lending", "risk management",
+   "gestion de riesgos", "market risk", "operational risk", "riesgo operacional", "chargeback*", "trust and safety",
+   "trust safety"],
+  "finanzas.inversiones": [
+   "investment", "investments", "inversion", "inversiones", "investimento", "investimentos", "investment banking",
+   "investment banker", "private equity", "venture capital", "asset management", "wealth", "wealth management",
+   "portfolio manager", "m&a", "m a", "trader", "trading", "quant", "quantitative", "equity research", "banca de inversion",
+   "corporate finance", "finanzas corporativas", "real estate investment", "fund", "funds", "fondos", "fundos",
+   "capital markets", "mercado de capitales", "private banking", "banca privada", "banker", "investor relations",
+   "relacion con inversionistas", "valuation", "asset manager", "family office", "securities", "derivatives", "fixed income",
+   "renta fija", "renda fixa", "officer pme", "corporate banking", "banca corporativa", "banca empresas",
+   "relacoes com investidores", "relaciones con inversores", "relaciones con inversionistas", "relacao com investidores"],
+  "finanzas": [
+   "finance", "finanzas", "financas", "financiero", "financiera", "financeiro", "financeira", "finance manager",
+   "gerente financiero", "gerente de finanzas", "jefe de finanzas", "cfo", "chief financial officer", "finanz*", "finances"],
+  "personas.reclutamiento": [
+   "recruiter", "recruiters", "recruiting", "recruitment", "reclutador", "reclutadora", "reclutamiento", "recrutador",
+   "recrutadora", "recrutamento", "talent acquisition", "adquisicion de talento", "atraccion de talento",
+   "atraccion y talento", "atracao de talentos", "atracao e selecao", "reclutamiento y seleccion", "recrutamento e selecao",
+   "seleccion de personal", "selection", "sourcer", "headhunter", "talent partner", "talent sourcer",
+   "recruiting coordinator", "recruitment consultant", "talent scout", "recrutement", "recruteur*", "recruiting partner",
+   "seleccion", "selecao", "consultor de seleccion", "consultora de seleccion", "talent attraction", "atraccion"],
+  "personas.compensaciones": [
+   "compensation", "compensation and benefits", "comp ben", "compensaciones", "compensacion", "remuneracion", "remuneracao",
+   "remuneraciones", "benefits", "beneficios", "payroll", "nomina", "nominas", "folha de pagamento", "total rewards", "c&b",
+   "rewards", "paie", "lohnbuchhalt*", "entgeltabrechnung"],
+  "personas.desarrollo": [
+   "learning and development", "learning development", "l&d", "l d", "training", "capacitacion", "capacitacao",
+   "talent development", "desarrollo organizacional", "organizational development", "desenvolvimento humano",
+   "desenvolvimento organizacional", "trainer", "training specialist", "training coordinator", "entrenamiento", "formacion",
+   "formador", "formadora", "treinamento", "people development", "talent management", "gestion del talento",
+   "gestao de talentos", "performance management"],
+  "personas.gestion": [
+   "hrbp", "hr business partner", "people partner", "people business partner", "relaciones laborales", "labor relations",
+   "labour relations", "employee relations", "people operations", "people ops", "hr generalist", "generalista de rrhh",
+   "bienestar", "employee experience", "hr operations", "hr coordinator", "hr specialist", "hr manager", "hr analyst",
+   "analista de rrhh", "analista de rh", "relacoes trabalhistas", "clima laboral", "clima organizacional",
+   "cultura organizacional", "personalreferent*", "personalsachbearbeiter*"],
+  "personas": [
+   "hr", "human resources", "recursos humanos", "rrhh", "rr hh", "rh", "people", "people and culture", "people culture",
+   "talento humano", "gestao de pessoas", "gestion humana", "gestion de personas", "capital humano", "personas", "chro",
+   "chief people officer", "people team", "ressources humaines", "personalwesen", "human capital", "hr director", "hr lead",
+   "hr head", "director de rrhh", "directora de rrhh", "gerente de rrhh", "jefe de rrhh"],
+  "comercial.ventas": [
+   "sales", "ventas", "vendas", "venta", "venda", "vertrieb*", "vente", "ventes", "account executive", "account manager",
+   "account management", "key account", "key accounts", "cuentas clave", "grandes cuentas", "ejecutivo de cuentas",
+   "ejecutiva de cuentas", "ejecutivo comercial", "ejecutiva comercial", "executivo de contas", "executivo comercial",
+   "executiva comercial", "asesor comercial", "asesora comercial", "assessor comercial", "consultor comercial",
+   "consultora comercial", "consultor de vendas", "consultora de vendas", "consultor de ventas", "closer", "inside sales",
+   "field sales", "territory manager", "territory sales", "regional sales", "sales manager", "sales representative",
+   "sales rep", "sales executive", "sales lead", "relationship manager", "gerente de relacionamento", "gerente de negocios",
+   "gerente de cuenta", "gerente de cuentas", "gerente de contas", "gestor de contas", "gestor de cuentas",
+   "account director", "director de cuenta", "director de cuentas", "prevendedor", "prevendedora", "preventista",
+   "televenta*", "televendas", "telemarketing", "representante de ventas", "representante comercial",
+   "representante de vendas", "agente comercial", "seller", "sellers", "vendedor externo", "kam", "account specialist",
+   "commercial manager", "medical sales", "sales consultant", "sales specialist", "corretor", "corredor de seguros",
+   "insurance agent", "agente de seguros", "agente stone", "officer", "ae", "commerciale", "commercial", "chargee d affaires",
+   "charge d affaires", "credit sales", "loan officer", "mortgage advisor", "insurance producer", "insurance sales",
+   "producer"],
+  "comercial.desarrollo_negocio": [
+   "business development", "desarrollo de negocios", "desarrollo de negocio", "desenvolvimento de negocios", "bdr", "sdr",
+   "sales development", "business developer", "partnerships", "partnership", "alianzas", "aliancas", "partner manager",
+   "channel", "channel manager", "canales", "expansion", "expansao", "new business", "partner", "partners",
+   "business development representative", "sales development representative", "socios comerciales", "franchise",
+   "franquicias", "biz dev", "bizdev", "outbound"],
+  "comercial.preventa": [
+   "presales", "pre sales", "preventa tecnica", "consultor preventa", "ingeniero de preventa", "pre venda", "sales engineer",
+   "sales engineering", "solutions engineer", "solution engineer", "solutions consultant", "solution consultant",
+   "technical sales", "value engineer", "demo engineer", "solution engineering", "solutions engineering", "value engineering",
+   "value engineer"],
+  "comercial.operaciones_comerciales": [
+   "sales operations", "sales ops", "revenue operations", "revops", "sales enablement", "enablement", "gtm operations",
+   "go to market operations", "commercial operations", "commercial excellence", "operaciones comerciales", "deal desk",
+   "sales analyst", "procesos comerciales", "sales planning", "inteligencia comercial", "planeamiento comercial",
+   "sales strategy", "partner operations", "revenue analyst", "crm analyst"],
+  "comercial.tienda": [
+   "store", "stores", "tienda", "tiendas", "loja", "lojas", "retail associate", "store manager", "gerente de tienda",
+   "jefe de tienda", "encargado de tienda", "encargada de tienda", "sales advisor", "sales associate", "shop", "cajero",
+   "cajera", "cashier", "operador de caixa", "operadora de caixa", "dependiente", "dependienta", "atendente de loja",
+   "vendedor de tienda", "visual merchandiser", "promotor", "promotora", "promotor de ventas", "boutique", "retail",
+   "magasin", "verkaufer*", "filialleit*", "store associate", "sport leader", "piso de venta", "sala de ventas", "showroom",
+   "concesionario", "beauty advisor", "vendeur*"],
+  "comercial": [
+   "comercial", "commercial", "go to market", "gtm", "revenue", "director comercial", "directora comercial",
+   "gerente comercial", "jefe comercial", "jefa comercial", "cro", "chief revenue officer", "chief commercial officer",
+   "vendedor", "vendedora", "vendedores"],
+  "marketing.digital": [
+   "digital marketing", "marketing digital", "performance marketing", "seo", "paid media", "paid social", "paid search",
+   "ppc", "growth marketing", "crm", "crm engagement", "crm marketing", "email marketing", "lifecycle", "lifecycle marketing",
+   "ecommerce", "e commerce", "media buyer", "trafego", "trafficker", "demand generation", "demand gen", "abm",
+   "account based marketing", "marketing automation", "user acquisition", "acquisition", "social ads", "sem specialist",
+   "retention marketing", "web analytics", "cro specialist", "conversion", "marketplace", "marketplaces", "affiliate*",
+   "afiliados", "programmatic", "native ads", "media manager", "online marketing", "lead generation", "lead gen"],
+  "marketing.contenido": [
+   "content", "contenido", "contenidos", "conteudo", "copywriter", "copywriting", "copy", "redactor", "redactora", "redator",
+   "redatora", "social media", "community manager", "comunicacion", "comunicaciones", "comunicacao", "communications",
+   "communication", "public relations", "relaciones publicas", "relacoes publicas", "journalist", "periodista", "jornalista",
+   "editor", "editora", "content creator", "creador de contenido", "influencer", "creator", "writer", "technical writer",
+   "storytelling", "prensa", "press", "pr manager", "comms", "editorial", "redes sociales", "social", "ugc", "blog",
+   "newsletter", "texter*", "redakteur*"],
+  "marketing.marca": [
+   "brand", "brands", "marca", "marcas", "branding", "brand manager", "product marketing", "trade marketing",
+   "shopper marketing", "marketing de producto", "marketing de produto", "product marketing manager", "pmm",
+   "category marketing", "brand marketing", "brand evaluator", "marketing manager de marca", "field marketing", "events",
+   "eventos", "event", "evento", "sponsorship", "patrocinio", "merchandising"],
+  "marketing.investigacion": [
+   "market research", "investigacion de mercados", "investigacion de mercado", "pesquisa de mercado", "consumer insights",
+   "insights", "market intelligence", "inteligencia de mercado", "mystery shopper", "consumer research", "marktforschung"],
+  "marketing": [
+   "marketing", "mercadeo", "mkt", "cmo", "chief marketing officer", "marketeer", "marketer", "mercadotecnia"],
+  "atencion.soporte": [
+   "customer service", "servicio al cliente", "atencion al cliente", "atendimento ao cliente", "atendimento", "atencion",
+   "customer support", "customer care", "contact center", "call center", "callcenter", "support agent", "support specialist",
+   "support engineer", "support representative", "support associate", "technical support", "client service",
+   "client services", "teleoperador*", "agente de atencion", "sac", "postventa", "pos venda", "pos vendas", "posventa",
+   "after sales", "chat support", "customer support specialist", "kundenservice", "kundenbetreuer*", "service client",
+   "conseiller client*", "suporte", "soporte", "support", "service desk agent", "customer operations", "member services",
+   "patient services", "guest services agent", "experiencia de servicio", "service representative",
+   "customer service representative", "csr", "mesa de atencion"],
+  "atencion.exito": [
+   "customer success", "client success", "sucesso do cliente", "exito del cliente", "exito de clientes", "csm",
+   "customer success manager", "customer retention", "retention", "retencion", "renewals", "renewal manager",
+   "account manager customer success", "customer experience manager", "kundenerfolg*", "customer happiness",
+   "customer advocacy", "fidelizacion", "success manager", "provider success", "partner success", "merchant success"],
+  "atencion.implementacion": [
+   "implementation specialist", "implementation manager", "implementation consultant", "onboarding specialist",
+   "onboarding manager", "customer onboarding", "implementacion de clientes", "implantacao"],
+  "atencion": [
+   "cx", "customer experience", "experiencia del cliente", "experiencia de cliente", "experiencia do cliente", "customer",
+   "clientes", "cliente", "client", "customer facing"],
+  "salud.medicina": [
+   "physician", "physicians", "doctor", "doctors", "medico", "medica", "medicos", "medicina", "medicine", "surgeon",
+   "cirujano", "cirujana", "cirurgiao", "anesthesiolog*", "anesthetist", "anestesiolog*", "hospitalist", "internist",
+   "cardiolog*", "pediatra", "pediatrician", "pediatric*", "psychiatrist", "psiquiatra", "radiologist", "physician assistant",
+   "medical director", "dermatolog*", "oncolog*", "neurolog*", "gastroenterolog*", "urolog*", "ginecolog*", "obstetr*",
+   "ophthalmolog*", "oftalmolog*", "orthoped*", "traumatolog*", "family medicine", "medico general", "medicina general",
+   "emergency medicine", "urgencias", "intensivist", "arzt", "arztin", "facharzt*", "assistenzarzt*", "medecin*", "locum",
+   "residency", "medical officer", "md", "do"],
+  "salud.enfermeria": [
+   "nurse", "nurses", "nursing", "enfermero", "enfermera", "enfermeros", "enfermeras", "enfermeria", "enfermagem",
+   "enfermeiro", "enfermeira", "rn", "lpn", "lvn", "registered nurse", "nurse practitioner", "np", "tecnico de enfermagem",
+   "tecnica de enfermagem", "auxiliar de enfermeria", "auxiliar de enfermagem", "pflegefachkraft*", "pflegefachfrau",
+   "pflegefachmann", "krankenpfleger*", "krankenschwester", "pflegekraft*", "infirmier*", "verpleegkundige", "charge nurse",
+   "nurse manager", "travel nurse", "matrona", "midwife", "partera"],
+  "salud.terapias": [
+   "therapist", "therapists", "therapy", "terapeuta", "terapia", "physiotherap*", "fisioterap*", "physical therapist",
+   "physical therapy", "occupational therapist", "occupational therapy", "speech", "speech language pathologist", "slp",
+   "fonoaudiolog*", "behavior technician", "behavior analyst", "behavioral", "bcba", "aba", "rbt", "psycholog*", "psicolog*",
+   "counselor", "counsellor", "social worker", "trabajador social", "trabajadora social", "assistente social",
+   "mental health", "salud mental", "saude mental", "rehab*", "rehabilitacion", "reabilitacao", "nutricion*", "nutritionist",
+   "nutricionista", "dietitian", "dietician", "therapeut*", "physiotherapeut*", "ergotherapeut*", "logopad*", "kinesiolog*",
+   "terapeuta ocupacional", "psychotherap*", "clinician", "msw", "lcsw", "case manager", "behavioral health", "podiatr*",
+   "chiropract*", "audiolog*", "respiratory therapist", "kinesiologo"],
+  "salud.farmacia": [
+   "pharmacist", "pharmacists", "pharmacy", "farmacia", "farmaceutico", "pharmacy technician", "quimico farmaceutico",
+   "apotheker*", "pharmacien*", "regente de farmacia", "pharmd"],
+  "salud.diagnostico": [
+   "laboratorio clinico", "medical laboratory", "clinical laboratory", "radiology", "radiologic*", "radiografi*", "imaging",
+   "sonograph*", "ultrasound", "x ray", "mri", "ct technologist", "phlebotom*", "flebotom*", "tecnologo medico",
+   "tecnologa medica", "medical technologist", "patholog*", "histolog*", "cytolog*", "mammograph*", "lab technician",
+   "laboratory technician", "medical lab", "bioquimic*", "biomedico", "biomedica", "analises clinicas", "diagnostic*", "mta",
+   "mtra"],
+  "salud.cuidado": [
+   "caregiver", "caregivers", "care assistant", "care worker", "home health aide", "home care", "personal care", "cuidador",
+   "cuidadora", "cuidadores", "auxiliar de vida", "auxiliaires de vie", "auxiliaire de vie", "cna", "nursing assistant",
+   "patient care technician", "patient care", "support worker", "aide soignant*", "gerocultor*", "geriatric*", "dietary aide",
+   "aide", "aides", "betreuungskraft*", "altenpfleg*", "pflegehelfer*", "carer", "direct support professional", "dsp",
+   "personal support worker", "sociosanitario", "sociosanitaria", "medical assistant", "asistente medico", "doula", "doulas"],
+  "salud.odontologia": [
+   "dental", "dentist", "dentista", "odontolog*", "dental hygienist", "dental assistant", "higienista dental", "zahnarzt*",
+   "zahnmedizin*", "orthodont*", "ortodonc*"],
+  "salud.veterinaria": [
+   "veterinar*", "veterinary technician", "vet tech", "vet nurse", "tierarzt*", "tiermedizin*", "animal health"],
+  "salud": [
+   "salud", "saude", "pflege", "health care provider", "medico veterinario", "paramedic", "paramedics", "paramedico",
+   "paramedica", "emt", "emergency medical technician", "surgical tech", "surgical technologist", "instrumentador quirurgico",
+   "instrumentadora quirurgica"],
+  "ciencia.laboratorio": [
+   "research associate", "associate scientist", "laboratory", "laboratorio", "chemist", "chemistry", "quimico", "quimica",
+   "biolog*", "biotech*", "molecular", "microbiolog*", "assay*", "biophysic*", "cell culture", "analytical chemist",
+   "formulation", "formulacion", "lab", "scientist", "scientists", "cientifico", "cientifica", "postdoc*", "postdoctoral",
+   "bioinformatic*", "genomic*", "protein", "immunolog*", "toxicolog*", "wissenschaftler*", "laborant*", "chimiste",
+   "material scientist", "r&d scientist", "research scientist", "senior scientist", "principal scientist", "staff scientist",
+   "physicist", "fisico"],
+  "ciencia.clinica": [
+   "clinical research", "clinical trial", "clinical trials", "investigacion clinica", "pesquisa clinica", "cra",
+   "clinical research associate", "clinical operations", "study coordinator", "clinical research coordinator", "crc",
+   "clinical data", "pharmacovigilance", "farmacovigilancia", "medical affairs", "msl", "medical science liaison",
+   "drug safety", "clinical project", "clinical study", "biostatistic*", "biostatistician", "clinical scientist",
+   "estudios clinicos"],
+  "ciencia.regulatorio": [
+   "regulatory affairs", "asuntos regulatorios", "assuntos regulatorios", "regulatory", "regulatorio", "regulatoria",
+   "regulatory specialist", "regulatory manager", "prrc"],
+  "ciencia": [
+   "research", "researcher", "investigacion", "pesquisa", "investigador", "investigadora", "pesquisador", "pesquisadora",
+   "science", "ciencia", "r&d", "i d", "p&d", "forschung*", "oceanograf*", "oceanographer", "biologo", "biologa", "bioloog"],
+  "legal.corporativo": [
+   "lawyer", "lawyers", "abogado", "abogada", "abogados", "advogado", "advogada", "attorney", "attorneys", "counsel",
+   "legal counsel", "paralegal", "paralegals", "contract manager", "contracts", "contratos", "contract specialist",
+   "corporate law", "derecho", "direito", "juridico", "juridica", "asesor legal", "asesora legal", "notario", "notaria",
+   "legal assistant", "general counsel", "solicitor", "law clerk", "legal analyst", "analista legal", "analista juridico",
+   "jurist*", "rechtsanwalt*", "avocat*", "juriste", "corporate counsel", "commercial counsel", "product counsel",
+   "legal operations", "contract negotiator", "contracts manager"],
+  "legal.cumplimiento": [
+   "compliance", "cumplimiento", "conformidade", "aml", "anti money laundering", "kyc", "privacy", "privacidad",
+   "privacidade", "data protection", "proteccion de datos", "dpo", "regulatory compliance", "prevencion de lavado",
+   "lavado de activos", "pld", "sanctions", "ethics", "etica", "compliance officer", "oficial de cumplimiento",
+   "financial crime", "financial crimes", "governance", "gobierno corporativo", "grc", "lgpd", "gdpr", "policy", "policies",
+   "product compliance"],
+  "legal.litigios": [
+   "litigation", "litigio", "litigios", "litigante", "contencioso", "trial attorney", "litigator", "disputes", "arbitration",
+   "arbitraje", "dispute resolution"],
+  "legal.propiedad_intelectual": [
+   "intellectual property", "patent*", "patente*", "propiedad intelectual", "propriedade intelectual", "trademark*",
+   "ip counsel", "ip attorney"],
+  "legal": [
+   "legal", "juridica", "juridico", "law", "leyes", "legales", "rechtsabteilung"],
+  "educacion.docencia": [
+   "teacher", "teachers", "teaching", "docente", "docentes", "profesor", "profesora", "profesores", "professor", "professora",
+   "tutor", "tutora", "tutors", "tutoring", "instructor", "instructora", "instructors", "teaching assistant", "educador",
+   "educadora", "educator", "lecturer", "faculty", "catedratic*", "pedagog*", "early childhood", "substitute teacher",
+   "special education", "educacion especial", "educacao especial", "maestra", "maestro de", "preschool teacher",
+   "kindergarten", "lehrer*", "lehrkraft*", "erzieher*", "enseignant*", "formateur*", "docencia", "teaching fellow",
+   "language teacher", "english teacher", "ingles", "classroom", "grade", "paraprofessional", "paraeducator", "math",
+   "science teacher", "social studies", "curso", "cursos", "academic tutor"],
+  "educacion.diseno_instruccional": [
+   "instructional design", "instructional designer", "diseno instruccional", "disenador instruccional", "design instrucional",
+   "designer instrucional", "e learning", "elearning", "learning experience", "learning experience designer", "curriculum",
+   "curriculum developer", "curricular", "learning designer", "learning content", "educational content",
+   "contenido educativo", "conteudo educacional", "edtech content"],
+  "educacion.gestion_educativa": [
+   "school principal", "director academico", "directora academica", "coordinador academico", "coordinadora academica",
+   "departamento academico", "academic director", "academic coordinator", "dean", "decano", "decana", "rector", "rectora",
+   "school director", "admissions", "admisiones", "registrar", "school leader", "head of school", "head teacher",
+   "headteacher", "assistant principal", "vice principal", "preschool director", "center director", "education manager",
+   "program director education", "schulleit*", "preschool leadership", "academic affairs", "student services",
+   "student success"],
+  "educacion": [
+   "education", "educacion", "educacao", "educativo", "educativa"],
+  "ingenieria.mecanica": [
+   "mechanical engineer", "mechanical engineering", "ingeniero mecanico", "ingeniera mecanica", "engenheiro mecanico",
+   "engenheira mecanica", "ingenieria mecanica", "engenharia mecanica", "turbomachinery", "hydrodynamic*", "aerodynamic*",
+   "propulsion", "aerospace", "aeroespacial", "thermal", "cad", "solidworks", "catia", "mechatronic*", "mecatronic*",
+   "robotics", "robotica", "structures engineer", "stress engineer", "maschinenbau*", "mechanical", "mecanica",
+   "hvac engineer", "piping", "tuberias", "fluid", "cfd", "vehicle dynamics", "powertrain", "drivetrain", "chassis",
+   "automotive engineer", "airframe", "avionics", "aircraft", "launch"],
+  "ingenieria.electrica": [
+   "electrical engineer", "electrical engineering", "ingeniero electrico", "ingeniera electrica", "ingeniero electronico",
+   "ingeniera electronica", "engenheiro eletricista", "engenheiro eletrico", "engenheiro eletronico", "electronic",
+   "electronics", "electronica", "eletronica", "electronics engineer", "hardware engineer", "hardware", "pcb", "fpga", "asic",
+   "design verification", "verification engineer", "silicon", "semiconductor", "semiconductors", "analog", "rf",
+   "rf engineer", "power electronics", "power distribution", "power systems", "electrical", "electrica", "eletrica",
+   "battery", "batteries", "baterias", "pack", "cell engineer", "elektrotechni*", "elektronik*", "electrotechni*",
+   "substation", "subestacion", "protection and control", "instrumentation", "instrumentacion", "control systems", "plc",
+   "scada", "automation engineer", "ingeniero de automatizacion", "physical design", "chip", "soc design", "dft", "vlsi",
+   "emc"],
+  "ingenieria.civil": [
+   "civil engineer", "civil engineering", "ingeniero civil", "ingeniera civil", "engenheiro civil", "engenheira civil",
+   "ingenieria civil", "engenharia civil", "structural engineer", "estructural", "estructuras", "construction manager",
+   "construction engineer", "edificacion", "geotechnical", "geotecni*", "water resources", "hidraulic*", "hydraulic*",
+   "site engineer", "residente de obra", "ingeniero residente", "estimator", "cost estimator", "presupuestos de obra",
+   "tecnico de estudios", "quantity surveyor", "bim", "revit", "autocad", "topograf*", "surveyor", "transportation engineer",
+   "pavement", "bauingenieur*", "bauleit*", "jefe de obra", "director de obra", "jefa de obra", "obras civiles",
+   "infraestructura vial", "water", "agua", "saneamiento", "water solutions", "construction", "construccion", "construcao",
+   "obra", "obras", "edificacao", "real estate development", "civil"],
+  "ingenieria.quimica": [
+   "chemical engineer", "chemical engineering", "ingeniero quimico", "ingeniera quimica", "engenheiro quimico",
+   "engenheira quimica", "ingenieria quimica", "metallurg*", "metalurg*", "materials engineer", "polymer*", "process chemist",
+   "chemical process", "petrochemical", "petroquimic*", "refinery", "refineria", "verfahrenstechni*"],
+  "ingenieria.industrial": [
+   "industrial engineer", "industrial engineering", "ingeniero industrial", "ingeniera industrial", "engenheiro de producao",
+   "engenheira de producao", "engenheiro industrial", "manufacturing engineer", "manufacturing engineering",
+   "ingeniero de manufactura", "ingeniera de manufactura", "methods engineer", "ingeniero de metodos", "npi engineer",
+   "new product introduction", "test engineer manufacturing", "yield engineer", "equipment engineer"],
+  "ingenieria.mantenimiento": [
+   "maintenance engineer", "ingeniero de mantenimiento", "ingeniera de mantenimiento", "jefe de mantenimiento",
+   "maintenance manager", "reliability engineer", "confiabilidad", "mantenimiento", "manutencao", "maintenance",
+   "maintenance planner", "planificador de mantenimiento", "instandhaltung*", "maintenance supervisor",
+   "supervisor de mantenimiento"],
+  "ingenieria.energia": [
+   "energy", "energia", "renewable*", "renovable*", "renovaveis", "solar", "photovoltaic", "fotovoltaic*", "wind", "eolic*",
+   "nuclear", "reactor", "oil and gas", "oil gas", "petroleo", "petroleum", "power plant", "environmental engineer",
+   "ingeniero ambiental", "ingeniera ambiental", "engenheiro ambiental", "ambiental", "environmental", "medio ambiente",
+   "meio ambiente", "sustainability", "sostenibilidad", "sustentabilidade", "esg", "carbon", "decarbonization", "hydrogen",
+   "hidrogeno", "grid", "utilities", "energie*", "umwelt*", "climate", "clima"],
+  "ingenieria.minas": [
+   "mining", "mineria", "mineracao", "mine", "minero", "minera", "geolog*", "geologist", "geologo", "geofisic*", "geophysic*",
+   "mine planning", "planta concentradora", "perforacion", "voladura", "drilling", "metalurgia extractiva", "hydrogeolog*"],
+  "ingenieria": [
+   "ingenieria", "engenharia", "ingenieros", "ingenieur*", "ingenieur", "ingenieurin"],
+  "administracion.asistencia": [
+   "administrative assistant", "asistente administrativo", "asistente administrativa", "asistente administrativo a",
+   "assistente administrativo", "assistente administrativa", "auxiliar administrativo", "auxiliar administrativa",
+   "executive assistant", "asistente ejecutivo", "asistente ejecutiva", "assistente executiva", "assistente executivo",
+   "secretaria", "secretario", "secretary", "secretariado", "personal assistant", "office assistant", "data entry",
+   "digitador", "digitadora", "virtual assistant", "admin assistant", "administrative coordinator",
+   "administrative specialist", "clerk", "office clerk", "asistente de gerencia", "assistente de diretoria",
+   "sachbearbeiter*", "assistant de direction", "assistante*", "teamassistenz", "buroassist*", "kaufmannische*",
+   "documentacion", "archivo", "archivista", "gestion documental", "document control", "document controller", "assistant to"],
+  "administracion.servicios_generales": [
+   "office manager", "facilities", "facility", "facility manager", "facilities manager", "servicios generales",
+   "servicos gerais", "workplace experience", "workplace", "building manager", "mailroom", "office coordinator",
+   "office administrator", "gestion de instalaciones", "mantenimiento de edificios", "hausmeister*", "property manager",
+   "property management", "fleet manager"],
+  "administracion.recepcion": [
+   "receptionist", "recepcionista", "front desk", "front office", "recepcion", "recepcao", "empfang*", "rezeption*",
+   "telefonista"],
+  "administracion": [
+   "administracion", "administracao", "administration", "administrative", "administrativo", "administrativa", "admin",
+   "administrador", "administradora", "office", "oficina", "verwaltung*", "back office", "backoffice"],
+  "diseno.ux": [
+   "ux", "ui", "ux ui", "ui ux", "product designer", "product design", "ux designer", "ui designer", "user experience",
+   "interaction design", "interaction designer", "ux research", "ux researcher", "user research", "user researcher",
+   "experiencia de usuario", "experiencia do usuario", "design system", "design systems", "ux writer", "ux writing",
+   "service designer", "service design", "content designer", "web designer", "ui ux designer", "figma"],
+  "diseno.grafico": [
+   "graphic design", "graphic designer", "disenador grafico", "disenadora grafica", "diseno grafico", "designer grafico",
+   "design grafico", "visual designer", "visual design", "ilustrador", "ilustradora", "illustrator", "illustration",
+   "ilustracion", "brand designer", "communication designer", "packaging designer", "art director", "director de arte",
+   "diretor de arte", "creative director", "director creativo", "diretor criativo", "creative", "creativo", "creativa",
+   "criativo", "grafikdesign*", "graphiste", "desenhista", "dtp", "layout", "maquetador*", "print designer",
+   "designer grafica", "marketing designer", "presentation designer"],
+  "diseno.audiovisual": [
+   "video editor", "editor de video", "editora de video", "editor de videos", "motion design", "motion designer",
+   "motion graphics", "animator", "animador", "animadora", "animation", "animacion", "animacao", "3d artist", "3d", "vfx",
+   "photographer", "fotografo", "fotografa", "fotograf*", "videomaker", "filmmaker", "video producer", "video production",
+   "produccion audiovisual", "audiovisual", "game artist", "concept artist", "character artist", "environment artist",
+   "technical artist", "sound designer", "audio engineer", "videografo", "camarografo", "camera", "post production",
+   "postproduccion", "colorist", "artist", "artista", "video", "videos", "cinematic*", "rigger", "rigging"],
+  "diseno.arquitectura": [
+   "interior design", "interior designer", "disenador de interiores", "disenadora de interiores", "diseno de interiores",
+   "architectural designer", "project architect", "licensed architect", "architectural", "arquitecta", "arquiteta",
+   "arquitecto de obra", "arquitecto proyectista", "arquitectura", "arquitetura", "architektur*", "interiorista",
+   "landscape architect"],
+  "diseno.industrial": [
+   "industrial designer", "diseno industrial", "disenador industrial", "disenadora industrial", "design industrial",
+   "fashion design", "fashion designer", "diseno de moda", "disenador de moda", "disenadora de moda", "textile designer",
+   "footwear designer", "pattern maker", "patronista", "modelista", "jewelry designer", "toy designer"],
+  "diseno": [
+   "design", "designer", "designers", "diseno", "disenador", "disenadora", "disenadores", "designer", "designerin",
+   "gestalter*", "concepteur*", "art", "arte", "creative services"],
+  "hosteleria.cocina": [
+   "cook", "cooks", "cocinero", "cocinera", "cocineros", "cozinheiro", "cozinheira", "chef", "chefs", "sous chef",
+   "line cook", "prep cook", "kitchen", "cocina", "cozinha", "dishwasher", "lavaplatos", "lavalozas", "steward", "baker",
+   "panadero", "panadera", "pastry", "pasteler*", "confeiteir*", "food service", "dietary", "koch", "kochin", "kuche",
+   "cuisinier*", "commis", "ayudante de cocina", "auxiliar de cocina", "pizzaiolo", "parrillero", "food production",
+   "catering"],
+  "hosteleria.servicio": [
+   "waiter", "waitress", "waitstaff", "mesero", "mesera", "meseros", "camarero", "camarera", "garcom", "garconete", "barista",
+   "baristas", "bartender", "bartenders", "barman", "food and beverage", "food beverage", "f&b", "barback", "sommelier",
+   "server assistant", "busser", "runner", "host hostess", "hostess", "kellner*", "serveur*", "serveuse",
+   "restaurant manager", "gerente de restaurante", "maitre", "jefe de sala", "sala", "crew member", "team member restaurant",
+   "front of house", "foh", "back of house"],
+  "hosteleria.alojamiento": [
+   "hotel", "hotels", "hotelero", "hotelera", "front desk agent", "housekeeping", "camarera de pisos", "camareira",
+   "camarera de piso", "concierge", "guest service", "guest services", "guest experience", "guest relations", "night auditor",
+   "resort", "room attendant", "rooms division", "reservations agent", "bellman", "botones", "hospedaje", "rezeptionist*",
+   "lodging", "gobernanta", "ama de llaves"],
+  "hosteleria.turismo": [
+   "travel agent", "agente de viajes", "agente de viagens", "turismo", "tourism", "tour guide", "guia turistic*",
+   "tour leader", "reservations", "reservas", "flight attendant", "tripulante de cabina", "tripulante de cabine", "azafat*",
+   "comissario de bordo", "cabin crew", "travel consultant", "travel advisor", "travel specialist", "touristik*",
+   "travel operations", "viajes", "viagens", "agente de viagem", "agente de viaje"],
+  "hosteleria": [
+   "hospitality", "hosteleria", "hoteleria", "hotelaria", "restaurant", "restaurants", "restaurante", "restaurantes",
+   "gastronomia", "gastronomie", "food and beverage service", "restauration", "food", "alimentos y bebidas", "ayb", "a b"],
+  "oficios.tecnicos": [
+   "mecanico", "mechanic", "mechanics", "mecanico automotriz", "mecanico de", "mecanico oficial", "mecanica automotriz",
+   "auto mechanic", "electrician", "electricista", "eletricista", "plumber", "fontanero", "fontanera", "encanador", "plomero",
+   "hvac", "hvac technician", "welder", "welding", "soldador", "soldadora", "carpenter", "carpintero", "carpintera",
+   "maintenance technician", "tecnico de mantenimiento", "tecnica de mantenimiento", "tecnico de manutencao",
+   "field technician", "service technician", "field service", "field service engineer", "installer", "instalador",
+   "instaladora", "auto technician", "automotive technician", "diesel", "machinist", "tornero", "fresador", "painter",
+   "pintor", "pintora", "locksmith", "cerrajero", "handyman", "mantenedor", "electromecanico", "elektriker*", "mechaniker*",
+   "mechatroniker*", "techniker*", "monteur*", "technicien*", "servicetechniker*", "chapista", "lineman", "lineworker",
+   "refrigeration", "refrigeracion", "frigorista", "equipment operator", "heavy equipment", "maquinaria pesada",
+   "peon electrico", "oficial de 1", "oficial de primera", "tecnico de campo", "tecnico electricista", "tecnico mecanico",
+   "tecnico de servicio", "auxiliar tecnico", "tyre", "llantero", "lubricador"],
+  "oficios.construccion": [
+   "construction worker", "obrero", "obrera", "peon", "peona", "albanil", "pedreiro", "encofrador", "ferrallista", "foreman",
+   "capataz", "maestro de obras", "mestre de obras", "bauarbeiter*", "maurer*", "ouvrier*", "construction laborer", "drywall",
+   "roofer", "techador", "scaffold*", "andamio*", "excavation", "concrete", "hormigon", "concreto", "ayudante de obra",
+   "oficial de obra", "operario de obra"],
+  "oficios.limpieza": [
+   "cleaner", "cleaners", "cleaning", "limpieza", "limpeza", "janitor", "janitorial", "custodian", "custodial", "housekeeper",
+   "auxiliar de limpieza", "operario de limpieza", "limpiador*", "faxineir*", "reinigungskraft*", "reinigung*",
+   "agent d entretien", "junk removal", "sanitation", "porter", "conserje", "lavanderia", "laundry", "detailer", "car wash",
+   "lavador", "lavadora de autos", "lavacoches"],
+  "oficios.seguridad": [
+   "security guard", "security officer", "vigilante", "vigilantes", "guardia de seguridad", "guardia", "agente de seguridad",
+   "vigilancia", "seguranca patrimonial", "porteiro", "loss prevention", "prevencion de perdidas", "prevencao de perdas",
+   "guarda", "sicherheitsmitarbeiter*", "agent de securite", "bodyguard", "escolta", "seguridad fisica", "physical security",
+   "security supervisor", "patrol", "custody officer", "correctional officer"],
+  "oficios.conduccion": [
+   "driver", "drivers", "conductor", "conductora", "conductores", "chofer", "chofer de", "choferes", "motorista",
+   "repartidor", "repartidora", "repartidores", "delivery driver", "courier", "cdl", "truck driver", "camionero", "camionera",
+   "entregador", "entregadora", "motoboy", "rider", "riders", "transportista", "fahrer*", "kraftfahrer*",
+   "berufskraftfahrer*", "chauffeur*", "livreur*", "delivery associate", "delivery partner", "van driver", "bus driver",
+   "pilot", "piloto", "captain", "deckhand", "operador de tracto", "operador de camion", "operador de grua",
+   "forklift driver"],
+  "estrategia.consultoria": [
+   "management consultant", "strategy consultant", "consulting", "consultoria", "consultor de negocios",
+   "business consultant", "advisory", "asesoria", "consultor de gestion", "consultor de procesos", "consulting manager",
+   "consulting analyst", "consultant", "consultants", "consultor", "consultora", "consultores", "berater*",
+   "unternehmensberat*", "practice lead", "practice"],
+  "estrategia.estrategia": [
+   "strategy", "strategic", "estrategia", "estrategico", "estrategica", "estrategias", "corporate strategy",
+   "estrategia corporativa", "corporate development", "desarrollo corporativo", "desenvolvimento corporativo",
+   "chief of staff", "jefe de gabinete", "business strategy", "strategic planning", "planeamiento estrategico",
+   "planejamento estrategico", "planificacion estrategica", "strategic initiatives", "transformation", "transformacion",
+   "transformacao", "planning", "planeamiento", "planejamento", "planificacion", "strategy and planning", "strategy planning",
+   "special projects", "proyectos especiales", "management trainee", "general management", "innovation", "innovacion",
+   "inovacao", "emerging platforms", "new ventures", "strategie*", "business planning"],
+  "estrategia.analisis_negocio": [
+   "business analyst", "business analysts", "analista de negocios", "analista de negocio", "business analysis",
+   "analista funcional", "functional analyst", "requirements analyst", "business systems analyst", "systems analyst",
+   "analista de requerimientos", "analista de requisitos", "business insights", "insights analyst", "strategy analyst",
+   "analista de estrategia", "analista de gestion", "analista de gestao", "management analyst", "operations research",
+   "investigacion de operaciones"],
+  "estrategia": [
+   "estrategia y consultoria"]
+ },
+ "weak": {
+  "tecnologia.datos": [
+   "data", "datos", "dados", "analytics", "ai", "ia", "ml", "bi", "insights"],
+  "tecnologia.software": [
+   "engineering", "development", "desarrollo", "desenvolvimento", "dev"],
+  "tecnologia.producto": [
+   "product", "producto", "produto", "produkt*", "produit"],
+  "tecnologia": [
+   "it", "ti", "tech", "technology", "tecnologia", "systems", "sistemas", "technical", "tecnico informatico", "informatica",
+   "informatique", "informatik*"],
+  "operaciones": [
+   "operations", "operaciones", "operacoes", "operation", "operacion", "ops", "op", "operacao"],
+  "operaciones.calidad": [
+   "quality", "calidad", "qualidade", "inspection", "inspector", "inspectora"],
+  "operaciones.produccion": [
+   "production", "produccion", "producao", "plant", "planta", "packaging", "envases", "industria", "industrie", "industrial"],
+  "operaciones.logistica": [
+   "distribution", "distribucion", "distribuicao", "transport", "transporte", "fleet", "flota", "frota", "materials",
+   "materiales", "supply", "planner", "planificador", "planificadora"],
+  "operaciones.proyectos": [
+   "project", "projects", "proyecto", "proyectos", "projeto", "projetos", "program", "programa", "pmo"],
+  "finanzas": [
+   "financial", "financiero", "financiera", "financeiro", "financeira", "reporting", "banking", "banca", "bank", "banco",
+   "insurance", "seguros", "seguro", "fintech", "payments", "pagos", "pagamentos", "finance"],
+  "finanzas.riesgos": [
+   "risk", "riesgo", "risco", "credit", "credito", "fraud", "fraude", "regulatorio"],
+  "comercial": [
+   "business", "negocios", "negocio", "negocios", "revenue", "commerce", "comercio", "trade", "market", "mercado", "clientes",
+   "accounts", "cuentas", "contas", "territory", "regional", "partner", "client"],
+  "marketing": [
+   "brand", "marca", "growth", "media", "medios", "midia", "midias", "communications", "content", "social", "digital",
+   "events", "eventos", "creative", "creativo", "performance"],
+  "atencion": [
+   "customer", "cliente", "clientes", "client", "support", "soporte", "suporte", "service", "servicio", "servico",
+   "servicios", "success"],
+  "personas": [
+   "people", "talent", "talento", "talentos", "culture", "cultura", "hr", "rh", "business partner"],
+  "salud": [
+   "care", "cuidado", "cuidados", "clinical", "clinico", "clinica", "health", "salud", "saude", "medical", "patient",
+   "hospital", "pharma", "pharmaceutical", "farmaceutica", "healthcare"],
+  "ciencia": [
+   "research", "investigacion", "pesquisa", "science", "scientific", "cientifico", "lab", "laboratorio", "r&d"],
+  "legal": [
+   "legal", "law", "juridico", "juridica", "contracts", "contratos", "regulatory"],
+  "educacion": [
+   "education", "educacion", "educacao", "school", "academic", "academico", "learning", "teaching", "students", "schools",
+   "university", "universidad", "universidade", "student", "escuela", "colegio", "escola", "academica", "preschool",
+   "bildung"],
+  "ingenieria": [
+   "ingeniero", "ingeniera", "engenheiro", "engenheira", "ingenieria", "engenharia", "technical", "tecnico",
+   "design engineer", "systems engineer"],
+  "administracion": [
+   "administrative", "administrativo", "administrativa", "admin", "office", "oficina", "escritorio", "back office"],
+  "diseno": [
+   "design", "diseno", "creative", "creativo", "creativa", "visual", "arte", "art"],
+  "hosteleria": [
+   "restaurant", "restaurante", "hotel", "hospitality", "food", "kitchen", "bar", "cafe", "coffee", "travel", "viajes"],
+  "oficios.tecnicos": [
+   "technician", "tecnico", "tecnica", "technicians", "mantenimiento", "maintenance", "repair", "reparacion", "service"],
+  "oficios.construccion": [
+   "construction", "construccion", "construcao", "obra", "obras"],
+  "estrategia": [
+   "strategy", "estrategia", "consulting", "consultoria", "advisory", "planning", "gestao", "gestion", "management"]
+ },
+ "skill_cats": {"lenguaje": "tecnologia.software", "framework": "tecnologia.software", "web": "tecnologia.software", "movil": "tecnologia.software", "arquitectura": "tecnologia.software", "datos": "tecnologia.datos", "ia": "tecnologia.datos", "base_datos": "tecnologia.datos", "devops": "tecnologia.infra", "cloud": "tecnologia.infra", "seguridad": "tecnologia.seguridad", "ti": "tecnologia.soporte_ti", "diseno": "diseno", "marketing": "marketing", "ventas": "comercial", "finanzas": "finanzas", "salud": "salud", "educacion": "educacion", "logistica": "operaciones.logistica", "calidad": "operaciones.calidad", "operaciones": "operaciones", "legal": "legal", "rrhh": "personas", "ingenieria": "ingenieria"},
+ "skill_fallback": {"top": 8, "min_votes": 3, "min_share": 0.6, "spec_min_votes": 2, "spec_min_share": 0.6},
+ "_related_doc": "Areas are not exclusive: companies name the same responsibility differently (almacén, logística, supply chain, distribución, transporte, inventarios, comercio exterior and compras are one family of work). Specialties of the same area are always 'family' (strong). This map adds ADJACENT specialties or areas across the taxonomy (medium); it is symmetric (the loader adds the reverse). Used by /para-ti ranking and by the search filter 'incluir áreas relacionadas'. Extend freely: keys and values are 'area' or 'area.specialty'.",
+ "related": {
+  "operaciones.logistica": [
+   "operaciones.compras", "operaciones.produccion", "operaciones.procesos", "oficios.conduccion",
+   "comercial.operaciones_comerciales"],
+  "operaciones.compras": [
+   "operaciones.produccion", "finanzas.planeamiento"],
+  "operaciones.produccion": [
+   "operaciones.calidad", "operaciones.procesos", "ingenieria.industrial", "ingenieria.mantenimiento", "ingenieria.quimica"],
+  "operaciones.calidad": [
+   "operaciones.procesos", "ciencia.regulatorio", "operaciones.hse", "tecnologia.qa", "ingenieria.industrial"],
+  "operaciones.procesos": [
+   "ingenieria.industrial", "estrategia.analisis_negocio", "estrategia.consultoria"],
+  "operaciones.proyectos": [
+   "tecnologia.producto", "estrategia.estrategia", "ingenieria.civil"],
+  "operaciones.hse": [
+   "ingenieria.energia", "ingenieria.minas"],
+  "tecnologia.software": [
+   "tecnologia.qa", "tecnologia.infra", "tecnologia.datos", "tecnologia.erp", "tecnologia.producto"],
+  "tecnologia.infra": [
+   "tecnologia.seguridad", "tecnologia.soporte_ti"],
+  "tecnologia.soporte_ti": [
+   "atencion.soporte"],
+  "tecnologia.producto": [
+   "diseno.ux", "estrategia.analisis_negocio"],
+  "tecnologia.datos": [
+   "estrategia.analisis_negocio", "comercial.operaciones_comerciales", "marketing.investigacion"],
+  "tecnologia.erp": [
+   "atencion.implementacion", "estrategia.consultoria"],
+  "finanzas.contabilidad": [
+   "finanzas.tesoreria", "finanzas.auditoria", "finanzas.impuestos", "finanzas.planeamiento", "personas.compensaciones"],
+  "finanzas.auditoria": [
+   "legal.cumplimiento"],
+  "finanzas.riesgos": [
+   "legal.cumplimiento"],
+  "finanzas.planeamiento": [
+   "estrategia.estrategia"],
+  "finanzas.inversiones": [
+   "estrategia.estrategia"],
+  "comercial.ventas": [
+   "atencion.exito", "comercial.tienda"],
+  "comercial.desarrollo_negocio": [
+   "estrategia.estrategia", "marketing.marca"],
+  "comercial.preventa": [
+   "tecnologia", "atencion.implementacion"],
+  "comercial.operaciones_comerciales": [
+   "estrategia.analisis_negocio"],
+  "comercial.tienda": [
+   "atencion.soporte"],
+  "marketing.contenido": [
+   "diseno.grafico", "diseno.audiovisual"],
+  "marketing.marca": [
+   "diseno.grafico"],
+  "marketing.digital": [
+   "comercial.desarrollo_negocio"],
+  "atencion.implementacion": [
+   "tecnologia.soporte_ti"],
+  "personas.desarrollo": [
+   "educacion.diseno_instruccional"],
+  "salud.diagnostico": [
+   "ciencia.laboratorio"],
+  "salud.medicina": [
+   "ciencia.clinica"],
+  "salud.enfermeria": [
+   "ciencia.clinica"],
+  "ciencia.regulatorio": [
+   "legal.cumplimiento"],
+  "ingenieria.civil": [
+   "oficios.construccion", "diseno.arquitectura"],
+  "ingenieria.mantenimiento": [
+   "oficios.tecnicos"],
+  "ingenieria.electrica": [
+   "oficios.tecnicos"],
+  "administracion.recepcion": [
+   "hosteleria.alojamiento", "atencion.soporte"],
+  "diseno.ux": [
+   "diseno.grafico"]
+ },
+ "level_terms": {
+  "dir": [
+   "director", "directora", "directores", "diretor", "diretora", "direktor", "direktorin", "directeur", "directrice", "vp",
+   "vice president", "vicepresident", "vicepresidente", "vice presidente", "svp", "evp", "senior vice president",
+   "executive vice president", "chief", "ceo", "cto", "cfo", "coo", "cmo", "cio", "ciso", "cpo", "cro", "chro", "cdo", "cso",
+   "cco", "cro", "founder", "co founder", "cofounder", "president", "presidente", "presidenta", "managing director",
+   "director general", "directora general", "diretor geral", "general director", "country director", "geschaftsfuhrer*",
+   "geschaftsfuhrung", "partner director", "head of department", "directorate", "direccion", "direccao", "board member"],
+  "ger": [
+   "gerente", "gerentes", "gerencia", "head", "head of", "head de", "senior manager", "sr manager", "senior managers",
+   "general manager", "country manager", "subgerente", "sub gerente", "associate director", "assistant director",
+   "deputy director", "superintendente", "superintendent", "abteilungsleit*", "bereichsleit*", "leiter", "leiterin",
+   "leitung", "senior director manager", "group manager", "regional manager", "area manager", "district manager",
+   "plant manager", "branch manager", "chief of staff", "avp", "senior engineering manager",
+   "senior software engineering manager", "national leader", "responsable de departamento"],
+  "jef": [
+   "jefe", "jefa", "jefes", "jefatura", "chefe", "supervisor", "supervisora", "supervisores", "supervision", "supervisao",
+   "coordinador", "coordinadora", "coordinadores", "coordenador", "coordenadora", "coordinacion", "coordenacao",
+   "coordination", "team lead", "teamlead", "team leader", "tech lead", "technical lead", "lead", "leads", "leader",
+   "leaders", "lider", "lideres", "lideranca", "liderazgo", "leadership", "encargado", "encargada", "responsable",
+   "responsavel", "delegado", "delegada", "teamleiter", "teamleiterin", "teamleitung", "chapter lead", "squad lead",
+   "manager", "managers", "assistant manager", "deputy manager", "associate manager", "assistant store manager",
+   "shift manager", "foreman", "capataz", "head chef", "head cook", "head teacher", "head nurse", "charge nurse", "line lead",
+   "shift lead", "crew lead", "chef d equipe", "chef de service", "engineering manager", "staff manager",
+   "group product manager", "practice lead", "chief accountant", "chief engineer", "chief of party", "chief nurse"],
+  "pra": [
+   "intern", "interns", "internship", "internships", "internado", "pasante", "pasantes", "pasantia", "practicante",
+   "practicantes", "practicas", "practica profesional", "practicas profesionales", "becario", "becaria", "becarios",
+   "estagio", "estagiario", "estagiaria", "estagiarios", "jovem aprendiz", "aprendiz", "apprentice", "apprentices",
+   "apprenticeship", "working student", "werkstudent", "werkstudentin", "werkstudierende", "praktikant", "praktikantin",
+   "praktikum", "stagiaire", "stage", "alternance", "alternant", "alternante", "co op", "coop", "summer analyst",
+   "summer associate", "student assistant", "auszubildende*", "ausbildung", "azubi", "인턴", "stagiair", "stagista",
+   "tirocinio", "residency program"],
+  "jun": [
+   "junior", "jr", "jnr", "juniors", "entry level", "entry", "graduate", "graduates", "new grad", "new graduate",
+   "recien egresado", "recien egresada", "recem formado", "recem formada", "trainee", "trainees", "asistente", "asistentes",
+   "assistente", "assistant", "auxiliar", "auxiliares", "ayudante", "ajudante", "associate", "associates", "=I",
+   "early career", "nivel inicial", "einsteiger*", "berufseinsteiger*", "debutant", "debutante", "associate product manager",
+   "associate consultant", "level 1", "nivel 1"],
+  "mid": [
+   "mid", "mid level", "midlevel", "intermediate", "semi senior", "semisenior", "ssr", "semi sr", "pleno", "plena", "medior",
+   "=II", "level 2", "nivel 2", "intermedio"],
+  "sen": [
+   "senior", "sr", "snr", "seniors", "=III", "=IV", "=V", "expert", "experto", "experta", "experte", "expertin",
+   "especialista senior", "principal", "staff engineer", "staff software", "staff data", "staff product", "staff designer",
+   "staff scientist", "staff machine", "staff ml", "staff backend", "staff frontend", "staff security", "staff site",
+   "staff research", "staff applied", "staff infrastructure", "staff platform", "staff full", "staff fullstack",
+   "staff mobile", "staff ios", "staff android", "staff cloud", "staff systems", "staff technical", "staff ux",
+   "staff analytics", "staff ai", "distinguished", "fellow", "black belt", "master black belt", "art director",
+   "lead engineer senior", "level 3", "nivel 3", "confirme", "confirmee"],
+  "ana": [
+   "analyst", "analysts", "analista", "analistas", "engineer", "engineers", "ingeniero", "ingeniera", "engenheiro",
+   "engenheira", "ingenieur", "ingenieurin", "developer", "desarrollador", "desarrolladora", "desenvolvedor",
+   "desenvolvedora", "programmer", "programador", "programadora", "consultant", "consultor", "consultora", "specialist",
+   "especialista", "spezialist*", "designer", "disenador", "disenadora", "scientist", "cientifico", "cientifica", "cientista",
+   "accountant", "contador", "contadora", "auditor", "auditora", "architect", "arquitecto", "arquitecta", "arquiteto",
+   "account executive", "sales executive", "ejecutivo", "ejecutiva", "executivo", "executiva", "representative",
+   "representante", "advisor", "adviser", "asesor", "asesora", "assessor", "recruiter", "reclutador", "reclutadora", "writer",
+   "redactor", "redactora", "copywriter", "editor", "editora", "officer", "administrator", "product owner", "scrum master",
+   "coordinator", "closer", "vendedor", "vendedora", "seller", "agente", "agent", "gestor", "gestora",
+   "member of technical staff", "account manager", "product manager", "project manager", "program manager",
+   "programme manager", "territory manager", "customer success manager", "relationship manager", "partner manager",
+   "community manager", "case manager", "key account manager", "campaign manager", "social media manager", "content manager",
+   "product marketing manager", "success manager", "technical program manager", "client manager", "client success manager",
+   "account manager pr", "gerente de relacionamento", "gerente de negocios", "gerente de cuenta", "gerente de cuentas",
+   "gerente de contas", "gerente de proyecto", "gerente de proyectos", "gerente de projeto", "gerente de projetos", "teacher",
+   "docente", "profesor", "profesora", "professor", "professora", "educator", "nurse", "pharmacist", "therapist", "terapeuta",
+   "technologist", "prevendedor", "prevendedora", "preventista", "entwickler*", "berater*", "referent*", "sachbearbeiter*",
+   "developpeur*", "ingenieur", "charge de", "chargee de", "chef de projet", "lawyer", "attorney", "abogado", "abogada",
+   "advogado", "advogada", "counsel", "paralegal", "buyer", "comprador", "compradora", "planner", "planificador",
+   "planificadora", "economist", "economista", "actuary", "actuario", "underwriter", "trader", "controller",
+   "associate attorney", "associate professor", "assistant professor", "founding engineer", "staff accountant", "staff nurse"],
+  "-": [
+   "lead generation", "lead gen", "lead qualification", "lead nurturing", "principal investigator", "school principal",
+   "assistant principal", "head office", "headquarters", "headcount", "staffing", "staff", "management trainee program",
+   "head start"]
+ },
+ "level_order": [
+  "dir", "ger", "jef", "pra", "sen", "jun", "mid", "ana"],
+ "level_of_kind": {"dir": "direccion", "ger": "gerencia", "jef": "jefatura", "pra": "practicas", "sen": "senior", "jun": "junior", "mid": "analista", "ana": "analista"},
+ "level_from_seniority": {"intern": "practicas", "junior": "junior", "mid": "analista", "senior": "senior", "staff": "senior", "principal": "senior", "lead": "jefatura", "head": "gerencia", "director": "direccion", "executive": "direccion"}
+}

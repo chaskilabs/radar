@@ -1,0 +1,34 @@
+{
+ "meta": {},
+ "result": {
+  "jobOpening": {
+   "jobOpeningShareUrl": "https://amii.bamboohr.com/careers/251",
+   "jobOpeningName": "Event Manager, Upper Bound ",
+   "jobOpeningStatus": "Open",
+   "jobCategoryId": null,
+   "departmentId": "18776",
+   "departmentLabel": "Department: Events & Hosting",
+   "employmentStatusLabel": "Full-Time Permanent",
+   "employmentType": null,
+   "location": {
+    "city": "Edmonton",
+    "state": "Alberta",
+    "postalCode": "T5J 3B1",
+    "addressCountry": "Canada"
+   },
+   "atsLocation": {
+    "country": null,
+    "countryId": null,
+    "state": null,
+    "city": null
+   },
+   "description": "<p><span style=\"color: rgb(250, 165, 60); font-size: 18pt; font-style: italic\">“Our next Event Manager is someone who loves supporting their peers and obsesses over the attendee experience. It’s an exciting time as we scale Upper Bound, and your sharp attention to detail will be key in sharing our mission of ‘AI for good and for all’ with a distinctly ambitious, approachable, and authentic touch”</span></p>\n<p><span style=\"color: rgb(250, 165, 60); font-size: 14pt\">-  Stephanie Enders | Chief Delivery Officer  </span></p>\n<p><br></p>\n<p><span style=\"color: rgb(108, 152, 171); font-size: 14pt; ",
+   "compensation": null,
+   "datePosted": "2026-11-13",
+   "minimumExperience": "Manager/Supervisor",
+   "locationType": "2",
+   "seekPromoted": false,
+   "aiProcessingDisclosureEnabled": false
+  }
+ }
+}

@@ -1,0 +1,20 @@
+Pessoa Exemplo Oito
+Coordenadora de Logística
+São Paulo, Brasil
+
+Resumo
+Coordenadora de logística com 6 anos de experiência em gestão de armazém, controle de estoque e transporte.
+Experiência com WMS, SAP MM, indicadores de nível de serviço (SLA) e melhoria de processos com Lean.
+
+Experiência
+Coordenadora de Logística, Varejista Exemplo (2021 - atual)
+- Gestão de equipe de armazém: recebimento de mercadorias, separação de pedidos e expedição.
+- Planejamento de rotas e gestão de frota de última milha.
+- Negociação com transportadoras e controle de fretes.
+
+Analista de Supply Chain, Indústria Exemplo (2018 - 2021)
+- Planejamento de demanda e S&OP.
+- Importação e exportação, desembaraço aduaneiro.
+
+Ferramentas: SAP, WMS, Excel avançado, Power BI
+Idiomas: Português nativo, inglês intermediário, espanhol avançado

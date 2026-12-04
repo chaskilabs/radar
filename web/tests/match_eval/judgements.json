@@ -1,0 +1,566 @@
+{
+ "01_react_dev_lima_es.txt": {
+  "ashby:devsavant:ded17d6c-feb1-477f-9938-ba9dd9e36d35": {
+   "label": "partly",
+   "why": "Full-stack role centered on Ruby on Rails/Node and Kubernetes; she is frontend React/TS with only light Node."
+  },
+  "ashby:haystacknews:bc002170-add0-4a30-b408-c240ec4e9e24": {
+   "label": "relevant",
+   "why": "Web engineer with React/Redux/TypeScript/Node in Lima; good fit, slightly lower seniority."
+  },
+  "ashby:hirehangar:7021adb6-ce7f-44f0-a677-e646d17e1308": {
+   "label": "relevant",
+   "why": "Senior React/Next.js/TypeScript/Tailwind frontend role; LLM integration experience is a gap but core fits."
+  },
+  "ashby:hirehangar:e4619e61-dd97-4f86-9e9f-909694d85f90": {
+   "label": "partly",
+   "why": "She has WordPress experience, but PHP maintenance role is a step down from senior React work."
+  },
+  "ashby:partisiablockchain:7fc355e5-6020-4386-bd3c-d95d66149b08": {
+   "label": "partly",
+   "why": "Frontend role but requires Vue3 she lacks; junior 2-3 year level."
+  },
+  "ashby:savvy:c3589bc5-04c0-470d-a50d-2d38d4828710": {
+   "label": "partly",
+   "why": "Senior full-stack with Rails/SQL backend; she is frontend-focused with only light Node integration."
+  },
+  "ashby:the-flex:d9457005-2ae9-410f-8fe7-164ff0ad1840": {
+   "label": "partly",
+   "why": "Senior generalist role heavy on backend, APIs, AI agents and infrastructure; she is mainly frontend."
+  },
+  "ashby:truelogic:09bb501c-e72d-4c9e-8df3-212ac53e69d9": {
+   "label": "relevant",
+   "why": "Senior React frontend, Redux, Docker, accessibility, Next.js, GraphQL all match her profile."
+  },
+  "ashby:truelogic:8c3d2c68-6e98-4330-a87b-14eaaedd3ea1": {
+   "label": "relevant",
+   "why": "Senior frontend React/Next.js/TypeScript with modern CSS: strong match."
+  },
+  "ashby:whetstoneresearch:56521f37-6217-4711-b0d0-ce18a2511aa5": {
+   "label": "not",
+   "why": "Backend blockchain indexer/SDK role; different function and domain."
+  },
+  "greenhouse:coderoad:4328775009": {
+   "label": "relevant",
+   "why": "Senior React/TypeScript, Tailwind, Jest/Cypress, CI/CD, AWS: direct match."
+  },
+  "greenhouse:coderoad:4430314009": {
+   "label": "not",
+   "why": "Core stack is .NET/C#/Blazor/SQL Server, 7+ years Microsoft; she is a React/TypeScript frontend dev."
+  },
+  "greenhouse:encora10:5252711007": {
+   "label": "relevant",
+   "why": "Frontend design system engineer, TS/React, testing, WCAG, Peru; 7+ years close to her 6."
+  },
+  "greenhouse:fueledcareers:5428960008": {
+   "label": "partly",
+   "why": "WordPress/React fits, but role is PHP full-stack and more junior than her level."
+  },
+  "greenhouse:nortal:5303629007": {
+   "label": "not",
+   "why": "AEM Java developer/trainer; she lacks AEM, Java, Sling."
+  },
+  "recruitee:easyapplyrekluti:2735690": {
+   "label": "partly",
+   "why": "Strong React and Node fit, but expert Golang in production is required and missing."
+  },
+  "recruitee:easyapplyrekluti:2799726": {
+   "label": "relevant",
+   "why": "Senior frontend React/TypeScript role in Lima matches her 6 years; SQL Server/Oracle is a minor gap."
+  }
+ },
+ "02_data_analyst_bogota_es.txt": {
+  "ashby:devsavant:7a0d6969-1032-4c9b-8eed-524cf581c5da": {
+   "label": "partly",
+   "why": "Senior analytics engineering needing 6+ years, dbt and large-scale data quality; she has 3 years."
+  },
+  "ashby:hirehangar:3c708fbc-3ef1-437f-b45b-7277ed2e3adf": {
+   "label": "partly",
+   "why": "Data analyst function matches but junior entry-level role below her experience."
+  },
+  "ashby:hirehangar:43d6a87c-9cc6-4c89-ba61-d7fea5fff3d2": {
+   "label": "partly",
+   "why": "Skills match SQL, Python, BI, but lead role requires team leadership she lacks."
+  },
+  "ashby:rwazi:2f15db7d-00ad-40e5-992c-e5279dfa96cb": {
+   "label": "partly",
+   "why": "SQL and A/B testing fit, but lacks product/SaaS analytics experience required."
+  },
+  "ashby:toogeza:5070d9fc-a7f2-45cf-a70a-87fe68b55583": {
+   "label": "partly",
+   "why": "Analytics, SQL, BigQuery, A/B fit; lacks GTM, pixels, attribution and marketing tracking core."
+  },
+  "greenhouse:cabify:8654404002": {
+   "label": "partly",
+   "why": "Growth/acquisition role using analytics and experiments; adjacent function to data analysis."
+  },
+  "greenhouse:clara:5205085007": {
+   "label": "relevant",
+   "why": "Data analyst with SQL, dashboards, statistics, Python; working English suffices."
+  },
+  "greenhouse:coderoad:4515252009": {
+   "label": "partly",
+   "why": "Requires 5+ years deep Tableau mastery; she has only internship-level Tableau, 3 years total."
+  },
+  "greenhouse:correlationone:6240917004": {
+   "label": "not",
+   "why": "Requires teaching in Somali; she does not speak Somali."
+  },
+  "greenhouse:powerdigitalmarketing:5274643007": {
+   "label": "partly",
+   "why": "Reporting analyst fits skills, but marketing platforms focus and advanced English required beyond her B2."
+  },
+  "greenhouse:wppmedia:5380155008": {
+   "label": "partly",
+   "why": "Senior BI role requiring GA4/GTM, tagging and ad-tech expertise she lacks."
+  },
+  "greenhouse:wppmedia:5454866008": {
+   "label": "partly",
+   "why": "Power BI dashboards fit, but needs 5+ years, media/ad-tech domain and data QA."
+  },
+  "greenhouse:wppmedia:5459870008": {
+   "label": "relevant",
+   "why": "Data analytics/BI with SQL, Power BI, Tableau, Excel; entry-level slightly below but fits."
+  },
+  "greenhouse:wppmedia:5462307008": {
+   "label": "partly",
+   "why": "Power BI/SQL match, but manager role leading analysts, client-facing; clear seniority gap."
+  },
+  "lever:applydigital:91a371bb-619a-464a-a2b3-b59ec0687460": {
+   "label": "relevant",
+   "why": "BI dashboards in Power BI/Looker Studio, SQL, BigQuery, Airflow match; dbt gap minor."
+  },
+  "lever:immiland-canada-inc:09ef11c6-ef06-4a55-b62d-053aedabc58a": {
+   "label": "partly",
+   "why": "Power BI developer matches skills, but advanced English required and advanced DAX unclear."
+  },
+  "recruitee:joinready:2722246": {
+   "label": "partly",
+   "why": "Data engineering role needing 3 years DE and GCP stack; she has ETL/BigQuery exposure only."
+  },
+  "workable:lago:DD2A36A571": {
+   "label": "relevant",
+   "why": "BI analyst 2-4 years, SQL, Power BI/Tableau/Looker, retail preferred: strong match."
+  },
+  "workable:pavago:6E6879D3D3": {
+   "label": "relevant",
+   "why": "Power BI and data analytics title matches her core tools; no description to contradict."
+  }
+ },
+ "03_ux_designer_cdmx_es.txt": {
+  "ashby:fs-studio:e09266b5-15c5-4dc7-9a9c-0cea9dc864e0": {
+   "label": "partly",
+   "why": "UX research, prototyping and Figma fit, but required XR/AR/VR immersive experience is missing."
+  },
+  "ashby:hirehangar:403e36ce-9e36-4c25-9d74-dbee490e725c": {
+   "label": "relevant",
+   "why": "UI/UX web and mobile, Figma, research and usability testing; English fine."
+  },
+  "ashby:hirehangar:5948735a-7865-4eaa-8587-a1f3edd8954c": {
+   "label": "partly",
+   "why": "Mid-level marketing graphic design with Figma; adjacent to his UX work and earlier graphic role."
+  },
+  "ashby:hirehangar:d969e238-e4c9-4e49-a81c-5f57d6f27248": {
+   "label": "partly",
+   "why": "Marketing/print graphic design with WordPress; he has graphic design background but is now UX/UI."
+  },
+  "ashby:kraken.com:1e7c38ce-3bd3-46a7-878f-f551ccbeebcb": {
+   "label": "partly",
+   "why": "Staff brand/static design, 7+ years; he is UX/product focused with older branding experience."
+  },
+  "ashby:partyhat:b4442789-1522-4432-82e8-bd98f06f8970": {
+   "label": "partly",
+   "why": "Pure illustration role; has illustration/graphic background but current focus is UX/UI."
+  },
+  "ashby:tentens-tech:3aac9316-5d1e-48a4-b0ac-cf152f7a9a6d": {
+   "label": "not",
+   "why": "Ad written in Ukrainian; video/motion marketing creatives, After Effects not in CV."
+  },
+  "ashby:truelogic:cdf1a17f-3d39-491d-bed9-c192bc878ba7": {
+   "label": "partly",
+   "why": "Production design of banners/emails in Figma; adjacent, more execution than UX."
+  },
+  "ashby:winona:6a0a93f4-b1d4-4979-93d9-80dd50d41f93": {
+   "label": "not",
+   "why": "Requires proven performance ad design with metrics; graphic/brand alone explicitly insufficient."
+  },
+  "greenhouse:agency:4718957101": {
+   "label": "partly",
+   "why": "Graphic design AI-training contract; adjacent to his past graphic work, not his UX/UI focus."
+  },
+  "greenhouse:agencywithin:5267423007": {
+   "label": "partly",
+   "why": "Junior freelance presentation design; uses Figma/Adobe but different focus and lower level."
+  },
+  "greenhouse:brandtechplus:8357093": {
+   "label": "partly",
+   "why": "Campaign/brand design with financial charts and InDesign; adjacent to his graphic background, not UX."
+  },
+  "greenhouse:brandtechplus:8404974": {
+   "label": "partly",
+   "why": "Integrated graphic/print design, InDesign; adjacent to their graphic past, not their UX focus."
+  },
+  "greenhouse:spin:4733640005": {
+   "label": "relevant",
+   "why": "Product design with research, wireframes, prototypes, design systems; staff level is about one step up."
+  },
+  "recruitee:easyapplyrekluti:2566032": {
+   "label": "relevant",
+   "why": "UX/UI senior/semi-senior: research, usability testing, IA, Figma, Miro; Spanish."
+  },
+  "recruitee:easyapplyrekluti:2659487": {
+   "label": "relevant",
+   "why": "UX/UI web and mobile, Figma, design systems, agile; 4+ years met; Spanish ad."
+  },
+  "workable:capgemini:3D47D0FB6B": {
+   "label": "relevant",
+   "why": "UX designer role: research, prototyping, Figma; 5 vs 6 years close; advanced English."
+  },
+  "workable:pavago:40E4131AA7": {
+   "label": "partly",
+   "why": "Graphic design role; he did graphic design earlier but now focuses on UX/UI."
+  },
+  "workable:scalepex:A78D875624": {
+   "label": "relevant",
+   "why": "Product UX designer for apps iOS/Android, research, flows, wireframes; matches profile."
+  },
+  "workday:3m.wd1/Search:R01171714": {
+   "label": "partly",
+   "why": "Packaging graphic design is specialized and outside his UX/UI focus; only earlier graphic experience."
+  }
+ },
+ "04_sdr_buenos_aires_es.txt": {
+  "ashby:clipboard:95b7dffa-c179-47a2-9ebf-ae9b4c8f32c1": {
+   "label": "partly",
+   "why": "Full-cycle closing AE role; he has prospecting experience but not closing or negotiation."
+  },
+  "ashby:hirehangar:8fef9918-c340-45bc-a079-81dd0c0828b0": {
+   "label": "partly",
+   "why": "Sales manager role needs 6+ years and team leadership; 2-year SDR is far junior."
+  },
+  "ashby:latamcent:0b9b096c-0f81-49b7-9247-019d24f00ae8": {
+   "label": "partly",
+   "why": "Same domain, but requires 4+ years and 2 years leading SDRs; he has 2 years total."
+  },
+  "ashby:rehire:b9f97487-7f49-4962-8461-55b74c4680f5": {
+   "label": "relevant",
+   "why": "BDR outbound, meetings, HubSpot; B2B SaaS HR experience valued; Spanish."
+  },
+  "ashby:sardine:d913dd28-070b-45c9-8ebf-20f0a2233ed6": {
+   "label": "relevant",
+   "why": "Enterprise BDR 2+ years, Salesforce, Sales Navigator; fraud domain only preferred."
+  },
+  "ashby:telus-digital:578b374b-e799-4756-a40a-be40924a2fd8": {
+   "label": "relevant",
+   "why": "SDR for North America, Salesforce, Apollo, Sales Navigator, BANT; ~3 years close."
+  },
+  "ashby:upcodes:27a2e210-41f0-4d78-b378-8f99fa34555c": {
+   "label": "relevant",
+   "why": "Senior SDR needs 2+ years SDR and Salesforce/Outreach/Apollo; matches."
+  },
+  "greenhouse:feverup:5044292101": {
+   "label": "relevant",
+   "why": "Outbound BDR role with US prospects, Salesforce; same function, slightly junior level."
+  },
+  "greenhouse:feverup:5044298101": {
+   "label": "relevant",
+   "why": "Junior BDR doing outbound prospecting; same function, one level below his experience."
+  },
+  "lever:getwingapp:e21ef574-32f9-414d-bd43-fdceb5393bec": {
+   "label": "relevant",
+   "why": "SDR outbound, cold calling, booking meetings; 1-4 years range fits."
+  },
+  "lever:tryjeeves:8dd563e2-ff11-407d-a1bd-0ee200d1e602": {
+   "label": "relevant",
+   "why": "B2B SDR prospecting, BANT, LATAM and bilingual English/Spanish match her profile."
+  },
+  "recruitee:hypergenllc:2835763": {
+   "label": "relevant",
+   "why": "SDR 1+ year B2B, follow-ups, Apollo/HubSpot, US hours; fluent English."
+  },
+  "workable:lago:4A0BA4C082": {
+   "label": "relevant",
+   "why": "Cold-calling SDR with Apollo and CRM; her SDR track record fits; marketing background only preferred."
+  },
+  "workable:lago:8DB597A602": {
+   "label": "relevant",
+   "why": "SDR outbound prospecting and qualification with HubSpot/Salesforce; direct match."
+  },
+  "workable:lago:EB5B86DDA6": {
+   "label": "relevant",
+   "why": "Outbound SDR with cold calls, CRM; matches her 2 years SDR experience."
+  },
+  "workable:pavago:7DA0731930": {
+   "label": "relevant",
+   "why": "Same SDR role; outbound prospecting experience fits."
+  },
+  "workable:pavago:9ED75C7E05": {
+   "label": "partly",
+   "why": "Inbound rep owning conversion to close; qualification fits but no closing track record."
+  },
+  "workable:pavago:A6035625EA": {
+   "label": "relevant",
+   "why": "Outbound SDR with email, phone, LinkedIn, CRM; direct match."
+  }
+ },
+ "05_support_bilingual_santiago_en.txt": {
+  "ashby:clipboard:76a2e3cc-4426-4492-890d-370f1bf8bc69": {
+   "label": "relevant",
+   "why": "B2B support via voice/email in Zendesk, fluent English; matches her experience well."
+  },
+  "ashby:clipboard:8f01008d-a05a-4fcc-873d-83175e2c70ba": {
+   "label": "relevant",
+   "why": "Chat/voice/email support with Zendesk, fluent English; direct match."
+  },
+  "ashby:hirehangar:4347853d-ba5e-44f0-99fd-5837aa8813af": {
+   "label": "partly",
+   "why": "Core support role fits, but mandatory remote US/UK-company and AI-tool experience not shown in CV."
+  },
+  "ashby:hirehangar:e37be444-87a2-446d-b8d2-4d46647e043a": {
+   "label": "partly",
+   "why": "Ticketing support fits, but requires fintech/payments background and large transaction handling she lacks."
+  },
+  "ashby:hirehangar:fada526e-6567-49bb-97bc-20a07685167a": {
+   "label": "partly",
+   "why": "Senior manager, 5+ years, Shopify and leadership required; she has 4 years IC."
+  },
+  "ashby:skelar:efeb6d49-3569-4350-aa4f-194a509a331a": {
+   "label": "not",
+   "why": "Ad written in Ukrainian for Ukrainian team with evening shifts; candidate does not speak Ukrainian."
+  },
+  "ashby:supabase:8999613e-cbca-4a00-9516-09681a46749e": {
+   "label": "partly",
+   "why": "Support experience fits, but role requires 2+ years billing support for technical customers."
+  },
+  "ashby:tentens-tech:c0bd48c9-3f43-4e07-893d-a6b402394a81": {
+   "label": "not",
+   "why": "Ad and team in Ukrainian; candidate does not speak Ukrainian."
+  },
+  "ashby:whippy:0c2bf684-eb1e-47f4-ac27-2689f08c2803": {
+   "label": "partly",
+   "why": "SaaS support fits, but key requirement is Zapier/no-code workflow building, absent from CV."
+  },
+  "greenhouse:agency:4683845101": {
+   "label": "relevant",
+   "why": "Phone/email/chat support with Zendesk in English; she exceeds entry-level requirements."
+  },
+  "greenhouse:agency:4689535101": {
+   "label": "partly",
+   "why": "Support lead role requires prior team lead experience she lacks."
+  },
+  "greenhouse:sezzle:8164488003": {
+   "label": "partly",
+   "why": "Support domain fits but requires 3+ years people management she lacks."
+  },
+  "lever:applydigital:752160ec-1531-4908-ad7e-dc5ac109d10b": {
+   "label": "partly",
+   "why": "Ticket triage and knowledge base fit, but IT service desk needs deeper technical troubleshooting."
+  },
+  "lever:doola:999a0f10-0738-42f7-a9f6-5c7192e74873": {
+   "label": "relevant",
+   "why": "Customer care via email/phone in English; her 4 years SaaS support and Intercom fit well."
+  },
+  "workday:iqvia.wd1/iqvia:R1554088": {
+   "label": "relevant",
+   "why": "Bilingual call center agent; she has call center and bilingual support experience."
+  }
+ },
+ "06_nurse_madrid_es.txt": {
+  "greenhouse:agency:4688937101": {
+   "label": "partly",
+   "why": "Uses nursing expertise but is AI training work in English; her English is intermediate."
+  },
+  "teamtailor:anicuraglobal:8790285": {
+   "label": "not",
+   "why": "Emergency veterinarian; requires veterinary degree."
+  },
+  "teamtailor:anicuraglobal:8797140": {
+   "label": "not",
+   "why": "Veterinary internship; requires veterinary degree."
+  },
+  "teamtailor:anicuraglobal:8806809": {
+   "label": "not",
+   "why": "Veterinary internship requiring veterinary degree; different profession"
+  },
+  "teamtailor:grupoelcastillo-sociosanitario:4439152": {
+   "label": "not",
+   "why": "Caregiver role far below nursing, requires different technician certificates."
+  },
+  "teamtailor:grupoelcastillo-sociosanitario:6271085": {
+   "label": "relevant",
+   "why": "Registered nurse position requiring nursing degree; she is a licensed nurse."
+  },
+  "teamtailor:grupoelcastillo-sociosanitario:8236664": {
+   "label": "partly",
+   "why": "Nursing assistant role, clearly below a registered nurse's level."
+  },
+  "teamtailor:grupoelcastillo-sociosanitario:8552687": {
+   "label": "relevant",
+   "why": "Nurse position requiring nursing degree; she is a registered nurse."
+  },
+  "teamtailor:horse:8808988": {
+   "label": "not",
+   "why": "Engineering thesis internship for UVa students on vibroacoustics; unrelated to nursing."
+  },
+  "teamtailor:maritimeandhealthcaregroup:4780391": {
+   "label": "not",
+   "why": "Requires an MD with psychiatry specialization and license; she is a nurse."
+  },
+  "teamtailor:maritimeandhealthcaregroup:5860319": {
+   "label": "partly",
+   "why": "Nursing fits, but requires prior cruise spa experience and fluent English; she has intermediate."
+  },
+  "teamtailor:maritimeandhealthcaregroup:8247800": {
+   "label": "not",
+   "why": "Requires medical degree and aesthetic medicine licence; she is a nurse."
+  },
+  "teamtailor:qida:8296569": {
+   "label": "not",
+   "why": "Requires social work, psychology or occupational therapy background, not nursing."
+  },
+  "workable:family-office:18D62ACF4A": {
+   "label": "not",
+   "why": "Nanny/governess needing education degree and fluent English; different profession."
+  },
+  "workable:ooca:2345993EE9": {
+   "label": "not",
+   "why": "Psychiatrist role requiring medical degree."
+  },
+  "workable:ooca:8E7C481B31": {
+   "label": "not",
+   "why": "Psychologist role requiring psychology doctorate and licence."
+  },
+  "workday:iqvia.wd1/iqvia:R1581825": {
+   "label": "not",
+   "why": "Pharma field sales/delegate role, not nursing."
+  }
+ },
+ "07_accountant_quito_es.txt": {
+  "hiringroom:ales:6b04a992dc729c9e2c42b41e": {
+   "label": "partly",
+   "why": "Cost accounting specialization in industry; she is a general accountant without cost accounting experience."
+  },
+  "hiringroom:bancocentraldelecuador:6ac82cf60d32b3dd4834c7a7": {
+   "label": "relevant",
+   "why": "Accounting/financial analyst role in Quito fits her 8 years of general accounting and financial analysis."
+  },
+  "hiringroom:cresa:6af5d5e50382d6908a5361e3": {
+   "label": "not",
+   "why": "Collections agent role, a different function from accounting."
+  },
+  "hiringroom:cresa:6afde333f1a639f02a48c211": {
+   "label": "not",
+   "why": "Collections agent role, a different function from accounting."
+  },
+  "hiringroom:cresa:6b1035420db97b9ee81b8162": {
+   "label": "not",
+   "why": "Collections agent role, a different function from accounting."
+  },
+  "hiringroom:danec:6abb90cb1ec66a9f932b8b8f": {
+   "label": "partly",
+   "why": "Payroll analyst: she handles payroll and benefits, but it is only part of her accounting background."
+  },
+  "hiringroom:plasticaucho:6af35768f81bbb1467df8b01": {
+   "label": "relevant",
+   "why": "Accountant role at an industrial company matches her general accounting, tax and closing experience."
+  },
+  "hiringroom:startup:6a5aa2cd2b88cd30a133aeee": {
+   "label": "partly",
+   "why": "Same profession, but junior accountant role is well below her 8 years as general accountant."
+  },
+  "pinpoint:princesscruises:331759": {
+   "label": "not",
+   "why": "Cruise ship beverage attendant, unrelated to accounting; English-language hospitality job."
+  },
+  "recruitee:easyapplyrekluti:2197761": {
+   "label": "relevant",
+   "why": "General accountant role she already holds: NIIF, SRI, closes; transfer pricing experience missing but core matches."
+  },
+  "recruitee:easyapplyrekluti:2623186": {
+   "label": "partly",
+   "why": "Accounting assistant/analyst work she covers fully, but clearly below her general accountant seniority."
+  },
+  "teamtailor:puntonet:8219246": {
+   "label": "relevant",
+   "why": "Accounting analyst with NIIF, tax, closes; one level below her, close functional match."
+  },
+  "teamtailor:puntonet:8684567": {
+   "label": "partly",
+   "why": "Treasury analyst is adjacent to accounting; bank reconciliations and AP/AR overlap, treasury operations not core."
+  },
+  "teamtailor:puntonet:8791228": {
+   "label": "partly",
+   "why": "Accounting assistant for 1-2 years experience; same field but large seniority gap."
+  }
+ },
+ "08_logistics_coordinator_sao_paulo_pt.txt": {
+  "greenhouse:c6bank:4724523005": {
+   "label": "not",
+   "why": "Commercial planning in banking, requires financial-sector experience; different field."
+  },
+  "solides:civitt:947865": {
+   "label": "partly",
+   "why": "Stockkeeper is same warehouse field but entry-level manual role, big seniority gap."
+  },
+  "solides:comercialbezerra:956453": {
+   "label": "relevant",
+   "why": "Logistics supervisor covering transport, routing, warehousing, inventory and team; direct match."
+  },
+  "solides:dynamis:952289": {
+   "label": "partly",
+   "why": "Purchasing analyst; adjacent function, her import and supplier negotiation experience partly covers it"
+  },
+  "solides:eternit:954237": {
+   "label": "partly",
+   "why": "Junior export analyst; she has import/export and customs experience but role is junior and narrow."
+  },
+  "solides:ghlogistica:932609": {
+   "label": "not",
+   "why": "Forklift/pallet operator, manual operational role requiring machine operation, not a coordinator fit."
+  },
+  "solides:ghlogistica:957697": {
+   "label": "partly",
+   "why": "Operational logistics analyst tasks (invoices, WMS ops); clearly junior to her coordinator level."
+  },
+  "solides:ghlogistica:959557": {
+   "label": "not",
+   "why": "Forklift/pallet operator, manual operational role requiring machine operation, not a coordinator fit."
+  },
+  "solides:grupoastoria:924990": {
+   "label": "relevant",
+   "why": "Logistics indicators, costs, dashboards, WMS and continuous improvement match her background."
+  },
+  "solides:grupoastoria:962155": {
+   "label": "relevant",
+   "why": "Warehouse/logistics supervision: receiving, picking, shipping, WMS inventory, team leadership; matches her coordinator experience."
+  },
+  "solides:grupobringel:758066": {
+   "label": "partly",
+   "why": "Logistics coordinator with routes and fleet, but requires cold chain biological transport and biosafety she lacks."
+  },
+  "solides:grupobringel:939858": {
+   "label": "relevant",
+   "why": "Inventory analyst: stock control, inventories, KPIs, Power BI; close function, TOTVS instead of SAP."
+  },
+  "solides:grupolapastina:904600": {
+   "label": "relevant",
+   "why": "Inventory control, SAP, WMS and retail logistics match; analyst level about one step down."
+  },
+  "solides:grupopatrimar:953357": {
+   "label": "not",
+   "why": "Construction works planning needing civil engineering and site experience; different field from logistics."
+  },
+  "solides:grupoprimees:902029": {
+   "label": "partly",
+   "why": "Stockkeeper for auto parts, same field but entry-level manual role far below her level."
+  },
+  "solides:integrarhconsultoria:919823": {
+   "label": "relevant",
+   "why": "Logistics coordinator role: team leadership, stock, fleet and indicators match her experience."
+  },
+  "solides:kennelan:951103": {
+   "label": "not",
+   "why": "Driver's helper loading/unloading trucks; manual role unrelated to her coordination level."
+  }
+ }
+}

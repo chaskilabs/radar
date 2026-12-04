@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://acme-talent.example/jobs/</loc></url>
+  <url><loc>https://acme-talent.example/jobs/remote1/</loc></url>
+  <url><loc>https://acme-talent.example/jobs/graph2/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://acme-talent.example/jobs/expired3/</loc></url>
+  <url><loc>https://acme-talent.example/jobs/gone4/</loc></url>
+  <url><loc>https://acme-talent.example/jobs/private5/</loc></url>
+  <url><loc>https://other-site.example/jobs/x1/</loc></url>
+  <url><loc>https://pe.linkedin.com/jobs/view/123</loc></url>
+</urlset>

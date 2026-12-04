@@ -1,0 +1,56 @@
+[Unit]
+Description=radar crawl (boards that are due, by tier, plus the Workable feed, into /var/lib/radar/jobs.db)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=radar
+Group=radar
+WorkingDirectory=/opt/radar/engine
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+# --subdomain-workers 3: Workday/Personio/... boards each live on their own host, so 3 threads per
+# such ATS still mean 1 req/s per host. --workable-details 5: the Workable feed brings descriptions.
+# Every 15 min (radar-crawl.timer). --max-minutes 12: no new board starts after 12 min, so a run
+# normally ends before the next one. Never two at once: systemd does not start a oneshot unit that is
+# still active, and flock -n skips (exit 0) if a manual crawl/discover holds the lock.
+# The Workable feed (at most once per hour) can take longer than 12 min; the timeout covers it.
+ExecStart=/usr/bin/flock -n -E 0 /var/lib/radar/crawl.lock /usr/bin/python3 /opt/radar/engine/crawl.py --db /var/lib/radar/jobs.db --due --max-minutes 12 --subdomain-workers 3 --workable-details 5
+TimeoutStartSec=55min
+
+# Resource limits: the t3.small (1.9 GB) is dedicated to radar now; the web service keeps priority.
+MemoryMax=600M
+MemorySwapMax=0
+CPUQuota=80%
+TasksMax=64
+Nice=10
+IOSchedulingClass=idle
+CPUSchedulingPolicy=batch
+
+# Hardening (needs outbound internet, so no IPAddressDeny here)
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/radar
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+CapabilityBoundingSet=
+AmbientCapabilities=
+UMask=0027

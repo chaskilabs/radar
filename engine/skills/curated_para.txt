@@ -1,0 +1,249 @@
+# Paraphrase patterns (skillmatch step 5b): id | pattern
+# A pattern is a sequence of slots separated by spaces. In a slot, '/' separates alternatives; 'abc*' matches any
+# token starting with 'abc' (>= 3 letters); '~N' (N <= 3) skips 0..N tokens. Tokens are folded (lowercase, no
+# accents), so write them plain. A match never crosses a full stop, colon, bracket or newline (commas are fine).
+# Keep every pattern a precise verb + object (or noun + noun) phrase: no loose bag of words.
+
+# ---- sales / account management
+account_management | manag*/own/owning/grow/growing/expand*/develop*/handl* ~2 book/portfolio ~1 of ~1 accounts/clients/customers/business
+account_management | manag*/own/owning/grow/growing/expand*/handl* ~2 account/client/customer portfolio/portfolios
+account_management | gestion*/gestionar/administrar/atender/desarrollar/fidelizar/mantener ~3 cartera/carteras/cuentas ~2 clave/clientes/estrategicas/corporativas
+account_management | gerir/gerenciar/gestao/administrar/atender/cuidar/desenvolver/manter/acompanhar ~3 carteira/carteiras/contas ~2 clientes/chave/estrategicas/principais
+account_management | gerir/gerenciar/administrar/atender/cuidar ~1 a/da/sua/uma ~1 carteira
+account_management | betreu*/pflege*/entwickl*/ausbau* ~3 bestandskunden/schlusselkunden/key-accounts/kundenstamm/kundenportfolio
+account_management | gerer/developper/suivre/fideliser/animer ~3 portefeuille/portefeuilles ~2 clients/comptes
+account_management | build*/maintain*/strengthen*/develop*/foster*/nurtur* ~3 long-term/long/lasting/trusted/strong ~1 client/customer relationships
+pipeline_management | manag*/own/owning/build*/maintain*/forecast* ~3 sales/deal/opportunity pipeline/pipelines
+pipeline_management | manage ~2 each/every/all stage/stages/phase/phases of ~2 sales/deal cycle/process/funnel
+prospecting | prospectar/captar/buscar/identificar ~2 nuevos/novos/potenciales/potenciais ~1 clientes/cuentas/contas
+prospecting | prospecter/demarcher/identifier ~2 nouveaux ~1 clients/prospects/comptes
+prospecting | neukunden/neue_kunden ~2 gewinnen/akquirieren/ansprechen/akquise
+prospecting | akquise ~1 von ~1 neukunden
+deal_closing | close/closing/closes/cerrar/fechar/conclure/abschliessen ~2 deals/deal/sales/ventas/vendas/ventes/negocios/negocios/contracts/contratos
+deal_closing | negotiat*/negociar ~1 and/y/e ~1 close/closing/cerrar/fechar
+negotiation | negotiat* ~3 contract/contracts/terms/pricing/prices/rates/agreements/deals/renewals/conditions
+negotiation | negociar/negociando/negociacion/negociacao ~3 contratos/condiciones/condicoes/precios/precos/tarifas/acuerdos/acordos/proveedores/fornecedores/agencias
+negotiation | negocier/negociation ~3 contrats/conditions/prix/tarifs/accords/fournisseurs
+negotiation | verhandl* ~3 vertrage/vertragen/konditionen/preise/lieferanten
+proposals | prepar*/creat*/writ*/draft*/build*/develop*/craft* ~3 proposals/proposal/quotes/quotations/rfps/rfp/bids/tenders
+proposals | elaborar/preparar/redactar/montar/construir/apresentar/presentar ~3 propuestas/propostas/cotizaciones/cotacoes/ofertas
+proposals | construire/rediger/preparer/elaborer ~3 propositions/offres/devis
+proposals | erstell*/ausarbeit* ~3 angebote/angeboten
+client_presentations | demo*/demonstrat*/present*/showcas* ~2 our/the ~1 product/products/solution/solutions/platform/software/offering
+client_presentations | presentar/demostrar/apresentar/demonstrar/presenter/demontrer ~3 soluciones/solucoes/solutions/productos/produtos/produits/plataforma/plateforme
+client_presentations | product/live/sales/software ~1 demos/demo/demonstrations/demonstration
+field_sales | visit*/meet*/rencontr* ~3 clients/customers/prospects/accounts ~2 in_person/on-site/en_personne/sur_site
+field_sales | manag*/gestion*/gestionar/cover*/develop* ~2 territory/territorio/territoire/territories/gebiet/vertriebsgebiet
+lead_generation | generat*/build*/creat*/driv* ~2 qualified/new/inbound/outbound ~1 leads/pipeline/demand/opportunities
+lead_generation | qualif*/calificar ~2 leads/inbound_leads/prospects/prospectos
+cold_calling | cold ~1 calls/calling/outreach/emails/emailing
+cold_calling | llamadas ~1 en_frio/frias
+cold_calling | chamadas ~1 a_frio/frias
+business_development | identif*/develop*/pursu*/uncover*/open* ~3 new ~1 business/market/growth opportunities/opportunity/markets
+business_development | identifier/developper/detecter ~3 nouvelles ~1 opportunites/marches
+upselling | upsell*/cross_sell/cross_selling/cross-sell ~2 opportunities/products/services/clients/customers/accounts/existing
+customer_success | drive/driv*/ensur*/improv*/increas*/boost* ~3 adoption/retention/renewals/renewal/expansion/churn
+customer_success | reduc*/prevent*/minimi* ~2 churn
+customer_success | onboard*/implement* ~3 new ~1 customers/clients/accounts
+customer_success | fidelizacion/fidelizar/fidelizacao/fidelizar ~2 clientes/clients
+customer_service | respond*/answer*/handl*/resolv*/address* ~3 customer/client/guest/patient/member inquiries/enquiries/questions/requests/issues/complaints/concerns
+customer_service | atender/atencion/atendimento/responder/resolver ~3 consultas/dudas/solicitudes/reclamos/requerimientos/pedidos/duvidas/solicitacoes ~2 clientes/cliente/usuarios
+complaint_handling | handl*/resolv*/manag*/gestionar/resolver/tratar ~3 complaints/complaint/reclamos/reclamaciones/reclamacoes/quejas/reclamations
+sales | sell*/vender/vend* ~3 products/services/solutions/productos/servicios/produtos/servicos/soluciones/solucoes
+b2b_sales | sell*/selling/sold ~3 to/into ~2 businesses/enterprises/companies/smbs/smb/enterprise/organizations
+b2b_sales | b2b ~1 sales/selling/ventas/vendas/vertrieb/verkauf/vertriebserfahrung/vente/ventes/commercial
+b2b_sales | experience ~2 b2b ~1 environment/setting/sales
+b2c_sales | retail ~1 sales/selling/ventas/vendas
+b2c_sales | ventas/venta ~1 retail/minoristas/en tienda/al detalle
+crm | crm ~1 tools/systems/system/software/platform/platforms/sistemas/ferramentas/herramientas/tool
+
+# ---- support / service
+technical_support | troubleshoot*/diagnos*/resolv*/debug* ~3 technical/customer/user/users/client/clients/hardware/software/application/network/connectivity/product/integration/api ~1 issues/issue/problems/problem/incidents/tickets/questions/errors
+technical_support | troubleshoot*/diagnos* ~2 and ~2 resolv*/fix*/solv* ~3 issues/problems/incidents/tickets
+technical_support | technical ~1 troubleshooting
+technical_support | resolver/solucionar/diagnosticar/atender ~3 incidencias/problemas/incidentes/fallas/falhas/problemas ~1 tecnicas/tecnicos/de_hardware/de_software
+technical_support | resoudre/diagnostiquer ~3 incidents/problemes/pannes ~1 techniques
+technical_support | technische/technischen ~1 probleme/storungen/fragen ~2 losen/beheben/analysieren
+technical_support | soporte/suporte ~1 tecnico/aplicativo/de_aplicaciones/a_aplicaciones/de_segundo_nivel/de_nivel_2/n2/de_primer_nivel
+it_support | support*/assist*/help* ~2 end ~1 users/user ~1 with ~3 hardware/software/devices/laptops/equipment
+it_support | instal*/configur*/set ~2 hardware/laptops/computers/workstations/printers/peripherals/equipos/computadoras/notebooks
+itil | on-call ~2 rotation/rotations/duty/duties/schedule/support/shifts/responsibilities
+itil | participat*/join*/take*/be ~3 on-call ~1 rotation/rotations/duty/duties/schedule/shifts
+itil | incident ~1 management/handling/triage/escalation/escalations
+itil | respond*/handl*/manag*/triag*/resolv* ~3 production ~1 incidents/incident/outages/issues
+itil | post-mortems/postmortems/incident_reviews/root_cause_analysis ~1 and/of/for/on/process/processes/reviews
+sla_kpi | meet*/maintain*/ensur*/achiev*/cumplir/garantizar/garantir/respect* ~3 slas/sla/service_levels/service_level/niveles_de_servicio/niveis_de_servico
+customer_support | support*/assist*/help*/serv* ~2 customers/clients/users ~2 via/over/through/by ~1 phone/email/chat/telephone/tickets
+customer_support | atencion/atender/soporte/atendimento/suporte ~3 por/via ~1 telefono/correo/chat/whatsapp/telefone/email/e-mail
+
+# ---- data / BI
+data_visualization | build*/creat*/develop*/design*/maintain*/own/owning/deliver*/produc* ~3 dashboards/dashboard/visualizations/visualisations
+data_visualization | build*/creat*/develop* ~2 reports ~1 and ~1 visualizations/dashboards
+sql | writ*/optimi*/tun*/build*/run*/author* ~3 sql ~1 queries/query/scripts/statements/code/models
+sql | escribir/optimizar/desarrollar/escrever/otimizar ~3 consultas/queries ~1 sql/en_sql/de_sql
+sql | sql-abfragen/requetes_sql ~1 und/and/et/schreiben/optimieren/ecrire
+etl | build*/develop*/design*/maintain*/own/architect* ~3 data ~1 pipelines/pipeline/ingestion/integrations/flows/workflows
+etl | construir/desarrollar/disenar/mantener/desenvolver/criar/construire/developper ~3 pipelines/pipeline/flujos/fluxos/flux ~2 de/of/des ~1 datos/dados/donnees/data
+data_quality | clean*/cleans*/validat*/dedupl*/standardiz*/standardis* ~3 data/datasets/records/data_sets
+data_modeling | design*/build*/creat*/develop*/own/maintain* ~3 data ~1 models/model/schemas/schema
+data_modeling | modelado/modelagem/modelamiento/modelisation/modellierung ~2 de/des ~1 datos/dados/donnees/daten
+data_engineering | data ~1 platform/platforms/infrastructure/infra ~1 engineering/team/development
+statistics | statistical ~2 analysis/analyses/models/modeling/modelling/methods/algorithms/techniques/significance/inference/testing
+statistics | analisis/analise/metodos/modelos ~1 estadisticos/estatisticos/estadistico/estatistico
+ab_testing | a_b ~1 test/tests/testing/experiments/experimentation
+forecasting | demand/sales/revenue/financial/cash ~1 forecasting/forecasts/forecast
+forecasting | build*/creat*/develop*/own/prepar*/maintain* ~3 forecasts/forecast/forecasting_models/projections
+machine_learning | train*/build*/deploy*/develop*/design* ~3 ml/machine_learning ~1 models/model/systems/pipelines
+mlops | deploy*/serv*/operationaliz*/productioniz* ~3 models/model/ml/machine_learning ~2 in/into/to ~1 production
+mlops | desplegar/despliegue ~3 modelos/sistemas ~3 machine_learning/ml ~2 en ~1 produccion
+mlops | model ~1 deployment/serving/monitoring/registry
+
+# ---- software
+frontend_dev | ship*/build*/develop*/implement* ~3 features/interfaces/uis/ui/components/pages/screens ~2 in/with/using ~1 react/vue/angular/svelte/next.js/nextjs/typescript
+frontend_dev | build*/develop*/implement* ~3 responsive/accessible/pixel-perfect ~2 web/user ~1 interfaces/applications/pages/uis
+backend_dev | build*/develop*/design*/maintain*/own/scal* ~3 backend/back-end/server-side ~1 services/systems/apis/infrastructure/components/logic/applications
+backend_dev | desarrollo/desenvolvimento/developpement/entwicklung ~2 backend/back-end
+rest_api | design*/build*/develop*/implement*/integrat*/consum*/maintain* ~3 rest/restful/public/internal/third-party ~1 apis/api/endpoints
+rest_api | integrat*/consum* ~2 third-party/external ~1 apis/api/services
+rest_api | integracion/integracao/integraciones/integracoes/integrar/consumir ~3 apis/api/servicios_rest/servicos_rest
+cloud_computing | deploy*/run*/operat*/manag*/build* ~3 on/in ~1 aws/azure/gcp/the_cloud
+cicd | ci_cd ~1 pipelines/pipeline/workflows/tooling
+cicd | continuous ~1 integration/delivery/deployment
+test_automation | writ*/build*/develop*/maintain*/automat* ~3 automated/automation ~1 tests/test_suites/testing/test_scripts
+test_automation | testes/pruebas/tests ~1 automatizados/automatizadas/automatises/automatisierte/automatizzati
+unit_testing | writ* ~2 unit ~1 tests/test
+unit_testing | testes/pruebas/tests ~1 unitarios/unitarias/unitaires/de_unidade/de_unidad
+unit_testing | unit ~1 and ~1 integration ~1 tests/testing
+code_review | review*/revisar ~2 code/codigo/pull_requests/prs/merge_requests
+code_review | peer/code ~1 reviews/review/revisions/revisiones
+system_design | arquitectura/arquitetura/architecture/architektur ~2 de/des/von ~1 software/sistemas/systemes/systemen/soluciones/solucoes/solutions
+system_design | design* ~3 scalable/distributed/resilient/high-availability/fault-tolerant ~1 systems/services/architectures/architecture
+distributed_systems | distributed ~2 systems/architectures/computing/services
+distributed_systems | sistemas/systemes/systeme ~1 distribuidos/distribuidos/distribues/distribuidos
+microservices | microservice/microservices ~1 architecture/architectures/based
+mobile_dev | build*/develop*/ship* ~3 mobile/ios/android ~1 apps/app/applications/features
+mobile_dev | desarrollo/desenvolvimento/developpement ~2 de ~1 aplicaciones/aplicativos/applications ~1 moviles/moveis/mobiles/mobile
+ai_tools | ai-assisted ~1 development/coding/engineering/workflows
+ai_tools | ai/ia/ki ~1 coding/code ~1 assistants/assistant/tools/agents/agent
+ai_tools | coding/code ~1 agents/assistants/copilots
+ai_tools | ferramentas/herramientas/outils/tools ~2 de/d ~1 ia/ai/inteligencia
+prototyping | rapid ~1 prototyping/prototypes/prototype/prototype-and-validation
+prototyping | build*/creat*/design* ~2 prototypes/prototype/prototipos/prototipo/prototypen
+ux_design | ui ~1 ux
+ui_design | design* ~3 user_interfaces/interfaces/ui/screens/layouts ~2 for/across ~1 web/mobile
+user_research | conduct*/run*/lead*/plan* ~3 user/usability/customer ~1 research/interviews/testing/tests/studies
+user_research | entrevistas/pesquisas/investigacion/pesquisa ~1 con/com/de ~1 usuarios/usuario
+user_research | usability ~1 testing/tests/studies/research
+
+# ---- product / project / management
+roadmapping | gestionar/definir/construir/construis/construire/definir/gerir/elaborar ~2 roadmap/roadmaps/hoja_de_ruta
+roadmapping | roadmap ~1 planning/prioritization/prioritisation/definition
+stakeholder_mgmt | gestionar/gerir/gerenciar/alinear/alinhar/coordinar/gerer/aligner ~3 stakeholders/partes_interesadas/partes_interessadas/parties_prenantes
+project_management | project ~1 planning/scheduling/tracking/delivery/coordination
+project_management | planificacion/seguimiento/planejamento/acompanhamento ~2 de ~1 proyectos/projetos
+business_analysis | gather*/defin*/document*/elicit*/writ*/translat* ~3 business/functional/technical/product/user ~1 requirements/requirement/specifications
+business_analysis | levantar/definir/documentar/relevar/recopilar/levantamento/levantamiento ~3 requerimientos/requisitos/necesidades del negocio/necessidades do negocio
+business_analysis | anforderungen ~2 aufnehmen/erheben/analysieren/definieren/dokumentieren
+process_improvement | process ~1 optimization/optimisation/improvement/improvements/redesign/automation/reengineering/standardization
+process_improvement | business ~1 process ~1 optimization/optimisation/improvement/management/modeling/modelling/automation/reengineering
+process_improvement | prozessoptimierung/prozessverbesserung/prozessverbesserungen/procesverbetering
+okrs | okrs/okr
+change_management | change ~1 management/enablement
+change_management | gestion/gestao/gerenciamento ~1 del/de/da ~1 cambio/mudanca/mudancas/changement
+facilitation | facilitat*/conduct*/run/running/lead/leading/organiz*/organis*/host* ~2 workshops/workshop/talleres/ateliers/design_sprints/retrospectives
+facilitation | facilitar/conducir/organizar/impartir/animar ~2 talleres/ateliers/workshops
+budgeting | manag*/own/owning/control*/oversee*/track*/monitor* ~3 budget/budgets/p&l
+budgeting | gestionar/administrar/controlar/gerir/gerenciar/controlar/gerer/piloter/verwalten ~3 presupuesto/presupuestos/orcamento/orcamentos/budget/budgets/costos/custos
+budgeting | elaborar/preparar/develop*/prepar*/creat* ~2 budgets/budget/presupuesto/presupuestos/orcamento/orcamentos
+contract_management | gestionar/administrar/elaborar/revisar/gerir/redigir/rediger/gerer ~3 contratos/contrats/acuerdos/acordos/convenios
+event_marketing | organizar/coordinar/planificar/gestionar/organizar/coordenar/organiser/planifier/organisieren/planen ~3 eventos/evenements/events/veranstaltungen/ferias/feiras/salons/messen/activaciones/ativacoes
+content_marketing | creat*/produc*/develop*/writ*/plan* ~3 content ~2 for ~2 social/blog/website/newsletter/linkedin/channels
+content_marketing | content ~1 strategy/creation/calendar/production/plan/planning
+social_media | manag*/run*/grow*/own* ~3 social_media/socials/social_channels/social_accounts
+social_media | gestionar/administrar/gerir/gerenciar/gerer/animer/betreuen ~3 redes_sociales/redes_sociais/reseaux_sociaux/social-media-kanale/social_media
+copywriting | redactar/redigir/escribir/escrever/rediger/verfass*/texten/schreib* ~3 textos/copys/copies/textes/texte/artigos/articulos/articles/beitrage/newsletters/posts
+seo | search ~1 engine ~1 optimization/optimisation
+segmentation | segment* ~3 audiences/audience/customers/users/clients
+segmentation | segmentar/segmentacion/segmentacao ~2 de ~1 audiencias/clientes/publicos/base
+market_research | analy*/research*/monitor*/track* ~3 market/competitor/competitors/competitive/industry ~1 trends/landscape/analysis/research
+marketing_analytics | measure*/track*/report*/analy* ~3 campaign/marketing ~1 performance/effectiveness/results/roi/kpis/metrics
+marketing_analytics | medir/analizar/medir/analisar/mesurer/analyser ~3 rendimiento/desempeno/desempenho/resultados/performance/impacto ~3 campanas/campanhas/campagnes/marketing
+paid_media | manag*/run*/optimi*/launch* ~3 paid ~1 campaigns/media/social/search/ads/advertising/acquisition
+paid_media | performance marketing
+paid_media | media ~1 buying/optimization/optimisation/planning
+graphic_design | design*/creat*/produc* ~3 visual/graphic/print ~1 assets/materials/collateral/designs
+presentation_design | design*/creat*/build* ~3 presentations/decks/pitch_decks/slide_decks
+presentation_design | pitch ~1 decks/deck
+motion_design | motion ~1 graphics/design/designs/animations
+branding | brand ~1 identity/identities/guidelines/book/system
+branding | identidad/identidade/identite ~2 visual/de_marca/corporativa/visuelle
+branding | corporate ~1 design/identity
+recruiting | full-cycle/end-to-end ~1 recruiting/recruitment/hiring
+learning_development | design*/develop*/deliver*/creat* ~3 training ~1 programs/programmes/materials/sessions/curricula/content
+learning_development | disenar/impartir/desarrollar/crear/criar/ministrar/concevoir/animer ~3 capacitaciones/capacitacion/formaciones/formacion/treinamentos/formations/formation
+teaching | plan*/deliver*/teach* ~3 lessons/lesson/classes/courses/curriculum
+classroom_mgmt | manag* ~3 classroom/classrooms/student_behavior/student_behaviour
+assessment | assess*/evaluat*/monitor*/track* ~3 student/students/learner/learners/pupil/pupils ~1 progress/performance/learning/achievement
+curriculum | develop*/design*/creat*/enhanc*/adapt* ~3 curriculum/curricula/syllabus/syllabi/instructional_materials/course_materials
+curriculum | desarrollo/diseno/elaboracion/elaborar/disenar ~2 de ~1 contenidos/curriculos/curriculum/materiales ~1 educativos/didacticos/curriculares
+lesson_planning | lesson/lessons ~1 plans/planning/plan/preparation
+patient_care | provid*/deliver* ~3 direct/high-quality/compassionate/quality/bedside ~1 patient ~1 care
+patient_care | atencion/cuidado/cuidados/atendimento/soins/prise ~2 de/al/aos/a/aux/en_charge ~1 pacientes/paciente/patients
+vital_signs | monitor*/check*/record*/take/taking ~3 vital_signs/vitals
+medication_admin | administer*/dispens* ~2 medications/medication/medicines/drugs
+medication_admin | administrar/administracion/administracao ~2 medicamentos/medicacion/medicacao
+wound_care | apply*/change*/dress* ~3 dressings/dressing/bandages/wounds
+warehouse | load*/unload* ~3 trucks/truck/goods/containers/pallets/shipments/freight/merchandise/deliveries/vans/trailers
+warehouse | carga/descarga/cargar/descargar ~3 camiones/mercaderia/mercancia/mercancias/contenedores/pallets/palets/caminhoes/mercadorias
+trade_marketing | stock*/organi*/arrang*/display* ~3 merchandise/products/shelves
+trade_marketing | reposicion/reposicao/exhibicion/exhibicao/reponer/repor ~3 de ~1 mercaderia/mercancia/mercadorias/productos/produtos/gondolas
+procurement | sourc*/purchas*/procur*/buy*/order* ~3 materials/goods/supplies/equipment/components/parts ~1 from ~2 suppliers/vendors
+procurement | compras/adquisiciones/aquisicoes ~2 de ~1 materiales/insumos/materiais/bienes/equipos
+transport | manag*/oversee*/coordinat* ~2 end-to-end ~1 shipments
+transport | gestion/gestionar/coordinar/planificar/gerenciar/coordenar ~2 de ~1 envios/despachos/entregas/rutas/transporte/fletes
+supply_chain | supply ~1 chain/chains ~1 management/operations/planning/optimization
+quality_control | control/controle/aseguramiento/garantia/gestion/gestao ~2 de/da ~1 calidad/qualidade/la_calidad
+hse | safety ~1 regulations/procedures/protocols/standards/compliance/guidelines
+hse | normas/normativa/normativas/reglas/normes ~2 de ~1 seguridad/seguranca/securite/higiene
+maintenance | perform*/carry*/conduct* ~3 routine/preventive/preventative/scheduled/regular ~1 maintenance/inspections/checks
+accounting | prepar*/record*/post*/maintain* ~3 journal_entries/ledgers/accounting_records
+accounting | registros/asientos/lancamentos ~1 contables/contabeis/contabiles
+ap | process*/review*/post*/approv*/enter*/match* ~3 invoices/invoice/receipts/vendor_bills/bills
+ap | procesar/registrar/revisar/conciliar/processar/lancar ~3 facturas/faturas/notas_fiscais/comprobantes
+ar | collect*/follow ~3 overdue/outstanding/unpaid ~1 invoices/payments/balances/accounts
+ar | gestion/gestao/gestionar ~2 de ~1 cobranza/cobranzas/cobrancas/cobranca/recouvrement
+month_end | month-end/monthly/year-end/quarterly ~1 close/closing/closes
+month_end | cierre/cierres/fechamento/fechamentos/cloture/clotures ~1 contable/contables/mensual/mensuales/contabil/mensal/mensuelle/mensuelles/de_mes
+financial_reporting | prepar*/produc*/deliver* ~3 financial/management/monthly/quarterly/annual ~1 reports/reporting/statements/accounts
+financial_analysis | analy*/review* ~3 financial ~1 statements/data/performance/results
+financial_analysis | variance ~1 analysis/analyses
+financial_analysis | analisis/analise/analyse ~1 de/des ~1 estados_financieros/demonstracoes_financeiras/etats_financiers/indicadores_financieros
+tax | tax ~1 compliance/filings/returns/declarations/provisions
+tax | declaraciones/declaracoes/obligaciones/obrigacoes/cumplimiento ~2 tributarias/fiscales/fiscais/tributario/impuestos/impostos
+payroll | process*/run*/manag*/administer* ~3 payroll/payrolls/salaries
+payroll | calcul*/proces*/liquid*/gestion* ~2 de ~1 nomina/nominas/sueldos/salarios/folha/folhas/remuneraciones
+risk_management | gestion/gestao/gestionar/identificar/mitigar/evaluar/avaliar ~2 de ~1 riesgos/riscos/risques/riesgo/risco
+recruiting | reclutamiento/recrutamento/seleccion/selecao ~1 de ~1 personal/talento/talentos/candidatos/pessoal
+employee_relations | employee ~1 relations/relation/engagement
+hr_admin | hr ~1 administration/operations/admin
+hr_admin | administracion/administracao/gestion ~2 de ~1 personal/pessoal/rrhh/recursos_humanos
+tech_docs | writ*/maintain*/creat*/produc*/updat* ~3 technical/api/system ~1 documentation/docs/specifications/manuals
+tech_docs | elaborar/redactar/mantener ~2 documentacion/documentacao/manuales/manuais ~1 tecnica/tecnicos/de_procesos
+knowledge_base | bases/base ~1 de ~1 conocimiento/conhecimento/connaissances
+typing | data ~1 entry/capture/input
+typing | captura/ingreso/digitacao/digitacion/carga ~2 de ~1 datos/dados/informacion/informacao
+cleaning | clean*/sanitiz*/disinfect* ~3 rooms/equipment/vehicles/surfaces/facilities
+office_admin | administrative ~1 support/assistance/tasks/duties
+office_admin | tareas/funciones/labores/atividades/tarefas/taches/aufgaben ~1 administrativas/administrativos/administratives/administrative
+
+# ---- automation (added with the process_automation item)
+process_automation | automat*/automatizar/automatiser/automatisieren ~2 processes/process/procesos/processos/processus/prozesse/workflows/tareas/tarefas/tasks ~1 manuales/manuais/manual/repetitivos/repetitive
+process_automation | automatizacion/automacao/automatizacao/automation ~2 de/of ~1 procesos/processos/processes/flujos/fluxos/workflows
+
+# ---- added after round r3 (dev5)
+unit_testing | unit ~3 tests/testing
+integration_testing | integration ~2 tests/testing
+api_testing | api ~1 tests/testing
+premiere | video ~2 editing/editor
+complaint_handling | address*/respond* ~2 customer/client ~1 complaints
+general_ledger | reconcil* ~3 accounts/statements/balances/transactions/invoices/ledgers

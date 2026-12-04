@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.pdf binary
+*.doc binary
+*.docx binary
+*.odt binary
+*.rtf binary
+*.pages binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.gz binary
+*.woff2 binary
+*.wasm binary
+*.wasm.js -diff

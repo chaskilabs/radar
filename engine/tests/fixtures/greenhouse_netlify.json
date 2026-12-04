@@ -1,0 +1,106 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/netlify/jobs/8861222002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6547467002,
+   "location": {
+    "name": "Remote"
+   },
+   "metadata": null,
+   "id": 8861222002,
+   "updated_at": "2026-11-18T11:27:16-05:00",
+   "requisition_id": "616",
+   "title": "Senior Demand Generation Marketing Manager  ",
+   "company_name": "Netlify",
+   "first_published": "2026-10-02T19:35:48-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;About the Team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Netlify is a product-led growth company with an unusually large organic top-of-funnel, where tens of thousands of people discover and sign up for Netlify every day. That organic motion is real and meaningful, but paid acquisition is a new investment area for the marketing team, and there&#39;s a clear opportunity to build that capability from the ground up.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;As Senior Manager, Demand Generation &amp;amp; Performance Marketing, you&#39;ll own paid acquisition end to end - strategy, channel select",
+   "departments": [
+    {
+     "id": 4010911002,
+     "name": "Marketing",
+     "child_ids": [],
+     "parent_id": 4010912002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4043380002,
+     "name": "Remote",
+     "location": "Remote",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8861222002/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6546549002,
+   "location": {
+    "name": "Remote"
+   },
+   "metadata": null,
+   "id": 8859322002,
+   "updated_at": "2026-11-18T11:30:11-05:00",
+   "requisition_id": "615",
+   "title": "Senior Staff Data Scientist",
+   "company_name": "Netlify",
+   "first_published": "2026-10-05T18:42:55-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;About the Team:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Netlify’s Data team helps the company understand and improve the full product-led growth journey, from activation and engagement through conversion, retention, and monetization. We partner closely with Product, Engineering, and Growth to uncover opportunities, evaluate investments, and understand what drives customer and business outcomes.&lt;/p&gt;\n&lt;p&gt;We’re hiring a Senior Staff Data Scientist to deepen how data shapes our product and growth strategy. You’ll develop an end-to-end understanding of the PLG journey, p",
+   "departments": [
+    {
+     "id": 4010909002,
+     "name": "R&D",
+     "child_ids": [
+      4012982002,
+      4099759002,
+      4099760002,
+      4070581002
+     ],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4043380002,
+     "name": "Remote",
+     "location": "Remote",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8859322002/ai_opt_out"
+  }
+ ],
+ "meta": {
+  "total": 5
+ }
+}

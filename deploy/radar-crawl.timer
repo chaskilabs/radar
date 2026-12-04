@@ -1,0 +1,13 @@
+[Unit]
+Description=radar crawl every 15 minutes (only boards that are due run; see crawl.py tiers)
+
+[Timer]
+OnBootSec=5min
+OnCalendar=*:0/15
+RandomizedDelaySec=60
+AccuracySec=30s
+Persistent=false
+Unit=radar-crawl.service
+
+[Install]
+WantedBy=timers.target

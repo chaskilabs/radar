@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workzag-jobs>
+<position>
+    <id>2908898</id>
+    <subcompany>Personio SE &amp; Co. KG</subcompany>
+    <office>Munich</office>
+    <additionalOffices>
+        <office>Berlin</office>
+    </additionalOffices>
+    <department>Product and Tech</department>
+    <name>[Sharin - Test]</name>
+    <jobDescriptions></jobDescriptions>
+    <employmentType>permanent</employmentType>
+    <seniority>experienced</seniority>
+    <schedule>full-time</schedule>
+    <yearsOfExperience>7-10</yearsOfExperience>
+    <occupation>product_management</occupation>
+    <occupationCategory>marketing_and_product</occupationCategory>
+    <createdAt>2026-11-26T16:55:38+00:00</createdAt>
+</position>
+<position>
+    <id>2908467</id>
+    <subcompany>Personio SE &amp; Co. KG</subcompany>
+    <office>Munich</office>
+    <additionalOffices>
+        <office>Berlin</office>
+    </additionalOffices>
+    <department>Product and Tech</department>
+    <name>Anthony Test - Software Developer</name>
+    <jobDescriptions></jobDescriptions>
+    <employmentType>permanent</employmentType>
+    <seniority>experienced</seniority>
+    <schedule>full-time</schedule>
+    <yearsOfExperience>7-10</yearsOfExperience>
+    <occupation>general_and_other_engineering</occupation>
+    <occupationCategory>engineering</occupationCategory>
+    <createdAt>2026-11-26T13:59:59+00:00</createdAt>
+    <salaryInformation>
+        <min>110000.00</min>
+        <currencySymbol>€</currencySymbol>
+        <currencyCode>EUR</currencyCode>
+        <type>yearly</type>
+    </salaryInformation>
+</position>
+<position>
+    <id>2903246</id>
+    <subcompany>Circula GmbH</subcompany>
+    <office>Amsterdam</office>
+    <department>CEO Office</department>
+    <name>Business Development Representative .- Test</name>
+    <jobDescriptions><jobDescription><name>About the role</name><value><![CDATA[<p>This is a fully remote role. Candidates must be based in Germany, Austria or Switzerland.</p>]]></value></jobDescription></jobDescriptions>
+    <employmentType>permanent</employmentType>
+    <seniority>entry-level</seniority>
+    <schedule>full-time</schedule>
+    <occupation>general_and_other_sales_and_business_development</occupation>
+    <occupationCategory>sales_and_business_development</occupationCategory>
+    <createdAt>2026-11-24T13:21:25+00:00</createdAt>
+</position>
+</workzag-jobs>

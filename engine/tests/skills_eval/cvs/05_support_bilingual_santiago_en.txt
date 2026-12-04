@@ -1,0 +1,19 @@
+Example Person Five
+Bilingual Customer Support Specialist
+Santiago, Chile
+
+Summary
+Customer support specialist with 4 years of experience in SaaS and e-commerce, supporting customers in English and Spanish.
+Comfortable with ticketing systems, live chat and phone support, troubleshooting and knowledge base writing.
+
+Experience
+Customer Support Specialist, Online Marketplace (2022 - present)
+- Handled 60+ tickets per day in Zendesk with a 95% CSAT.
+- Wrote and maintained help center articles.
+- Escalated bugs to engineering using Jira.
+
+Customer Service Agent, Call Center Example (2020 - 2022)
+- Inbound calls, complaint handling and order tracking.
+
+Tools: Zendesk, Intercom, Jira, Slack, Google Workspace, Excel
+Languages: Spanish (native), English (fluent, C1), Portuguese (basic)

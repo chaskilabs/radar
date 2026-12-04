@@ -1,0 +1,4574 @@
+[
+ {
+  "file": "cv1_es_backend.chrome.pdf",
+  "ocr": false,
+  "seconds": 0.7,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV…",
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.doc",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406473259.743,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.69\"}}"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.docx",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406473705.93,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.103\"}}"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.html",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406474278.682,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.137\"}}"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.jpg",
+  "ocr": true,
+  "seconds": 5.1,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406474827.621,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.172\"}}",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.md",
+  "ocr": false,
+  "seconds": 0.4,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406480105.072,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.211\"}}",
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406480532.664,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.213\"}}"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.nopreview.pages",
+  "ocr": false,
+  "seconds": 1.6,
+  "msg": "No podemos abrir este archivo de Pages. En Pages, usa Archivo > Exportar a > PDF y suelta ese PDF aquí.",
+  "msgs": [
+   "No podemos abrir este archivo de Pages. En Pages, usa Archivo > Exportar a > PDF y suelta ese PDF aquí."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406480784.066,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.246\"}}"
+  ],
+  "text": "",
+  "profile": null,
+  "areas": null
+ },
+ {
+  "file": "cv1_es_backend.odt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.password.pdf",
+  "ocr": false,
+  "seconds": 1.6,
+  "msg": "Tu archivo tiene contraseña. Ábrelo, guárdalo sin contraseña (o expórtalo a PDF) y vuelve a soltarlo.",
+  "msgs": [
+   "Tu archivo tiene contraseña. Ábrelo, guárdalo sin contraseña (o expórtalo a PDF) y vuelve a soltarlo."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406483035.744,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.313\"}}"
+  ],
+  "text": "",
+  "profile": null,
+  "areas": null
+ },
+ {
+  "file": "cv1_es_backend.pdf",
+  "ocr": false,
+  "seconds": 0.6,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV…",
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.png",
+  "ocr": true,
+  "seconds": 6.6,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406485708.821,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.384\"}}",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.rtf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Estamos preparando las ofertas. Prueba en unos segundos.",
+  "msgs": [
+   "Estamos preparando las ofertas. Prueba en unos segundos."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406492652.116,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.423\"}}"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.scan.pdf",
+  "ocr": true,
+  "seconds": 5.3,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406493093.685,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.425\"}}",
+   "{\"entry\":{\"source\":\"network\",\"level\":\"error\",\"text\":\"Failed to load resource: the server responded with a status of 503 (Service Unavailable)\",\"timestamp\":1796406493292.959,\"url\":\"http://127.0.0.1:8765/api/para-ti\",\"networkRequestId\":\"50052.458\"}}",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv1_es_backend.utf16.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 24 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "go",
+    "kubernetes",
+    "monitoring",
+    "kafka",
+    "python",
+    "rest_api",
+    "aws",
+    "django",
+    "fastapi",
+    "postgresql",
+    "redis",
+    "docker",
+    "terraform",
+    "microservices",
+    "github_actions",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "test_automation",
+    "unit_testing",
+    "cicd",
+    "jenkins",
+    "linux",
+    "git"
+   ],
+   "t": [
+    "backend_developer"
+   ],
+   "n": "senior",
+   "y": 7,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.software",
+     0
+    ],
+    [
+     "tecnologia",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ]
+   ],
+   "level": "senior"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.2col.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.chrome2col.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.cp1252.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.doc",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.docx",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.html",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.md",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.odt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.photo.jpg",
+  "ocr": true,
+  "seconds": 3.9,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.png",
+  "ocr": true,
+  "seconds": 3.2,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.rtf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.scan.pdf",
+  "ocr": true,
+  "seconds": 4,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv2_es_marketing_2col.webp",
+  "ocr": true,
+  "seconds": 3.7,
+  "msg": "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 14 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "digital_marketing",
+    "seo",
+    "google_ads",
+    "google_analytics",
+    "meta_ads",
+    "hubspot",
+    "email_marketing",
+    "sem",
+    "copywriting",
+    "canva",
+    "excel",
+    "ab_testing",
+    "looker",
+    "social_media"
+   ],
+   "t": [
+    "digital_marketing",
+    "marketing_manager"
+   ],
+   "n": "senior",
+   "y": 5,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "marketing.digital",
+     0
+    ],
+    [
+     "marketing",
+     0
+    ],
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.chrome.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.doc",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.docx",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.html",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.jpg",
+  "ocr": true,
+  "seconds": 3.5,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ],
+    [
+     "tecnologia.software",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.md",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.odt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.pages",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.png",
+  "ocr": true,
+  "seconds": 3.2,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ],
+    [
+     "tecnologia.software",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.rtf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.scan.pdf",
+  "ocr": true,
+  "seconds": 3.8,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ],
+    [
+     "tecnologia.software",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv3_en_data.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "sql",
+    "python",
+    "powerbi",
+    "data_visualization",
+    "snowflake",
+    "dbt",
+    "pandas",
+    "airflow",
+    "excel",
+    "tableau",
+    "sqlserver",
+    "ab_testing",
+    "forecasting",
+    "sklearn",
+    "bi",
+    "etl",
+    "statistics"
+   ],
+   "t": [
+    "data_analyst"
+   ],
+   "n": "mid",
+   "y": 4,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "tecnologia.datos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.2col.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.chrome2col.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.doc",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.docx",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.html",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.md",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.odt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.png",
+  "ocr": true,
+  "seconds": 5.5,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.desarrollo",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.rtf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.scan.pdf",
+  "ocr": true,
+  "seconds": 7.1,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.desarrollo",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.utf16.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ],
+    [
+     "personas.compensaciones",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv4_pt_rh_2col.webp",
+  "ocr": true,
+  "seconds": 6.1,
+  "msg": "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 6 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "payroll",
+    "recruiting",
+    "excel",
+    "learning_development",
+    "performance_mgmt",
+    "sap"
+   ],
+   "t": [
+    "hr_generalist",
+    "admin_assistant"
+   ],
+   "n": "senior",
+   "y": 6,
+   "l": [
+    "lang_pt",
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "personas",
+     0
+    ],
+    [
+     "personas.desarrollo",
+     0
+    ],
+    [
+     "personas.reclutamiento",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.2col.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.doc",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.docx",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.html",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.jpg",
+  "ocr": true,
+  "seconds": 2.9,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.md",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.odt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.png",
+  "ocr": true,
+  "seconds": 2.6,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.rtf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.scan.pdf",
+  "ocr": true,
+  "seconds": 3.4,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv5_es_contador_tables.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 17 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "accounting",
+    "tax",
+    "audit",
+    "ifrs",
+    "month_end",
+    "sap",
+    "excel",
+    "finance_certs",
+    "financial_reporting",
+    "general_ledger",
+    "budgeting",
+    "ap",
+    "ar",
+    "payroll",
+    "invoicing",
+    "powerbi",
+    "fin_software"
+   ],
+   "t": [
+    "accountant",
+    "finance_manager"
+   ],
+   "n": "senior",
+   "y": 9,
+   "l": [
+    "lang_es",
+    "lang_en"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "finanzas.contabilidad",
+     0
+    ],
+    [
+     "finanzas",
+     0
+    ],
+    [
+     "finanzas.impuestos",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.chrome.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.cp1252.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.doc",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.docx",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.html",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.md",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.odt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.pdf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.photo.jpg",
+  "ocr": true,
+  "seconds": 3.4,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "medication_admin",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.png",
+  "ocr": true,
+  "seconds": 2.6,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "medication_admin",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.rtf",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.scan.pdf",
+  "ocr": true,
+  "seconds": 3.2,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "medication_admin",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.txt",
+  "ocr": false,
+  "seconds": 0.3,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "medication_admin",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ },
+ {
+  "file": "cv6_es_enfermera.webp",
+  "ocr": true,
+  "seconds": 2.9,
+  "msg": "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió.",
+  "msgs": [
+   "Leyendo tu CV… preparando el lector de imágenes (la primera vez tarda un poco más).",
+   "Leyendo tu CV… reconociendo el texto de la imagen (0%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (25%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (50%). Puede tardar un minuto.",
+   "Leyendo tu CV… reconociendo el texto de la imagen (100%). Puede tardar un minuto.",
+   "Listo: encontramos 8 habilidades. Revísalas abajo; tu CV no se guardó ni se envió."
+  ],
+  "errors": [
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Connecting to 'data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/AX9gAAF/",
+   "{\"entry\":{\"source\":\"worker\",\"level\":\"error\",\"text\":\"Fetch API cannot load data:application/octet-stream;base64,AGFzbQEAAAABpgmNAWABfwBgAX8Bf2ADf39/AX9gAn9/AGACf38Bf2ADf39/AGAEf39/fwBgBH9/f38Bf2AFf39/f38AYAV/f39/fwF/YAZ/f39/f38Bf2AGf39/f39/AGADf35/AX5gB39/f39/f38AYAl/f39/f39/f38AYAF/AX1gCH9/f39/f39/A"
+  ],
+  "text": "",
+  "profile": {
+   "s": [
+    "bls",
+    "critical_care",
+    "patient_care",
+    "triage",
+    "vital_signs",
+    "nursing",
+    "medication_admin",
+    "ms_office"
+   ],
+   "t": [
+    "nurse"
+   ],
+   "n": "mid",
+   "y": 3,
+   "l": [
+    "lang_es"
+   ]
+  },
+  "areas": {
+   "areas": [
+    [
+     "salud.enfermeria",
+     0
+    ],
+    [
+     "educacion",
+     0
+    ],
+    [
+     "salud",
+     0
+    ]
+   ],
+   "level": "analista"
+  }
+ }
+]

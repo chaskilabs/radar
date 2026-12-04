@@ -1,0 +1,23 @@
+Persona Ejemplo Uno
+Desarrolladora Frontend Senior
+Lima, Perú · persona.uno@example.com
+
+Perfil
+Desarrolladora frontend con 6 años de experiencia construyendo aplicaciones web con React, TypeScript y Next.js.
+Experiencia en diseño de componentes accesibles (WCAG), pruebas con Jest y Cypress, y despliegues en AWS.
+
+Experiencia
+Ingeniera de Software, Fintech Andina (2021 - hoy)
+- Lideré la migración de una SPA en JavaScript a React con Redux y TypeScript.
+- Integré APIs REST y GraphQL con un backend en Node.js.
+- Configuré CI/CD con GitHub Actions y contenedores Docker.
+
+Desarrolladora Web, Agencia Digital Sur (2018 - 2021)
+- Maquetación con HTML, CSS, Sass y Tailwind CSS.
+- Sitios en WordPress y tiendas en Shopify.
+
+Habilidades
+React, Next.js, TypeScript, JavaScript, Redux, HTML, CSS, Tailwind, Jest, Cypress, Git, Figma, Scrum
+
+Idiomas
+Español nativo, inglés avanzado (C1)

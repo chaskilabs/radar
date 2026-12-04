@@ -1,0 +1,90 @@
+{
+ "data": [
+  {
+   "id": "539474",
+   "benefits": "<ul><li><!--block-->Fully remote work environment – work from anywhere globally</li><li><!--block-->Transparent compensation and equity</li><li><!--block-->Our own Global Safety Net, giving you worldwide health, income, and travel coverage</li><li><!--block-->A minimum of four weeks of vacation per year</li><li><!--block-->Yearly personal development budget and office allowance</li><li><!--block-->A new laptop</li><li><!--block-->Annual team gathering in amazing locations—our previous meetups were in Indonesia, Iceland, Vietnam and Argentina</li></ul><div><!--block--><br></div><div><!--block--",
+   "benefits_header": "🧘 What we offer",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block-->At <strong>SafetyWing (YC W18)</strong>, we’re building a global social safety net for remote workers - simple health, insurance, and retirement products designed to replace national welfare systems. Our mission is to remove geographical borders as a barrier to equal opportunity and freedom for everyone. If we succeed, we believe this will be one of the most important tasks of our time.</div>",
+   "employment_type": "permanent_full_time",
+   "employment_type_text": "Permanent - Full Time",
+   "key_responsibilities": "<div><!--block--><strong>Nomad Insurance</strong> is an autonomous team owning our individual product line, including:</div><ul><li><!--block-->Nomad Essential, our core travel medical insurance - the first product we launched and our main revenue driver&nbsp;</li><li><!--block-->Nomad Complete, our fast scaling&nbsp; (“Series A stage”) health insurance for digital nomads</li><li><!--block-->Nomad Citizen, our MVP-stage safety net product (including income protection and first citizenship features)</li></ul><div><!--block-->It’s a unique opportunity to scale products at different stages of mat",
+   "key_responsibilities_header": "🌎 About this role",
+   "reporting_to": "",
+   "skills_knowledge_expertise": "<ul><li><!--block-->Have experience in product management or as an entrepreneur</li><li><!--block-->Bring an entrepreneurial mindset, with high agency and risk-taking ability</li><li><!--block-->Are a strong problem solver who get things done</li><li><!--block-->Have solid leadership skills and can rally people around a clear vision, while helping them grow</li><li><!--block-->Are organized and results-oriented, with the ability to plan projects, gather the right resources, and follow through despite challenges</li><li><!--block-->Have strong product intuition and can build things people love ",
+   "skills_knowledge_expertise_header": "🧪 You are a good fit if you:",
+   "title": "General Manager, Nomad Insurance",
+   "url": "https://safetywing.pinpointhq.com/en/postings/261cc20f-e1ae-4c7a-88ba-8ed633eea78f",
+   "path": "/en/postings/261cc20f-e1ae-4c7a-88ba-8ed633eea78f",
+   "workplace_type": "remote",
+   "workplace_type_text": "Fully remote",
+   "job": {
+    "id": "543884",
+    "requisition_id": "SW-0108-STRATEGY",
+    "department": {
+     "id": "14078",
+     "name": "Product"
+    },
+    "division": null,
+    "structure_custom_group_one": null
+   },
+   "location": {
+    "id": "7497",
+    "city": "",
+    "name": "Remote",
+    "postal_code": "",
+    "province": "",
+    "street_address": ""
+   }
+  },
+  {
+   "id": "602218",
+   "benefits": "<ul><li><!--block-->Fully remote work environment – work from anywhere globally</li><li><!--block-->Our own global safety net, giving you worldwide health, income, and travel coverage</li><li><!--block-->A minimum of four weeks of vacation per year</li><li><!--block-->A new laptop</li><li><!--block-->Potential to unlock equity compensation, yearly home office allowance and more!<br><br></li></ul><div><!--block-->🚀 We look forward to hearing from you!</div>",
+   "benefits_header": "🧘 Benefits beyond base pay:",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block-->At <strong>SafetyWing (YC W18)</strong>, we’re building a global social safety net for remote workers—simple health, insurance, and retirement products designed to replace national welfare systems. Our mission is to remove geographical borders as a barrier to equal opportunity and freedom for everyone. If we succeed, we believe this will be one of the most important tasks of our time.</div>",
+   "employment_type": "permanent_full_time",
+   "employment_type_text": "Permanent - Full Time",
+   "key_responsibilities": "<div><!--block-->As a <strong>Platform Business Partner</strong> at SafetyWing, you will own and grow a portfolio of platform partners that help distribute our Remote Health product. As our platform channel grows quickly, you’ll play a key role in bringing focus, consistency, and momentum, working closely with our Head of Platforms to turn strong partner relationships into repeatable revenue.&nbsp;</div><div><!--block--><br>Our partners are spread across Europe and Asia, so this role requires being based in a time zone between UTC+0 and UTC+6, so you can work comfortably with both regions.</di",
+   "key_responsibilities_header": "🌎 About this Role",
+   "reporting_to": "",
+   "skills_knowledge_expertise": "<ul><li><!--block-->Lead and close platform deals that emerge from outbound, inbound, and partner-led opportunities</li><li><!--block-->Own platform relationships end-to-end: commercial conversations, onboarding, growth, renewal, and expansion</li><li><!--block-->Identify and activate key revenue inflection points (launches, renewals, new product releases) to grow your book of business&nbsp;</li><li><!--block-->Build trusted relationships and serve as a strategic advisor to partner leadership teams</li><li><!--block-->Conduct Quarterly Business Reviews with our platform partners, using data to",
+   "skills_knowledge_expertise_header": "👩‍💻 Your responsibilities will include",
+   "title": "Platform Business Partner",
+   "url": "https://safetywing.pinpointhq.com/en/postings/b81bc9dc-3c63-41be-bdee-b23ddb6679de",
+   "path": "/en/postings/b81bc9dc-3c63-41be-bdee-b23ddb6679de",
+   "workplace_type": "remote",
+   "workplace_type_text": "Fully remote",
+   "job": {
+    "id": "602014",
+    "requisition_id": "",
+    "department": {
+     "id": "14077",
+     "name": "Growth"
+    },
+    "division": null,
+    "structure_custom_group_one": null
+   },
+   "location": {
+    "id": "7497",
+    "city": "",
+    "name": "Remote",
+    "postal_code": "",
+    "province": "",
+    "street_address": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "total": 2000,
+ "jobPostings": [
+  {
+   "title": "Senior Software Test Development Engineer - Deep Learning",
+   "externalPath": "/job/US-CA-Santa-Clara/Senior-Software-Test-Development-Engineer---Deep-Learning_JR2030844",
+   "locationsText": "US, CA, Santa Clara",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "JR2030844"
+   ]
+  },
+  {
+   "title": "Senior Customer Solution Architect, Application Engineering",
+   "externalPath": "/job/US-CA-Santa-Clara/Senior-Customer-Solution-Architect--Application-Engineering_JR2025705",
+   "locationsText": "US, CA, Santa Clara",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "JR2025705"
+   ]
+  },
+  {
+   "title": "Senior Business Development Manager - Industrial Engineering and CAE",
+   "externalPath": "/job/US-CA-Santa-Clara/Senior-Business-Development-Manager---Industrial-Engineering-and-CAE_JR2023584",
+   "locationsText": "2 Locations",
+   "postedOn": "Posted 3 Days Ago",
+   "bulletFields": [
+    "JR2023584"
+   ]
+  }
+ ],
+ "facets": [],
+ "userAuthenticated": false
+}

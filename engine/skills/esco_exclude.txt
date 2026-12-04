@@ -1,0 +1,7 @@
+# ESCO labels never used as terms (generic or misleading in job ads). One label per line, any language.
+customer satisfaction
+customer relations
+client relations
+business relations
+strategic plans
+strategic plan

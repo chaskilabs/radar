@@ -1,0 +1,36 @@
+{
+ "jobPostingInfo": {
+  "id": "65f8ae8ca99510463bca8e5d3fb50000",
+  "title": "Senior Software Test Development Engineer - Deep Learning",
+  "jobDescription": "<p>We are looking for a Software Test development engineer in NVIDIA’s Deep Learning SWQA team. The position is in NVIDIA Deep Learning and AI Software Quality Assurance team that defines, develops and performs tests to validate robustness and measure the performance of NVIDIA‘s Deep Learning software and GPU Infrastructure for autonomous driving, healthcare, speech recognition, natural language processing, and a wide variety of other AI scenarios. We collaborate with multiple AI product teams to develop new products; derive and improve complex test plans; and improve our workflow processes fo",
+  "location": "US, CA, Santa Clara",
+  "postedOn": "Posted Today",
+  "startDate": "2026-12-02",
+  "timeType": "Full time",
+  "jobReqId": "JR2030844",
+  "jobPostingId": "Senior-Software-Test-Development-Engineer---Deep-Learning_JR2030844",
+  "jobPostingSiteId": "NVIDIAExternalCareerSite",
+  "country": {
+   "descriptor": "United States of America",
+   "id": "bc33aa3152ec42d4995f4791a106ed09"
+  },
+  "canApply": true,
+  "posted": true,
+  "includeResumeParsing": true,
+  "jobRequisitionLocation": {
+   "descriptor": "US, CA, Santa Clara",
+   "country": {
+    "descriptor": "United States of America",
+    "id": "bc33aa3152ec42d4995f4791a106ed09",
+    "alpha2Code": "US"
+   }
+  },
+  "externalUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Test-Development-Engineer---Deep-Learning_JR2030844"
+ },
+ "hiringOrganization": {
+  "name": "2100 NVIDIA USA",
+  "url": ""
+ },
+ "similarJobs": [],
+ "userAuthenticated": false
+}

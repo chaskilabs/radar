@@ -1,0 +1,101 @@
+# Curated skills: breadth layer (common tools and practices in job ads that the first two files miss).
+# Same format as curated_tech.txt. Written from general knowledge, not from any evaluation ad.
+
+# ---- build, packaging, runtimes
+maven_gradle|devops|Maven / Gradle|Maven / Gradle|=Maven{ctx:java};apache maven;gradle;sbt|
+npm_yarn|devops|npm / Yarn / pnpm|npm / Yarn / pnpm|npm;yarn;pnpm;nuget;pip;poetry;conda|
+orm|framework|ORM (Hibernate, Entity Framework, SQLAlchemy)|ORMs (Hibernate, Entity Framework, SQLAlchemy)|orm;orms;entity framework;entity framework core;ef core;sqlalchemy;prisma;typeorm;sequelize;eloquent;eloquent orm;doctrine orm;dapper;ado.net;jdbc;odbc;jooq;mybatis|
+app_servers|devops|Servidores de aplicaciones (JBoss, WebLogic)|Application servers (JBoss, WebLogic)|jboss;wildfly;weblogic;websphere;tomcat;apache tomcat;glassfish;iis;payara|
+mvc_patterns|arquitectura|Patrones MVC / MVVM|MVC / MVVM patterns|mvc;mvvm;=MVP{ctx:mobile};clean architecture;hexagonal architecture;arquitectura hexagonal;solid principles;principios solid;=SOLID{ctx:tech}|
+async|arquitectura|Programación asíncrona / concurrencia|Asynchronous programming / concurrency|asynchronous programming;async programming;async/await;concurrency;concurrent programming;multithreading;multi-threading;programacion asincrona;programacion concurrente;coroutines;reactive programming;rxjava;rxjs;webflux|
+caching|arquitectura|Caché (Redis, Memcached)|Caching|caching;distributed caching;memcached;cdn caching;varnish;caching strategies;estrategias de cache;caching layers|
+performance_eng|arquitectura|Optimización de rendimiento|Performance optimization|performance tuning;performance optimization;performance optimisation;profiling tools;memory management;optimizacion de rendimiento;performance optimierung|
+security_dev|seguridad|Desarrollo seguro (TLS, OAuth)|Secure development (TLS, OAuth)|tls;ssl/tls;secure coding;codificacion segura;owasp top 10;secrets management;vault hashicorp;hashicorp vault;secure sdlc;secure development;desarrollo seguro;desenvolvimento seguro;secure software development|
+php_eco|framework|Ecosistema PHP (Livewire, PHPUnit)|PHP ecosystem (Livewire, PHPUnit)|livewire;laravel livewire;inertia.js;phpunit;composer php;wordpress plugins|
+dotnet_eco|framework|Ecosistema .NET (MAUI, Blazor, TPL)|.NET ecosystem|.net aspire;task parallel library;linq;wpf;winforms;asp.net web api;web api;minimal api|
+ios_eco|movil|Ecosistema iOS (Combine, Alamofire)|iOS ecosystem|alamofire;combine framework;core data;cocoapods;swift package manager;testflight;app store connect|
+android_eco|movil|Ecosistema Android (Coroutines, Room)|Android ecosystem|kotlin coroutines;android jetpack;room database;retrofit;dagger;hilt;google play console|
+sdks|tecnologia|Desarrollo de SDKs|SDK development|sdk development;building sdks;facebook sdk;firebase sdk;client libraries;sdks;sdk;software development kits|
+cloud_cost|cloud|Optimización de costes cloud (FinOps)|Cloud cost optimization (FinOps)|finops;cloud cost optimization;cloud cost management;optimizacion de costos cloud|
+azure_services|cloud|Servicios Azure (Functions, Event Hubs)|Azure services|azure functions;azure event hubs;event hubs;azure service bus;azure api management;azure sql;cosmos db;azure blob storage;azure key vault;azure kubernetes service|
+aws_services|cloud|Servicios AWS (Lambda, S3, ECS)|AWS services|amazon s3;s3 buckets;amazon ecs;aws ecs;aws fargate;amazon rds;aws rds;aws glue;amazon sqs;amazon sns;aws iam;cloudwatch;amazon cloudwatch;aws cdk;step functions;aws lambda;amazon ec2;aws ec2;aws sqs;aws sns;sqs;sns{ctx:cloud};api gateway;eventbridge;aws secrets manager;amazon api gateway;amazon documentdb;documentdb|
+gcp_services|cloud|Servicios Google Cloud|Google Cloud services|cloud sql;cloud storage gcp;pub/sub gcp;secret manager;cloud composer;dataflow;dataproc;cloud build;app engine|
+data_tools_low_code|datos|Analítica low-code (Alteryx, KNIME, Dataiku)|Low-code analytics (Alteryx, KNIME, Dataiku)|alteryx;knime;dataiku;rapidminer;sas viya|
+bi_other|datos|Otras herramientas BI (Domo, Sisense, MicroStrategy)|Other BI tools|domo;sisense;microstrategy;thoughtspot;sigma computing;power bi report server|
+analytics_eng|datos|Analytics engineering|Analytics engineering|analytics engineering;semantic layer;metrics layer;data contracts|
+data_lineage|datos|Linaje de datos|Data lineage|data lineage;linaje de datos;data observability;monte carlo data;great expectations;openlineage;observabilidad de datos;observabilidade de dados;gestion de metadatos;metadata management;gestao de metadados|
+nosql_other|base_datos|Otras NoSQL (Couchbase, HBase)|Other NoSQL databases|couchbase;hbase;couchdb;riak;firestore database;timescaledb;influxdb;time-series databases;time series database|
+search_eng|base_datos|Solr / Lucene|Solr / Lucene|solr;apache solr;lucene;algolia;meilisearch;typesense|
+etl_tools|datos|Herramientas ETL (Informatica, Talend, SSIS)|ETL tools (Informatica, Talend)|informatica powercenter;talend;pentaho;matillion;dbt cloud jobs;boomi;mulesoft;apache nifi;nifi;informatica powercenter;informatica cloud;informatica etl;informatica idmc|
+integration|tecnologia|Integración de sistemas / middleware|Systems integration / middleware|enterprise service bus;esb;ipaas;edi;middleware integration;integration middleware|
+qualitative|datos|Análisis cualitativo (MAXQDA, NVivo)|Qualitative analysis (MAXQDA, NVivo)|maxqda;nvivo;atlas.ti;qualitative research;investigacion cualitativa;pesquisa qualitativa;qualitative analysis;analisis cualitativo|
+survey_tools|datos|Encuestas (Qualtrics, SurveyMonkey)|Survey tools (Qualtrics, SurveyMonkey)|qualtrics;surveymonkey;google forms;survey design;diseno de encuestas|
+
+# ---- automotive, embedded, hardware engineering
+automotive_buses|ingenieria|Buses de vehículo (CAN, LIN)|Vehicle buses (CAN, LIN)|can bus;canbus;=CAN{ctx:embedded};lin bus;flexray;automotive ethernet;canalyzer;canoe;vector canoe;vector canalyzer|
+autosar|ingenieria|AUTOSAR|AUTOSAR|autosar|
+hil|ingenieria|Pruebas HIL / SIL (dSPACE)|HIL / SIL testing (dSPACE)|hardware-in-the-loop;hardware in the loop;hil testing;=HIL{ctx:embedded};software-in-the-loop;=SIL{ctx:embedded};dspace|
+functional_safety|ingenieria|Seguridad funcional (ISO 26262)|Functional safety (ISO 26262)|functional safety;seguridad funcional;funktionale sicherheit;iso 26262;iec 61508;safety-critical systems;safety critical systems;do-178c;iec 62304|
+emc|ingenieria|Compatibilidad electromagnética (EMC)|Electromagnetic compatibility (EMC)|=EMC{ctx:embedded};electromagnetic compatibility;compatibilidad electromagnetica;emv-prufung|
+nvh|ingenieria|NVH (ruido y vibraciones)|NVH|=NVH;noise vibration and harshness|
+alm_tools|ingenieria|ALM (Polarion, DOORS, Jama)|ALM tools (Polarion, DOORS, Jama)|polarion;ibm doors;doors next;jama connect;codebeamer;requirements management tools|
+plm|ingenieria|PLM (Windchill, Teamcenter)|Product lifecycle management (PLM)|product lifecycle management;=PLM;windchill;teamcenter;3dexperience;enovia;arena plm|
+mechanical_design|ingenieria|Diseño mecánico|Mechanical design|mechanical design;diseno mecanico;projeto mecanico;konstruktion maschinenbau;mechanische konstruktion;conception mecanique;machine design|
+technical_drawing|ingenieria|Planos técnicos|Technical drawings|technical drawings;technical drawing;engineering drawings;dibujo tecnico;planos tecnicos;desenho tecnico;technische zeichnungen;shop drawings;as-built drawings;planos as built;planos 2d;architectural drawings;construction drawings;cad drawings|
+motors|ingenieria|Motores y actuadores eléctricos|Electric motors and actuators|electric motors;bldc;brushless dc;motor control;actuators;electromechanical actuators;servo motors;servomotores;drives and motors|
+electronics|ingenieria|Electrónica (analógica y digital)|Electronics (analog and digital)|analog electronics;digital electronics;electronica analogica;electronica digital;circuit design;diseno de circuitos;schematic design;oscilloscope;osciloscopio;soldering;soldadura electronica;soldadura;soldagem;multimeter;multimetro;electronics repair|
+structural|ingenieria|Ingeniería estructural|Structural engineering|structural engineering;structural analysis;ingenieria estructural;analisis estructural;calculo estructural;tragwerksplanung;statik;sap2000;etabs;robot structural analysis|
+apqp|calidad|APQP / PPAP / FMEA|APQP / PPAP / FMEA|apqp;ppap;fmea;dfmea;pfmea;amfe;8d;8d reports;root cause analysis;analisis de causa raiz;analise de causa raiz;ursachenanalyse;control plan;causas raiz;causa raiz;amdec;fehlerursachenanalyse;analyse des causes racines;analyse de cause racine;grondoorzaakanalyse|
+validation|calidad|Validación y verificación|Validation and verification|validation testing;verification and validation;v&v;validacion y verificacion;design verification|
+metrology|calidad|Metrología (CMM)|Metrology (CMM)|metrology;metrologia;messtechnik;cmm;coordinate measuring machine;equipment calibration;calibracion de equipos;calibracao de equipamentos|
+solar_energy|ingenieria|Energías renovables / solar|Renewable energy / solar|photovoltaic;photovoltaics;fotovoltaica;solar pv;renewable energy;energias renovables;energia renovable;energias renovaveis;erneuerbare energien;wind energy;energia eolica;battery storage;bess|
+telecom|ingenieria|Telecomunicaciones (RF, 5G)|Telecommunications (RF, 5G)|=RF{ctx:embedded};radio frequency;5g;lte;telecommunications;telecomunicaciones;telecomunicacoes;fiber optics;fibra optica;site acquisition|
+
+# ---- design breadth
+art_direction|diseno|Dirección de arte|Art direction|art direction;direccion de arte;direcao de arte;direction artistique;art-direction;creative direction;direccion creativa;direcao criativa;direction creative;kreativdirektion|
+storyboarding|diseno|Storyboards / moodboards|Storyboarding / moodboards|storyboarding;storyboards;storyboard;moodboards;moodboard;mood boards|
+presentation_design|diseno|Diseño de presentaciones|Presentation design|presentation design;diseno de presentaciones;pitch decks;pitch deck design|
+packaging_design|diseno|Diseño de packaging|Packaging design|packaging design;diseno de packaging;diseno de empaques;design de embalagens|
+color_theory|diseno|Teoría del color / composición|Color theory / composition|color theory;teoria del color;teoria das cores;farbenlehre;composition and layout;layout design;diseno editorial;editorial design;colour theory;theorie des couleurs|
+icon_design|diseno|Iconografía / infografías|Iconography / infographics|icon design;iconography;iconografia;infographics;infografias;infograficos|
+sound_design|diseno|Diseño sonoro / audio|Sound design / audio|sound design;diseno sonoro;audio production;produccion de audio;mixing and mastering;pro tools;ableton;logic pro|
+exhibition_design|diseno|Diseño de stands / espacios|Exhibition / spatial design|exhibition design;stand design;diseno de stands;spatial design;retail design;escaparatismo|
+design_ops|diseno|Revisión de diseño / handoff|Design handoff|design handoff;developer handoff;design qa|
+user_testing_tools|diseno|Herramientas de testing (Maze, UserTesting)|User testing tools (Maze, UserTesting)|=Maze{ctx:design};usertesting;lookback;dovetail;optimal workshop|
+
+# ---- business breadth
+customer_marketing|marketing|Customer marketing / retención|Customer / retention marketing|customer marketing;retention marketing;marketing de retencion;loyalty programs;programas de fidelizacion;fidelizacion de clientes;customer loyalty;customer lifecycle;customer-lifecycle;ciclo de vida del cliente;ciclo de vida do cliente|
+public_speaking|gestion|Presentaciones en público|Public speaking|public speaking;hablar en publico;oratoria;presentation skills;habilidades de presentacion;prise de parole en public;prasentationsfahigkeiten;presentatievaardigheden;spreken in het openbaar|
+client_presentations|ventas|Presentaciones comerciales / demos|Sales presentations / demos|product demos;product demonstrations;sales presentations;sales demos;demos de producto;presentaciones comerciales;apresentacoes comerciais;produktdemos;demonstrations produit;demostraciones{ctx:salestools};product demo;demostraciones de producto;demonstracoes de produto;client presentations;customer presentations;presentaciones a clientes;apresentacoes para clientes;presentations clients|
+real_estate|operaciones|Gestión inmobiliaria|Real estate|bienes raices;gestion inmobiliaria;lease negotiation;leasing;real estate management;property management{vn:llc,inc,group,company}|
+banking|finanzas|Productos bancarios|Banking products|banking products;productos bancarios;produtos bancarios;retail banking;banca minorista;corporate banking;banca corporativa;core banking|
+trading|finanzas|Trading / mercados electrónicos|Trading|electronic trading;algorithmic trading;trading systems;derivatives;derivados;fx trading;foreign exchange;forex|
+insurance|finanzas|Seguros|Insurance|insurance products;productos de seguros;seguros generales;p&c insurance;claims handling;gestion de siniestros;reinsurance;reaseguros;life insurance products;seguros de vida{vn:y}|
+licenses_insurance|certificacion|Licencias de seguros / FINRA|Insurance / FINRA licences|finra;series 7;series 6;series 63;series 65;series 66;life and health license;property and casualty license;insurance license;licencia de seguros|
+transport_endorsements|certificacion|Habilitaciones de transporte (Hazmat, ADR)|Transport endorsements (Hazmat, ADR)|hazmat;hazmat endorsement;tanker endorsement;adr certificate;carnet adr;dot regulations;dot compliance;fmcsa;eld;driving logs;tachograph;tacografo;fahrerkarte;code 95|
+vehicle_maintenance|operaciones|Mantenimiento de vehículos|Vehicle maintenance|vehicle maintenance;vehicle inspection;pre-trip inspection;mantenimiento de vehiculos;manutencao de veiculos;fahrzeugwartung|
+child_protection|educacion|Protección de menores / certificados|Child safeguarding|safeguarding;child protection;proteccion de menores;certificado de delitos sexuales;certificado negativo de delitos de naturaleza sexual;dbs check;background check children|
+youth_work|educacion|Intervención con menores y familias|Youth and family work|youth work;intervencion con menores;intervencion familiar;educador social;educacion social;jugendhilfe|
+dance_fitness|educacion|Instrucción deportiva / danza|Fitness / dance instruction|dance instruction;dance teacher;fitness instruction;personal training;entrenamiento personal;group fitness;yoga instruction;pilates;crossfit|
+research_methods|gestion|Metodología de investigación|Research methodology|research methodology;research methods;metodologia de investigacion;metodologia de pesquisa;forschungsmethoden;literature review;revision bibliografica|
+grant_writing|gestion|Redacción de propuestas / fondos|Grant writing|grant writing;grant applications;recaudacion de fondos;captacao de recursos;fundraising campaigns;nonprofit fundraising|
+music_industry|marketing|Industria musical / streaming|Music industry|music industry;industria musical;music licensing;playlisting;music distribution|
+video_platforms|marketing|YouTube / plataformas de vídeo|YouTube / video platforms|youtube channel;youtube studio;youtube analytics;tiktok content;contenido para tiktok|
+communication_apis|tecnologia|APIs de comunicación (Twilio, Vonage)|Communication APIs (Twilio, Vonage)|twilio;vonage;sendgrid;whatsapp business api;whatsapp api|
+voip|ti|VoIP / telefonía IP (SIP)|VoIP / SIP telephony|voip;=SIP{ctx:voip};sip trunking;webrtc;freeswitch;asterisk;kamailio;opensips;rtpengine;=RTP{ctx:voip};session border controllers;sbc;telefonia ip;telefonia voip|
+data_annotation|ia|Anotación de datos|Data annotation|data annotation;data labeling;data labelling;image annotation;bounding boxes;bounding box annotation;polygon annotation;labelbox;cvat;supervisely;etiquetado de datos;anotacion de datos|
+robot_sim|ingenieria|Simulación robótica (MuJoCo, Isaac)|Robotics simulation (MuJoCo, Isaac)|mujoco;isaac sim;gazebo;pybullet;drake robotics;sim-to-real;domain randomization;robot dynamics;motion planning;teleoperation;manipulation robotics;grasping|
+aviation|operaciones|Seguridad y normativa aeronáutica|Aviation safety and regulations|aviation safety;safety management system;safety management systems;easa;=FAA;icao;part 145;part 21;flight data monitoring;foqa;rtca do-160;do-160;seguridad operacional aerea|
+oracle_dba|base_datos|Administración Oracle (DBA)|Oracle database administration|rman;oracle enterprise manager;oracle rac;data guard;oracle dba;dba oracle;oracle multitenant;tablespace management;oracle tuning|
+network_certs|certificacion|Certificaciones de redes (CCNA, CWNA)|Networking certifications (CCNA, CWNA)|ccent;cwna;cwnp;ccda;ccie;comptia network+;jncia;mcse;mcsa|
+social_platforms|marketing|Plataformas sociales (Reddit, Discord)|Social platforms (Reddit, Discord)|=Reddit{ctx:mkt};=Discord{ctx:mkt};instagram{ctx:mkt};tiktok{ctx:mkt};=Twitch{ctx:mkt}|
+regex|tecnologia|Expresiones regulares|Regular expressions|regex;regular expressions;expresiones regulares;expressoes regulares|
+frontend_state|framework|Gestión de estado / Storybook|Frontend state / Storybook|storybook;state management;zustand;mobx;pinia;vuex;ngrx;monorepo;monorepos;nx monorepo;turborepo|
+process_automation|tecnologia|Automatización de procesos (RPA)|Process automation (RPA)|process automation;automatizacion de procesos;automacao de processos;automatizacao de processos;prozessautomatisierung;automatisation des processus;procesautomatisering;robotic process automation;=RPA;uipath;automation anywhere;blue prism;business process automation;intelligent automation;hyperautomation|robotic process automation
+integration_testing|calidad|Pruebas de integración|Integration testing|integration testing;integration tests;pruebas de integracion;testes de integracao;testes integrados;integrationstests;integrationstest;tests d'integration;end-to-end testing;e2e testing;pruebas end to end;pruebas e2e;testes e2e;contract testing|
+code_quality|calidad|Calidad de código (SonarQube)|Code quality (SonarQube)|sonarqube;sonarcloud;sonar qube;static code analysis;analisis estatico de codigo;analise estatica de codigo;statische codeanalyse;linting;eslint;checkstyle|
+realtime|tecnologia|Tiempo real (WebSockets)|Real-time (WebSockets)|websockets;websocket;socket.io;webrtc;server-sent events;real-time systems;sistemas en tiempo real;sistemas em tempo real;echtzeitsysteme;real-time communication|
+quarkus|framework|Quarkus / Micronaut|Quarkus / Micronaut|quarkus;micronaut;vert.x;helidon|
+release_mgmt|devops|Gestión de releases|Release management|release management;gestion de releases;gestion de versiones de software;gestao de releases;release-management;releasemanagement;gestion des releases;release engineering;release planning|
+low_code|tecnologia|Low-code / no-code|Low-code / no-code|low-code;no-code;low code;no code;low-code platforms;no-code tools;herramientas no-code;ferramentas no-code;bubble.io;retool;outsystems;mendix;appsheet;glide apps|
+fullstack_dev|arquitectura|Desarrollo full stack|Full-stack development|full-stack development;fullstack development;full stack development;desarrollo full stack;desarrollo fullstack;desarrollo full-stack;desenvolvimento full stack;desenvolvimento fullstack;full-stack-entwicklung;fullstack-entwicklung;developpement full stack;developpement fullstack;full-stack engineering|

@@ -1,0 +1,11 @@
+# Named tunnel for jobs.chaskilabs.com. Installed by setup.sh as /etc/cloudflared/config.yml.
+# TUNNEL_ID is replaced on the box after `cloudflared tunnel create radar` (see DEPLOY.md).
+# The credentials JSON lives only on the box (/etc/cloudflared/TUNNEL_ID.json, mode 600). Never commit it.
+tunnel: TUNNEL_ID
+credentials-file: /etc/cloudflared/TUNNEL_ID.json
+no-autoupdate: true
+
+ingress:
+  - hostname: jobs.chaskilabs.com
+    service: http://127.0.0.1:8080
+  - service: http_status:404

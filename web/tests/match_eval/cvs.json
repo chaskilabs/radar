@@ -1,0 +1,10 @@
+{
+ "01_react_dev_lima_es.txt": {"country": "PE", "split": "tune"},
+ "02_data_analyst_bogota_es.txt": {"country": "CO", "split": "heldout"},
+ "03_ux_designer_cdmx_es.txt": {"country": "MX", "split": "tune"},
+ "04_sdr_buenos_aires_es.txt": {"country": "AR", "split": "heldout"},
+ "05_support_bilingual_santiago_en.txt": {"country": "CL", "split": "tune"},
+ "06_nurse_madrid_es.txt": {"country": "ES", "split": "heldout"},
+ "07_accountant_quito_es.txt": {"country": "EC", "split": "tune"},
+ "08_logistics_coordinator_sao_paulo_pt.txt": {"country": "BR", "split": "heldout"}
+}

@@ -1,0 +1,278 @@
+# Curated skills: technology layer (hand-written; ESCO is thin on modern tech names).
+#
+# Format, one skill per line:   id | category | Spanish label | English label | terms | esco hint
+#   terms: separated by ";". Matching is case- and accent-insensitive unless a term starts with "=".
+#   "=Term"           case-sensitive: the text must show exactly this casing.
+#   "term{...}"       context rules (all optional, ";"-free, comma-separated values):
+#        ctx:GROUP    needs a context word or a skill of the group within the window (rules.json)
+#        vn:a,b       vetoed when the next token is one of these
+#        vp:a,b       vetoed when the previous token is one of these
+#        on:a,b       accepted without ctx when the next token is one of these
+#        op:a,b       accepted without ctx when the previous token is one of these
+#   esco hint: ESCO preferred label (en) to link and borrow es/pt/de/fr labels from; empty = none.
+# Lines starting with # are comments.
+
+# ---- programming languages
+python|lenguaje|Python|Python|python;python3;python 3;py3|Python (computer programming)
+javascript|lenguaje|JavaScript|JavaScript|javascript;js;java script;ecmascript;es6;vanilla js;vanilla javascript;ajax|JavaScript
+typescript|lenguaje|TypeScript|TypeScript|typescript;=TS{ctx:tech;vn:sci}|TypeScript
+java|lenguaje|Java|Java|java;java 8;java 11;java 17;java 21;java ee;jakarta ee;j2ee;core java|Java (computer programming)
+go|lenguaje|Go|Go|golang;go lang;=Go{ctx:tech;vn:to,ahead,live,beyond,further,deep,deeper,above,get,getter,getters,the,out,through,back,big,fast,far,with,from,for,into,on,off,in,green,global,public,lang,market;vp:to,let,will,can,we,must,should,ready,a,the,way,on,i,you}|
+rust|lenguaje|Rust|Rust|rustlang;=Rust{ctx:tech;vn:belt}|
+c|lenguaje|C|C|=C{ctx:tech;vn:level,suite,corp,class,grade,section,list,type,series,student,students,1,2,3;vp:vitamin,grade,class,type,plan,series,part,category,schedule,section,level,item,option,appendix,annex,group,building,tier,a,b,d,e,f,ab,abc,and,to,de,und,et,y,e}|
+cpp|lenguaje|C++|C++|c++;cpp;c plus plus;modern c++;c++11;c++14;c++17;c++20|C++
+csharp|lenguaje|C#|C#|c#;csharp;c sharp|C#
+fsharp|lenguaje|F#|F#|f#|
+dotnet|framework|.NET|.NET|.net;dotnet;.net core;asp.net;asp.net core;.net framework;net core;asp.net mvc|
+vbnet|lenguaje|VB.NET|VB.NET|vb.net;visual basic|
+vba|lenguaje|VBA|VBA|vba;excel vba;macros vba;vba macros|
+kotlin|lenguaje|Kotlin|Kotlin|kotlin|
+swift|lenguaje|Swift|Swift|=Swift{ctx:mobile}|Swift (computer programming)
+objc|lenguaje|Objective-C|Objective-C|objective-c;objective c;objc|Objective-C
+dart|lenguaje|Dart|Dart|=Dart{ctx:mobile}|
+php|lenguaje|PHP|PHP|php;php 8;php7|PHP
+ruby|lenguaje|Ruby|Ruby|=Ruby{ctx:tech;vn:on};ruby lang|Ruby (computer programming)
+scala|lenguaje|Scala|Scala|=Scala{ctx:tech}|Scala
+elixir|lenguaje|Elixir|Elixir|=Elixir{ctx:tech}|
+erlang|lenguaje|Erlang|Erlang|erlang|Erlang
+haskell|lenguaje|Haskell|Haskell|haskell|Haskell
+clojure|lenguaje|Clojure|Clojure|clojure|
+ocaml|lenguaje|OCaml|OCaml|ocaml|
+perl|lenguaje|Perl|Perl|=Perl{ctx:tech}|Perl
+lua|lenguaje|Lua|Lua|=Lua{ctx:tech};=LUA{ctx:tech}|
+r_lang|lenguaje|R|R|=R{ctx:stats;vn:and;vp:mr,dr,j,john,and,section,part,sr,jr};rstudio;r studio;tidyverse;ggplot2;r programming;r language;=R/Python;shiny r|R
+julia|lenguaje|Julia|Julia|=Julia{ctx:stats}|
+matlab|lenguaje|MATLAB|MATLAB|matlab|MATLAB
+sas|datos|SAS|SAS|=SAS{ctx:stats;vp:gmbh,inc,ltd};sas enterprise guide;sas base|SAS language
+spss|datos|SPSS|SPSS|spss;ibm spss|
+stata|datos|Stata|Stata|stata|
+sql|lenguaje|SQL|SQL|sql;=SQL;structured query language;ansi sql;sql queries;consultas sql;relational databases;relational database;bases de datos relacionales;banco de dados relacional;bancos de dados relacionais;query optimization;optimizacion de consultas;sql tuning;relacyjnymi bazami danych;relacyjne bazy danych;database relazionali;relationalen datenbanken;relationale datenbanken;bases de donnees relationnelles;relationele databases;relationale databases|SQL
+plsql|lenguaje|PL/SQL|PL/SQL|pl/sql;plsql;pl sql|
+tsql|lenguaje|T-SQL|T-SQL|t-sql;tsql;transact-sql|
+nosql|base_datos|NoSQL|NoSQL|nosql;no-sql|NoSQL
+cobol|lenguaje|COBOL|COBOL|cobol|COBOL
+fortran|lenguaje|Fortran|Fortran|fortran|
+abap|lenguaje|ABAP|ABAP|abap;sap abap|ABAP
+apex|lenguaje|Apex (Salesforce)|Apex (Salesforce)|=Apex{ctx:crmtech};salesforce apex;lightning web components;lwc;aura components|
+solidity|lenguaje|Solidity|Solidity|solidity|
+bash|lenguaje|Bash / shell scripting|Bash / shell scripting|=Bash{ctx:tech};bash scripting;shell scripting;shell scripts;shell script;unix shell;zsh;scripting{ctx:tech};scripting en bash;scripts de shell|
+powershell|lenguaje|PowerShell|PowerShell|powershell|
+groovy|lenguaje|Groovy|Groovy|=Groovy{ctx:tech}|Groovy
+assembly|lenguaje|Ensamblador|Assembly language|assembly language;assembler language;lenguaje ensamblador|Assembly (computer programming)
+html|lenguaje|HTML|HTML|html;html5|use markup languages
+css|lenguaje|CSS|CSS|css;css3;scss;sass;less css|CSS
+genexus|lenguaje|GeneXus|GeneXus|genexus|
+delphi|lenguaje|Delphi|Delphi|=Delphi{ctx:tech}|
+verilog|ingenieria|Verilog / VHDL|Verilog / VHDL|verilog;vhdl;systemverilog|
+
+# ---- frameworks and libraries
+react|framework|React|React|=React{vn:to,quickly,fast,promptly,appropriately,accordingly,swiftly,calmly,positively,in,when,with;vp:to,and,or,will,can,quickly};=REACT;react.js;reactjs;react js;react hooks|
+react_native|framework|React Native|React Native|react native;react-native|
+nextjs|framework|Next.js|Next.js|next.js;nextjs;next js|
+vue|framework|Vue.js|Vue.js|vue.js;vuejs;vue js;vue 3;nuxt;nuxt.js;nuxtjs;=Vue{vp:de,point,la}|
+angular|framework|Angular|Angular|=Angular;angularjs;angular.js;angular 2;=ANGULAR|
+svelte|framework|Svelte|Svelte|svelte;sveltekit|
+jquery|framework|jQuery|jQuery|jquery|
+redux|framework|Redux|Redux|redux;redux toolkit|
+nodejs|framework|Node.js|Node.js|node.js;nodejs;node js;=Node{ctx:tech;vn:of,in,to,on,and};express.js;expressjs;nestjs;nest.js|
+deno|framework|Deno / Bun|Deno / Bun|deno|
+django|framework|Django|Django|django;django rest framework|
+flask|framework|Flask|Flask|=Flask{ctx:tech}|
+fastapi|framework|FastAPI|FastAPI|fastapi|
+spring|framework|Spring (Java)|Spring (Java)|spring boot;springboot;spring framework;spring cloud;spring mvc;spring security;spring data;=Spring{ctx:java;vn:2025,2026,2027,2028,semester,term,break,internship,intern,season,summer,cohort;vp:this,next,the,in,of,per}|
+hibernate|framework|Hibernate / JPA|Hibernate / JPA|hibernate;jpa|
+rails|framework|Ruby on Rails|Ruby on Rails|ruby on rails;rails;ror|
+laravel|framework|Laravel|Laravel|laravel|
+symfony|framework|Symfony|Symfony|symfony|
+dotnet_blazor|framework|Blazor|Blazor|blazor|
+flutter|framework|Flutter|Flutter|flutter|
+xamarin|framework|Xamarin / .NET MAUI|Xamarin / .NET MAUI|xamarin;.net maui|
+ionic|framework|Ionic|Ionic|=Ionic{ctx:mobile}|
+swiftui|framework|SwiftUI|SwiftUI|swiftui;uikit|
+jetpack_compose|framework|Jetpack Compose|Jetpack Compose|jetpack compose|
+tailwind|framework|Tailwind CSS|Tailwind CSS|tailwind;tailwindcss;tailwind css|
+bootstrap|framework|Bootstrap|Bootstrap|=Bootstrap{ctx:web}|
+webpack|framework|Webpack / Vite|Webpack / Vite|webpack;=Vite{ctx:web};vitejs|
+graphql|framework|GraphQL|GraphQL|graphql;apollo graphql|
+rest_api|framework|APIs REST|REST APIs|rest api;rest apis;restful;restful api;restful apis;restful services;=REST;rest services;api rest;apis rest;rest/json;rest-apis;rest-api;web services rest;api design;api development;api integration;api integrations;integracion de apis;integraciones de apis;integracao de apis;webhooks;=APIs{ctx:tech};third-party apis;=API{ctx:tech};api's{ctx:tech};rest schnittstellen;restful webservices;api schnittstellen|
+grpc|framework|gRPC|gRPC|grpc;protobuf;protocol buffers|
+soap|framework|SOAP|SOAP|=SOAP;soap services;web services soap|
+threejs|framework|Three.js / WebGL|Three.js / WebGL|three.js;threejs;webgl|
+pandas|datos|pandas|pandas|=pandas;=Pandas{ctx:stats};polars|
+numpy|datos|NumPy|NumPy|numpy;scipy|
+sklearn|ia|scikit-learn|scikit-learn|scikit-learn;scikit learn;sklearn|
+tensorflow|ia|TensorFlow|TensorFlow|tensorflow;keras|
+pytorch|ia|PyTorch|PyTorch|pytorch;torch|
+xgboost|ia|XGBoost / LightGBM|XGBoost / LightGBM|xgboost;lightgbm;catboost|
+langchain|ia|LangChain / LlamaIndex|LangChain / LlamaIndex|langchain;llamaindex;langgraph|
+huggingface|ia|Hugging Face|Hugging Face|hugging face;huggingface;transformers library|
+opencv|ia|OpenCV|OpenCV|opencv|
+unity|framework|Unity|Unity|=Unity{ctx:game};unity3d;unity 3d;unity engine|
+unreal|framework|Unreal Engine|Unreal Engine|unreal engine;ue4;ue5;=Unreal{ctx:game}|
+godot|framework|Godot|Godot|godot|
+
+# ---- databases
+postgresql|base_datos|PostgreSQL|PostgreSQL|postgresql;postgres;psql;postgre;postgre sql|PostgreSQL
+mysql|base_datos|MySQL|MySQL|mysql;mariadb|MySQL
+sqlserver|base_datos|SQL Server|SQL Server|sql server;mssql;ms sql;microsoft sql server;ssis;ssrs;ssas|SQL Server
+oracle_db|base_datos|Oracle Database|Oracle Database|oracle database;oracle db;oracle sql;oracle 19c;=Oracle{ctx:db}|Oracle Relational Database
+mongodb|base_datos|MongoDB|MongoDB|mongodb;mongo;mongo db|
+redis|base_datos|Redis|Redis|redis;valkey|
+elasticsearch|base_datos|Elasticsearch|Elasticsearch|elasticsearch;elastic search;opensearch;kibana;=ELK;elk stack|
+cassandra|base_datos|Cassandra|Cassandra|=Cassandra{ctx:tech};apache cassandra;scylladb|
+dynamodb|base_datos|DynamoDB|DynamoDB|dynamodb;dynamo db;dynamo{ctx:cloud}|
+sqlite|base_datos|SQLite|SQLite|sqlite|
+firebase|cloud|Firebase|Firebase|firebase;firestore|
+supabase|cloud|Supabase|Supabase|supabase|
+neo4j|base_datos|Neo4j|Neo4j|neo4j;graph database;graph databases|
+clickhouse|base_datos|ClickHouse|ClickHouse|clickhouse|
+vector_db|ia|Bases de datos vectoriales|Vector databases|vector database;vector databases;vector db;pinecone;weaviate;pgvector;qdrant;milvus|
+
+# ---- cloud and devops
+aws|cloud|AWS|AWS|aws;amazon web services;=EC2;aws lambda;amazon s3;aws s3;cloudformation;aws cloud|
+azure|cloud|Microsoft Azure|Microsoft Azure|azure;microsoft azure;ms azure;azure devops;azure cloud|
+gcp|cloud|Google Cloud (GCP)|Google Cloud (GCP)|google cloud;google cloud platform;=GCP{ctx:cloud};gcp cloud;cloud run;cloud functions gcp|
+docker|devops|Docker|Docker|docker;dockerfile;containers docker;containerization;containerisation;contenedores docker;podman;containers{ctx:tech};containerized;containeirizados;contenedores{ctx:tech};containerisierung;conteneurisation|
+kubernetes|devops|Kubernetes|Kubernetes|kubernetes;k8s;eks;aks;gke;openshift;=Helm{ctx:tech};kustomize;autoscaling{ctx:cloud};kubernets|
+terraform|devops|Terraform|Terraform|terraform;opentofu;terragrunt|
+iac|devops|Infraestructura como código|Infrastructure as code|infrastructure as code;infraestructura como codigo;iac;pulumi;=CDK{ctx:cloud};infrastructure automation;automatizacion de infraestructura;automacao de infraestrutura|
+ansible|devops|Ansible|Ansible|ansible|Ansible
+chef_puppet|devops|Chef / Puppet|Chef / Puppet|=Puppet{ctx:tech};=Chef{ctx:devops}|
+cicd|devops|CI/CD|CI/CD|continuous integration;continuous delivery;continuous deployment;integracion continua;despliegue continuo;entrega continua;ci/cd pipelines;ci/cd{ctx:tech};ci cd{ctx:tech};cicd;ci-cd{ctx:tech};ci/cd pipeline;ci/cd pipelines;integration continue;canary deployments;blue-green deployments;feature flags;kontinuierliche integration;deploiement continu;livraison continue;continue integratie|
+jenkins|devops|Jenkins|Jenkins|=Jenkins{ctx:tech};jenkins pipelines|Jenkins (tools for software configuration management)
+github_actions|devops|GitHub Actions|GitHub Actions|github actions;gitlab ci;gitlab-ci;circleci;travis ci;argocd;argo cd;bitbucket pipelines|
+git|devops|Git|Git|git;=GIT;version control;control de versiones;source control;versionskontrolle;versionsverwaltung;gestion de versions;controle de version;versiebeheer|
+github|devops|GitHub / GitLab|GitHub / GitLab|github;gitlab;bitbucket|
+linux|devops|Linux|Linux|linux;ubuntu;debian;centos;red hat;rhel;redhat|
+unix|devops|Unix|Unix|unix|
+nginx|devops|Nginx|Nginx|nginx;apache http server;haproxy;reverse proxy;proxy inverso;proxy reverso;servidores web;web servers;webserver|
+monitoring|devops|Monitorización (Datadog, Grafana)|Monitoring (Datadog, Grafana)|datadog;grafana;prometheus;new relic;newrelic;splunk;=Sentry{ctx:tech};observability;observabilidad;opentelemetry;pagerduty;monitoring and alerting;alerting;proactive monitoring;observabilidade;observabilite;dynatrace;appdynamics;crashlytics;crash reporting;zabbix;nagios;monitoreo de aplicaciones;monitoreo de infraestructura;application monitoring;infrastructure monitoring;application performance monitoring;monitoramento de aplicacoes;logging and monitoring;monitoring and logging|
+microservices|arquitectura|Microservicios|Microservices|microservices;microservice;micro-services;microservicios;microsservicos;microservice architecture;microservicos;microservices-architektur;arquitectura de microservicios;arquitetura de microsservicos|
+distributed_systems|arquitectura|Sistemas distribuidos|Distributed systems|distributed systems;sistemas distribuidos;verteilte systeme;distributed architecture;distributed computing;arquitecturas distribuidas;arquiteturas distribuidas;systemes distribues;gedistribueerde systemen;verteilten systemen|
+system_design|arquitectura|Diseño de sistemas|System design|system design;software architecture;arquitectura de software;solution architecture;arquitetura de software;softwarearchitektur;patrones de diseno;domain-driven design;domain driven design;ddd;event-driven architecture;event driven architecture;software design patterns;object-oriented design patterns;gang of four;arquitecturas orientadas a eventos;arquitetura orientada a eventos;decisiones de arquitectura;arquitecturas backend;design patterns{ctx:tech};architecture logicielle;softwarearchitectuur;entwurfsmuster;patrons de conception;softwarearchitekturen;design patterns;padroes de projeto;arquitectura de soluciones;losungsarchitektur|
+kafka|devops|Kafka|Kafka|kafka;apache kafka;kinesis;pub/sub;rabbitmq;=SQS{ctx:cloud};message queues;message queue;event streaming|
+serverless|cloud|Serverless|Serverless|serverless;cloud functions;azure functions|
+oop|arquitectura|Programación orientada a objetos|Object-oriented programming|object-oriented programming;object oriented programming;oop;programacion orientada a objetos;poo;orientacao a objetos;object-oriented design;objektorientierte programmierung;objektorientierte;objektorientierten;objektorientierung;objektorientierter;orientado a objetos;orientada a objetos;orientee objet;programmation orientee objet;objectgeorienteerd|
+algorithms|arquitectura|Algoritmos y estructuras de datos|Algorithms and data structures|data structures;estructuras de datos;data structures and algorithms;algorithms{vp:ai,new,proprietary,our,ml;ctx:tech};algoritmos{vp:ia,nuevos,novos;ctx:tech};logica de programacion;algorithmic problems|
+
+# ---- testing and QA
+test_automation|calidad|Automatización de pruebas|Test automation|test automation;automated testing;automation testing;automatizacion de pruebas;pruebas automatizadas;testes automatizados;automacao de testes;testautomatisierung;automated tests;qa automation;testing automatizado;tests automatises;tests automatisés;automatisierte tests;automatisation des tests;testautomatisering;geautomatiseerd testen|
+selenium|calidad|Selenium|Selenium|selenium;webdriver|
+cypress|calidad|Cypress / Playwright|Cypress / Playwright|=Cypress{ctx:tech};cypress.io;playwright|
+unit_testing|calidad|Pruebas unitarias|Unit testing|unit testing;unit tests;pruebas unitarias;testes unitarios;=Jest{ctx:tech};junit;pytest;mocha;vitest;testing library|
+tdd|calidad|TDD / BDD|TDD / BDD|tdd;test-driven development;test driven development;bdd;behavior-driven development;cucumber;gherkin;test-driven|
+manual_testing|calidad|Pruebas manuales / QA|Manual testing / QA|manual testing;pruebas manuales;testes manuais;quality assurance testing;software testing;pruebas de software;test cases;casos de prueba;casos de teste;regression testing;pruebas de regresion;uat;user acceptance testing;pruebas de aceptacion;testes de aceitacao;testes de software;softwaretests;tests logiciels;pruebas funcionales;testes funcionais;functional testing;qa testing;software-tests;pruebas de calidad de software;teststrategien;teststrategie;test strategy;estrategia de pruebas;estrategias de pruebas;softwaretests durchfuhren|
+api_testing|calidad|Pruebas de API (Postman)|API testing (Postman)|postman;api testing;pruebas de api;soapui|
+performance_testing|calidad|Pruebas de rendimiento|Performance testing|performance testing;load testing;jmeter;gatling;k6;pruebas de rendimiento;pruebas de carga|
+
+# ---- data and analytics
+data_analysis|datos|Análisis de datos|Data analysis|data analysis;analyzing data;analysing data;analisis de datos;analise de dados;datenanalyse;analyse de donnees;data analytics;analitica de datos;dataanalyse;analizar datos;analisar dados;analises de dados;interpret data;interpreting data;data interpretation;datenauswertung;datenanalysen;analyser des donnees;analysierst daten;analyzing complex data;analyze data;analisar metricas;datenbestande;analysiert daten;gegevensanalyse;analyse des donnees;auswertung von daten;analyse van gegevens|
+data_visualization|datos|Visualización de datos|Data visualization|data visualization;data visualisation;visualizacion de datos;visualizacao de dados;datenvisualisierung;dashboarding;dashboarding;dashboard design;dashboard development;build dashboards;building dashboards;creating dashboards;desarrollo de dashboards;construccion de dashboards;dashboards{ctx:data};dashboard{ctx:data};cuadros de mando;paneles de control{ctx:data};tableaux de bord;tableau de bord;dashboards de pilotage;paineis de controle;painel de controle;dashboards de seguimiento;data storytelling;visualisierung von daten;visualise data;visualize data;visualizing data;visualizar datos;visualizacion de informacion;visualisation de donnees;visualisation des donnees;datavisualisatie|
+statistics|datos|Estadística|Statistics|statistics;statistical analysis;statistical modeling;statistical modelling;analisis estadistico;statistik;statistique;statistiques;statistiek;hypothesis testing;regression analysis;inferential statistics;probability;probability theory;statistical inference;inferencia estadistica;linear algebra;algebra lineal;estadistica descriptiva;estadistica inferencial;estadistica aplicada;conocimientos de estadistica;conocimientos estadisticos;estatistica aplicada;causal inference;inferencia causal;statistical methods;metodos estadisticos;metodos estatisticos;statistische methoden;methodes statistiques;statistical algorithms;statistical techniques;statistische analyse;statistischen methoden;analyse statistique;modelisation statistique|statistics
+ab_testing|datos|Tests A/B|A/B testing|a/b testing;a/b tests;a/b test;ab testing;split testing;experimentation;pruebas a/b;testes a/b;multivariate testing;experiment design;experimental design;growth experiments;diseno de experimentos|
+etl|datos|ETL / ELT|ETL / ELT|etl;elt;etl pipelines;data pipelines;data pipeline;pipelines de datos;pipelines de dados;data ingestion;data mapping;source-to-target mapping;streaming data pipelines;etls;pipeline'ow danych;pipeline'ow;source-to-target;data flows;flujos de datos;fluxos de dados;ingestao de dados;ingestion de datos;orquestracao de pipelines;stream processing;streaming pipelines;datenpipelines;datenpipeline;pipelines de donnees;datapipelines;datapipeline|
+data_modeling|datos|Modelado de datos|Data modeling|data modeling;data modelling;modelado de datos;modelagem de dados;datenmodellierung;dimensional modeling;star schema;data architecture;arquitectura de datos;semantic modeling;semantic layer;architektura danych;architektury danych;datamodellering;modelowania danych;modelowanie danych;datenmodelle;datenmodellen;modelos de datos;modelagem relacional;modelisation des donnees;modelisation de donnees;architecture de donnees;architecture des donnees;datamodellen;data architectuur;datenarchitektur;datenarchitekturen;datenmodell|
+data_warehouse|datos|Data warehouse|Data warehousing|data warehouse;data warehousing;data warehouses;data lake;data lakehouse;lakehouse;almacen de datos;dwh;datalake|
+bigdata|datos|Big data|Big data|big data;hadoop;hdfs;mapreduce;=Hive{ctx:data}|
+spark|datos|Apache Spark|Apache Spark|apache spark;pyspark;spark sql;=Spark{ctx:data;vn:joy,change,curiosity,innovation,interest,ideas,conversations,growth,creativity};spark streaming|
+airflow|datos|Airflow|Airflow|airflow;apache airflow;dagster;prefect;luigi|
+dbt|datos|dbt|dbt|=dbt;dbt labs;dbt core;dbt cloud;data build tool;=DBT{ctx:data}|
+snowflake|datos|Snowflake|Snowflake|=Snowflake;=SNOWFLAKE|
+databricks|datos|Databricks|Databricks|databricks;delta lake|
+bigquery|datos|BigQuery|BigQuery|bigquery;big query|
+redshift|datos|Redshift|Redshift|redshift;amazon redshift|
+azure_data|datos|Azure Data Factory / Synapse|Azure Data Factory / Synapse|azure data factory;adf;azure synapse;synapse analytics;microsoft fabric|
+fivetran|datos|Fivetran / Airbyte|Fivetran / Airbyte|fivetran;airbyte;stitch data|
+flink|datos|Flink|Flink|apache flink;=Flink{ctx:data};flink sql|
+tableau|datos|Tableau|Tableau|=Tableau{vn:de,des,du,d,croise,croises,récapitulatif,recapitulatif,comparatif,suivant};tableau desktop;tableau server|
+powerbi|datos|Power BI|Power BI|power bi;powerbi;power-bi;power query;microsoft power bi|
+looker|datos|Looker / Looker Studio|Looker / Looker Studio|looker;looker studio;google data studio;data studio;lookml|
+qlik|datos|Qlik|Qlik|qlik;qlikview;qlik sense|
+metabase|datos|Metabase / Superset|Metabase / Superset|metabase;superset;apache superset;redash|
+product_analytics|datos|Analítica de producto (Amplitude, Mixpanel)|Product analytics (Amplitude, Mixpanel)|amplitude;mixpanel;heap analytics;posthog;product analytics;analitica de producto;fullstory;hotjar;funnel analysis;analisis de embudo;analise de funil;sales funnel analysis;funnel data;embudo de ventas;funil de vendas;funnel de ventas;conversion funnel;conversion funnels;product metrics;metricas de producto;metricas de produto;cohort analysis;analisis de cohortes;kohortenanalyse;cohort-analysen;funnel-analysen;funnel analysen;analyse de funnel|
+jupyter|datos|Jupyter|Jupyter|jupyter;jupyter notebooks;jupyter notebook|
+forecasting|datos|Previsión / pronósticos|Forecasting|forecasting;demand forecasting;forecast models;pronosticos;previsao de demanda;prognose;time series;series temporales;series temporais;time-series;modeles de prevision;bedarfsprognose;prognosemodelle;zeitreihenanalyse;prevision de la demande;series temporelles;vraagvoorspelling|
+econometrics|datos|Econometría|Econometrics|econometrics;econometria;okonometrie|
+data_quality|datos|Calidad de datos|Data quality|data quality;calidad de datos;qualidade de dados;data governance;gobierno de datos;governanca de dados;data catalog;master data management;mdm;data cleaning;data cleansing;limpieza de datos;deduplication;entity resolution;data validation;data standardization;datakvalitet;datenqualitat;qualite des donnees;calidad del dato;gouvernance de la donnee;gouvernance des donnees;datengovernance;datakwaliteit;stammdatenmanagement;stammdatenpflege;datenbereinigung;masterdatamanagement;collibra;alation;informatica axon|
+
+# ---- AI / ML
+machine_learning|ia|Machine learning|Machine learning|machine learning;=ML;aprendizaje automatico;aprendizado de maquina;aprendizagem automatica;maschinelles lernen;apprentissage automatique;machine-learning;ml models;ml engineering;ai/ml;ml/ai;regression models;classification models;clustering;feature engineering;feature selection;cross-validation;model training;anomaly detection;fraud detection models;machinaal leren;maschinellen lernens;maschinellem lernen|utilise machine learning
+deep_learning|ia|Deep learning|Deep learning|deep learning;neural networks;neural network;redes neuronales;redes neurais;aprendizaje profundo;deep-learning;cnns;rnn;transformers models;transformer architectures;architectures transformer;transformer models|
+nlp|ia|Procesamiento de lenguaje natural (NLP)|Natural language processing (NLP)|nlp;natural language processing;procesamiento de lenguaje natural;processamento de linguagem natural;text mining;named entity recognition;categorisation automatique de documents;document classification;extraction d'informations;information extraction;text classification|
+computer_vision|ia|Visión por computador|Computer vision|computer vision;vision por computador;vision artificial;visao computacional;image processing;procesamiento de imagenes;bildverarbeitung|
+llm|ia|LLMs / IA generativa|LLMs / generative AI|llm;llms;large language models;large language model;generative ai;genai;gen ai;ia generativa;inteligencia artificial generativa;generative ki;gpt;openai api;prompt engineering;retrieval-augmented generation;retrieval augmented generation;fine-tuning;fine tuning llms;ai agents;=RAG;llm guardrails;guardrails;tool use;function calling;model context protocol;mcp server;mcp servers;=LoRA;qlora;peft;llm evaluation;ai evaluation;llm evals;=evals{ctx:tech};agentic ai;agentische ki;ki-agenten;agentes de ia;agentes de inteligencia artificial;ia generative;intelligence artificielle generative;generatieve ai;grote taalmodellen;grands modeles de langage;sprachmodelle;generativer ki;generativen ki|
+ai|ia|Inteligencia artificial|Artificial intelligence|artificial intelligence;inteligencia artificial;kunstliche intelligenz;intelligence artificielle;intelligenza artificiale;kunstmatige intelligentie|principles of artificial intelligence
+mlops|ia|MLOps|MLOps|mlops;ml ops;mlflow;kubeflow;sagemaker;vertex ai;model deployment;model monitoring;model retraining;feature store;feature stores;ml deployment|
+reinforcement_learning|ia|Aprendizaje por refuerzo|Reinforcement learning|reinforcement learning;rlhf|
+recommender|ia|Sistemas de recomendación|Recommender systems|recommender systems;recommendation systems;sistemas de recomendacion|
+
+# ---- mobile, web, platforms
+ios|movil|Desarrollo iOS|iOS development|ios;ios development;desarrollo ios;=iOS;xcode|
+android|movil|Desarrollo Android|Android development|android;android development;desarrollo android;android sdk;android studio|
+wordpress|web|WordPress|WordPress|wordpress;woocommerce;elementor|
+shopify|web|Shopify|Shopify|shopify;shopify plus;liquid templates|
+magento|web|Magento / Adobe Commerce|Magento / Adobe Commerce|magento;adobe commerce;prestashop;vtex|
+webflow|web|Webflow|Webflow|webflow;framer;wix|
+cms|web|CMS|CMS|cms;content management system;content management systems;contentful;sanity cms;strapi;drupal;joomla;headless cms|
+frontend_dev|web|Desarrollo frontend|Frontend development|frontend development;front-end development;desarrollo frontend;desarrollo front-end;web development;desarrollo web;desenvolvimento web;webentwicklung;responsive design;diseno responsive;single page applications;web application development;web applications;aplicaciones web;aplicacoes web;client-server;frontend-entwicklung;frontendontwikkeling;frontendfunctionaliteit;desarrollo front end;mobile-first;mobile first;developpement front end;developpement frontend;developpement web;webontwikkeling;front end ontwikkeling|
+seo_tech|web|Rendimiento web|Web performance|core web vitals;web performance;page speed|
+blockchain|tecnologia|Blockchain / Web3|Blockchain / Web3|blockchain;web3;smart contracts;contratos inteligentes;ethereum;evm;=DeFi|
+embedded|ingenieria|Sistemas embebidos|Embedded systems|embedded systems;embedded software;sistemas embebidos;sistemas embarcados;eingebettete systeme;firmware;rtos;embedded c;microcontrollers;microcontroladores;arm cortex;stm32;systemes embarques;logiciel embarque;mikrocontroller;microcontroleurs;ingebedde systemen|
+fpga|ingenieria|FPGA|FPGA|fpga;fpgas;asic|
+iot|ingenieria|IoT|IoT|iot;internet of things;internet de las cosas;internet das coisas|
+robotics|ingenieria|Robótica (ROS)|Robotics (ROS)|robotics;robotica;robotik;ros2;=ROS;robotique|
+plc|ingenieria|PLC / SCADA|PLC / SCADA|plc;plcs;scada;siemens tia portal;tia portal;step 7;hmi;dcs;ladder logic;instrumentacion;instrumentacao;sps programmierung;sps steuerungen;speicherprogrammierbare steuerungen;automates programmables;automate programmable|
+cad|ingenieria|CAD|CAD|=CAD{vp:usd,us,$};computer-aided design;diseno asistido por computadora;autocad;autodesk autocad;conception assistee par ordinateur;computerondersteund ontwerpen|CADD software
+solidworks|ingenieria|SolidWorks / CATIA|SolidWorks / CATIA|solidworks;catia;creo;siemens nx;inventor autodesk;autodesk inventor;fusion 360|
+revit|ingenieria|Revit / BIM|Revit / BIM|revit;bim;building information modeling;building information modelling;navisworks;archicad|
+pcb|ingenieria|Diseño de PCB|PCB design|pcb design;pcb layout;altium;altium designer;kicad;eagle cad;orcad|
+simulation|ingenieria|Simulación (MATLAB/Simulink, FEA)|Simulation (Simulink, FEA)|simulink;finite element analysis;ansys;abaqus;comsol;computational fluid dynamics;labview|
+hvac|ingenieria|HVAC / climatización|HVAC|hvac;climatizacion;heating ventilation and air conditioning;aire acondicionado|
+electrical|ingenieria|Instalaciones eléctricas|Electrical systems|electrical installations;instalaciones electricas;electrical wiring;cableado electrico;low voltage;baja tension;high voltage;alta tension;electrical maintenance;mantenimiento electrico|
+cnc|ingenieria|CNC / mecanizado|CNC machining|cnc;cnc machining;mecanizado;usinagem;zerspanung;cnc programming|
+gdt|ingenieria|GD&T|GD&T|gd&t;geometric dimensioning and tolerancing;tolerancias;tolerancing|
+quality_control|operaciones|Control de calidad|Quality control|quality control;control de calidad;controle de qualidade;qualitatskontrolle;contrôle qualité;quality inspection;inspeccion de calidad;quality assurance;aseguramiento de calidad;garantia da qualidade;qualitatssicherung;non-conformance;non-conformance management;no conformidades;nao conformidades;nao conformidade;relatorios de nao conformidade;qualitatsprufung;assurance qualite;kwaliteitscontrole;kwaliteitsborging|oversee quality control
+iso9001|certificacion|ISO 9001|ISO 9001|iso 9001;iso9001;iso 13485;iatf 16949;gmp;good manufacturing practice;good manufacturing practices;buenas practicas de manufactura;boas praticas de fabricacao;quality audits;auditorias de calidad;auditorias internas de calidad;auditorias de qualidade;iso standards;normas iso;normes iso;iso-normen|
+
+# ---- security and IT
+cybersecurity|seguridad|Ciberseguridad|Cybersecurity|cybersecurity;cyber security;ciberseguridad;ciberseguranca;seguranca cibernetica;information security;seguridad de la informacion;seguranca da informacao;informationssicherheit;it security;it-sicherheit;infosec;cloud security;seguridad en la nube;seguranca em nuvem;azure security;aws security;cybersicherheit;cybersecurite;securite informatique;securite des systemes d information;informatiebeveiliging;cyberbeveiliging|
+pentesting|seguridad|Pruebas de penetración|Penetration testing|penetration testing;pentesting;pentest;ethical hacking;hacking etico;red team;red teaming;burp suite;metasploit;pruebas de penetracion;testes de penetracao;penetrationstests;tests d'intrusion;tests de penetration|
+siem|seguridad|SIEM / SOC|SIEM / SOC|siem;soc analyst;security operations;security operations center;splunk es;qradar;sentinel siem;microsoft sentinel;edr;xdr;crowdstrike|
+iam|seguridad|Gestión de identidades (IAM)|Identity and access management|identity and access management;iam;okta;sso;single sign-on;oauth;oauth2;saml;active directory;azure ad;entra id;ldap;access management;user access management;user management;gestion de accesos;autenticacion y autorizacion;identidad digital;entra external id;authentication;autenticacion;autenticacao;authentifizierung;authentification;authorization and authentication;gestion des identites et des acces;gestion des acces;identitats und zugriffsmanagement;zugriffsmanagement;berechtigungsmanagement;identiteits en toegangsbeheer;toegangsbeheer|
+network_security|seguridad|Seguridad de redes|Network security|network security;firewalls;firewall;seguridad de redes;fortinet;fortigate;ids/ips;zero trust;palo alto firewalls;netzwerksicherheit;securite reseau;securite des reseaux;netwerkbeveiliging|
+vuln_mgmt|seguridad|Gestión de vulnerabilidades|Vulnerability management|vulnerability management;vulnerability assessment;gestion de vulnerabilidades;owasp;threat modeling;threat modelling;appsec;application security;devsecops;sast;dast;web security;seguridad web;seguridad de aplicaciones;application security testing;vulnerability testing;pruebas de vulnerabilidades;vulnerability scanning;escaneo de vulnerabilidades;schwachstellenmanagement;schwachstellenanalyse;gestion des vulnerabilites;kwetsbaarheidsbeheer|
+incident_response|seguridad|Respuesta a incidentes|Incident response|incident response;respuesta a incidentes;forensics;digital forensics;threat intelligence;threat hunting;reponse aux incidents;gestion des incidents de securite;sicherheitsvorfalle;behandlung von sicherheitsvorfallen|
+security_frameworks|seguridad|ISO 27001 / SOC 2 / NIST|ISO 27001 / SOC 2 / NIST|iso 27001;iso27001;iso/iec 27001;soc 2;soc2;nist;nist csf;pci dss;pci-dss;hitrust;fedramp|
+cryptography|seguridad|Criptografía|Cryptography|cryptography;criptografia;kryptographie;encryption;pki|
+networking|ti|Redes (TCP/IP)|Networking (TCP/IP)|networking protocols;network administration;administracion de redes;tcp/ip;dns;dhcp;vpn;lan/wan;routing and switching;=BGP;ospf;sd-wan;redes de computadoras;computer networks;cisco;ccna;ccnp;juniper;cabling;cableado estructurado;structured cabling;networking fundamentals;network protocols;networking{ctx:tech};network fundamentals;vlans;=VLAN;=NAT{ctx:tech};=PoE;802.11;wi-fi networking;load balancing;load balancers;netzwerktechnik;netzwerkadministration;administration reseau;administration des reseaux;netwerkbeheer;netwerktechniek;redes de computadores|
+sysadmin|ti|Administración de sistemas|System administration|system administration;systems administration;sysadmin;administracion de sistemas;administracao de sistemas;systemadministration;windows server;server administration;patch management;gestion de parches;system configuration;correctifs de securite;backup and recovery;disaster recovery;backup and restore;respaldo y recuperacion;copias de seguridad;backup y recuperacion;sauvegarde et restauration|ICT system administrator
+virtualization|ti|Virtualización (VMware)|Virtualization (VMware)|vmware;virtualization;virtualizacion;vsphere;hyper-v;citrix;proxmox|
+endpoint|ti|Gestión de dispositivos (Intune, Jamf)|Device management (Intune, Jamf)|intune;jamf;mdm solutions;sccm;microsoft endpoint manager;endpoint management|
+itil|ti|ITIL / ITSM|ITIL / ITSM|itil;itsm;it service management;itil v4;itil 4;incident management;gestion de incidentes;gestao de incidentes;problem management;it governance;cobit;resolution des incidents;incident remediation;on-call support|
+servicenow|ti|ServiceNow|ServiceNow|servicenow;service now|
+m365_admin|ti|Microsoft 365 / Exchange|Microsoft 365 / Exchange|office 365;o365;microsoft 365;m365;exchange online;exchange server|
+it_support|soporte|Soporte TI|IT support|it support;soporte tecnico it;soporte ti;help desk;helpdesk;service desk;mesa de ayuda;desktop support;soporte de primer nivel;1st level support;2nd level support;first-level support;second-level support;support de niveau 1;it-support;hardware repair;hardware troubleshooting;software installation;hardware installation;instalacion de software;reparacion de hardware;malware removal;it asset management;it asset inventory;inventario de equipos;problemas de hardware;solucionar problemas de hardware;hardware and software support;desk side support;deskside support;desk-side support;smart hands;end-user support;end user support;soporte a usuarios;soporte en sitio;on-site support;soporte de segundo nivel;soporte nivel 2;soporte n2;soporte n1;suporte ao usuario;user support;soporte a usuarios finales;ensamblado de computadoras|
+macos|ti|macOS / Windows|macOS / Windows|macos;mac os;windows 10;windows 11;=Windows{ctx:tech}|
+mainframe|ti|Mainframe|Mainframe|mainframe;z/os;jcl;cics;as/400;ibm i|
+erp_generic|herramienta|ERP|ERP|=ERP;erp systems;erp system;erp software;sistema erp;sistemas erp;=ERPs;progiciel de gestion integre|
+
+ai_tools|ia|Herramientas de IA (ChatGPT, Copilot)|AI tools (ChatGPT, Copilot)|chatgpt;github copilot;=Copilot{ctx:aitools};claude code;=Claude{ctx:aitools};=Gemini{ctx:aitools};=Cursor{ctx:aitools};ai tools;ai-assisted development;ai assisted development;ai-assisted coding;ai coding tools;ai coding assistants;herramientas de ia;herramientas de inteligencia artificial;ferramentas de ia;ki-tools;ki-werkzeuge;outils d'ia;midjourney;perplexity ai;strumenti basati su intelligenza artificiale;strumenti di intelligenza artificiale;outils ia;generative ai tools;genai tools;herramientas de ia generativa;ferramentas de ia generativa;ai development tools;automatisierungstools;ferramentas de inteligencia artificial;ai-coding-tools;asistido por ia;assiste par ia;augmente par ia;microsoft copilot;curadoria de ia|
+tech_docs|tecnologia|Documentación técnica|Technical documentation|technical documentation;documentacion tecnica;documentacao tecnica;technische dokumentation;documentation technique;technical writing;redaccion tecnica;api documentation;documentacion funcional;runbooks;technical content;technical knowledge base articles;whitepapers;documentacion de procedimientos;documentar procedimientos;technische redaktion;technische documentatie|
+data_migration|datos|Migración de datos|Data migration|data migration;data migrations;migracion de datos;migracao de dados;datenmigration;migration de donnees;datenmigrationen|
+payments|tecnologia|Pagos e integraciones de pago|Payments and payment integration|payment processing;payment gateways;payment gateway;payment integration;payment integrations;pasarelas de pago;pasarela de pago;gateways de pagamento;=Stripe{ctx:tech};adyen;=PayPal{ctx:tech};mercado pago;mercadopago;zahlungsverkehr;abwicklung des zahlungsverkehrs;meios de pagamento;medios de pago;industria de pagamentos;payments industry|
+cloud_computing|cloud|Computación en la nube|Cloud computing|cloud computing;computacion en la nube;computacao em nuvem;cloud-computing;cloud platforms;cloud services;plataformas cloud;servicios en la nube;environnements cloud;entornos cloud;ambientes cloud;cloud environments;cloud infrastructure;infraestructura cloud;infraestructura en la nube;infraestrutura em nuvem;cloud-native;cloud native;cloud architecture;arquitectura cloud;arquitetura em nuvem;hybrid cloud;multicloud;multi-cloud;nube publica;cloud publique;servicios de nube;servicos em nuvem;cloud-infrastruktur;cloud-umgebungen;cloud umgebungen;cloud dienste;informatique en nuage;plateformes cloud;cloud omgevingen|
+bi|datos|Business intelligence|Business intelligence|business intelligence;bi tools;herramientas de bi;herramientas bi;ferramentas de bi;inteligencia de negocios;bi reporting;bi-tools;self-service analytics;self-service bi;self-service-analytics|
+data_science|datos|Ciencia de datos|Data science|data science;ciencia de datos;ciencia de dados;datenwissenschaft;science des donnees|
+data_engineering|datos|Ingeniería de datos|Data engineering|data engineering;ingenieria de datos;engenharia de dados;ingenierie des donnees;ingenierie de donnees|
+devops_practices|devops|DevOps|DevOps|devops;dev ops;devops practices;practicas devops;cultura devops|
+backend_dev|arquitectura|Desarrollo backend|Backend development|backend development;back-end development;back end development;desarrollo backend;desarrollo back-end;desenvolvimento backend;backend-entwicklung;server-side development;desarrollo del lado del servidor;backendfunctionaliteit;backendontwikkeling;developpement backend;desarrollo de backend;backend engineering;backend services development|
+mobile_dev|movil|Desarrollo móvil|Mobile development|mobile development;mobile app development;mobile application development;desarrollo movil;desarrollo de aplicaciones moviles;desenvolvimento mobile;desenvolvimento de aplicativos;app-entwicklung;cross-platform development;sviluppo app;sviluppo di app;desarrollo de apps;desenvolvimento de apps;app development;desarrollo mobile;mobile engineering;developpement mobile;mobile-entwicklung;mobile apps development;desarrollo de aplicaciones mobile|
+game_dev|framework|Desarrollo de videojuegos|Game development|game development;desarrollo de videojuegos;desenvolvimento de jogos;spieleentwicklung;game design;diseno de videojuegos|
+functional_programming|arquitectura|Programación funcional|Functional programming|functional programming;programacion funcional;programacao funcional|
+sdlc|arquitectura|Ciclo de vida del software (SDLC)|Software development lifecycle|sdlc;software development lifecycle;software development life cycle;ciclo de vida del desarrollo de software;ciclo de vida de desarrollo de software;ciclo de vida do software;development cycles;development lifecycle{vp:product};cycle de vie du logiciel;cycle de vie du developpement logiciel;softwareentwicklungszyklus|
+code_review|calidad|Revisión de código|Code review|code review;code reviews;revision de codigo;revisiones de codigo;revisao de codigo;code-reviews;revues de code;peer review{ctx:tech};code reviewing;pull request reviews;reviewing pull requests;revision de pull requests;revue de code|
+databases|base_datos|Bases de datos|Databases|database design;database management;gestion de bases de datos;database administration;administracion de bases de datos;datenbankstrukturen;diseno de bases de datos;conhecimento em bancos de dados;conocimientos de bases de datos;administration de bases de donnees;tablespaces;relational and non-relational databases;schema design;schema management;diseno de esquemas;datenbankdesign;database development;desarrollo de bases de datos;modelado de bases de datos|
+duckdb|base_datos|DuckDB|DuckDB|duckdb|
+xml_json|tecnologia|XML / JSON|XML / JSON|=XML;=JSON;=YAML|
+search_ir|ia|Búsqueda y ranking (IR)|Search and ranking (IR)|information retrieval;search ranking;ranking systems;search relevance;learning to rank;semantic search;busqueda semantica;search systems|
+chatbots|ia|Chatbots / IA conversacional|Chatbots / conversational AI|chatbots;chatbot;conversational ai;conversational design;=NLU;dialogflow;botpress;bots conversacionales;agentes conversacionales;ia conversacional;interfaces conversationnelles;interfaces conversacionales;conversational interfaces;conversation design;diseno conversacional|

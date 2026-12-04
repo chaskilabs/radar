@@ -1,0 +1,6380 @@
+{
+ "occupation:account_executive": {
+  "label_en": "commercial sales representative",
+  "labels": {
+   "de": [
+    "Handelsvertreter/Handelsvertreterin",
+    "Handelsvertreterin",
+    "Handelsvertreter",
+    "Vertriebsbeauftragter",
+    "Vertriebsbeauftragte",
+    "Handelsagent",
+    "Handelsagentin"
+   ],
+   "en": [
+    "commercial sales representative",
+    "field sales representative",
+    "technical and commercial sales executive",
+    "field sales executive",
+    "sales and marketing consultant",
+    "business development representative",
+    "technical and commercial sales representative",
+    "field sales consultant",
+    "commercial sales consultant",
+    "sales executive",
+    "sales consultant",
+    "commercial salesman",
+    "sales and marketing executive",
+    "technical and commercial sales consultant",
+    "sales representative",
+    "territory manager",
+    "commercial salesperson",
+    "commercial sales executive",
+    "commercial saleswoman"
+   ],
+   "es": [
+    "representante comercial",
+    "agente comercial autónomo",
+    "representante de comercio",
+    "agente comercial autónoma",
+    "agente comercial"
+   ],
+   "fr": [
+    "délégué commercial/déléguée commerciale",
+    "délégué commercial",
+    "commercial",
+    "commerciale",
+    "attachée commerciale",
+    "déléguée commerciale",
+    "attaché commercial"
+   ],
+   "pt": [
+    "Representante comercial"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/14031d4a-6e99-442f-b4fe-18262b6432b2"
+ },
+ "occupation:account_manager": {
+  "label_en": "sales account manager",
+  "labels": {
+   "de": [
+    "Verkaufsleiter/Verkaufsleiterin",
+    "Kundenbetreuerin",
+    "Verkaufsleiter",
+    "Verkaufsleiterin",
+    "Kundenbetreuer"
+   ],
+   "en": [
+    "sales account manager",
+    "trainee sales account manager",
+    "trainee account manager",
+    "graduate account manager",
+    "assistant account manager",
+    "assistant sales  account manager",
+    "customer relations manager",
+    "business development manager",
+    "key account manager",
+    "senior account manager",
+    "sales coordinator",
+    "sales manager",
+    "customer relationship manager",
+    "senior sales account manager",
+    "graduate sales  account manager",
+    "advertising account manager",
+    "relations administrator",
+    "customer relationship administrator",
+    "relations manager",
+    "salesperson",
+    "national account manager",
+    "client sales manager",
+    "sales representative",
+    "advertising account executive",
+    "client administrator",
+    "sales development manager"
+   ],
+   "es": [
+    "director de ventas y de cuentas de clientes/directora de ventas y de cuentas de clientes",
+    "director de ventas y de cuentas de clientes",
+    "directora de ventas y de cuentas de clientes"
+   ],
+   "fr": [
+    "directeur ventes et relations clientèle/directrice ventes et relations clientèle",
+    "directrice ventes et relations clientèle",
+    "directeur ventes et relations clientèle"
+   ],
+   "pt": [
+    "Gestor de vendas/Gestora de vendas",
+    "Gestor de vendas",
+    "Gestora de vendas",
+    "Representante de vendas",
+    "Assistente de vendas",
+    "Gestora de clientes",
+    "Gestor de clientes"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/2eac08c2-a81a-46fc-8d75-eb0e0f3e0f6d"
+ },
+ "occupation:accountant": {
+  "label_en": "accountant",
+  "labels": {
+   "de": [
+    "Controller/Controllerin",
+    "Finanzbuchhalterin",
+    "Bilanzbuchhalterin",
+    "Fachkraft für Rechnungswesen",
+    "Bilanzbuchhalter",
+    "Rechnungsprüferin",
+    "Controller",
+    "Controllerin",
+    "Rechnungsprüfer",
+    "Finanzbuchhalter"
+   ],
+   "en": [
+    "accountant",
+    "accounting technician",
+    "production accountant",
+    "accounting supervisor",
+    "financial accountant",
+    "head financial accountant",
+    "certified public accountant",
+    "bookkeeper",
+    "account auditor",
+    "auditor",
+    "accounting officer",
+    "financial reporting accountant",
+    "register accountant",
+    "cost accountant"
+   ],
+   "es": [
+    "contable"
+   ],
+   "fr": [
+    "comptable"
+   ],
+   "pt": [
+    "Contabilista",
+    "Técnico contabilista",
+    "Técnica contabilista"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/eda0d957-3c3c-4139-b89a-a18bc9e18897"
+ },
+ "occupation:admin_assistant": {
+  "label_en": "administrative assistant",
+  "labels": {
+   "de": [
+    "Verwaltungsassistent/Verwaltungsassistentin",
+    "Verwaltungsassistentin",
+    "Verwaltungssekretärin",
+    "Verwaltungsassistent",
+    "Administrationssekretär",
+    "Verwaltungssekretär",
+    "Administrationsassistentin",
+    "Administrationsassistent",
+    "Administrationssekretärin"
+   ],
+   "en": [
+    "administrative assistant",
+    "general office clerk",
+    "clerical assistant",
+    "administrative office assistant",
+    "office administrator",
+    "office clerk",
+    "executive administrative assistant",
+    "administrative office worker",
+    "communications assistant"
+   ],
+   "es": [
+    "empleado administrativo/empleada administrativa",
+    "asistente administrativo",
+    "asistente de dirección y administrativo",
+    "asistente de dirección y administrativa",
+    "técnico administrativo",
+    "empleada administrativa",
+    "auxiliar administrativo",
+    "auxiliar administrativa",
+    "técnica administrativa",
+    "asistente administrativa",
+    "empleado administrativo"
+   ],
+   "fr": [
+    "assistant administratif/assistante administrative",
+    "assistante administrative",
+    "assistant administratif"
+   ],
+   "pt": [
+    "Assistente administrativo/Assistente administrativa",
+    "Assistente administrativa",
+    "Assistente administrativo"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/044d78cc-f62f-4532-83a5-8e04f2889652"
+ },
+ "occupation:allied_health": {
+  "label_en": "physiotherapist",
+  "labels": {
+   "de": [
+    "Physiotherapeut/Physiotherapeutin",
+    "Geriatrischer Physiotherapeut",
+    "Orthopädischer Physiotherapeut",
+    "Kinderphysiotherapeut",
+    "Physiotherapeutin",
+    "Orthopädische Physiotherapeutin",
+    "Geriatrische Physiotherapeutin",
+    "Physiotherapeut",
+    "Kinderphysiotherapeutin"
+   ],
+   "en": [
+    "physiotherapist",
+    "neuromuscular physiotherapist",
+    "hydrotherapist",
+    "chiropractic therapist",
+    "respiratory therapist",
+    "occupational physiotherapist",
+    "osteopath",
+    "respiratory physiotherapist",
+    "eurythmy therapist",
+    "bobath physiotherapist",
+    "physiotherapist manager",
+    "cardiovascular physiotherapist",
+    "neurological physiotherapist",
+    "occupational therapist",
+    "business physiotherapist",
+    "masseuse",
+    "physical therapist",
+    "health and well-being therapist",
+    "chiropractor",
+    "remedial physiotherapist",
+    "sports physiotherapist",
+    "health promotion worker",
+    "neuromusculoskeletal physiotherapist",
+    "neurodevelopmental physiotherapist",
+    "manipulative physiotherapist",
+    "rehabilitation therapist"
+   ],
+   "es": [
+    "fisioterapeuta"
+   ],
+   "fr": [
+    "physiothérapeute",
+    "masseuse kinésithérapeute",
+    "masseur kinésithérapeute/masseuse kinésithérapeute",
+    "masseur kinésithérapeute"
+   ],
+   "pt": [
+    "Fisioterapeuta",
+    "Terapeuta massagista",
+    "Terapeuta desportivo",
+    "Quiroprática",
+    "Terapeuta respiratória",
+    "Terapeuta desportiva",
+    "Terapeuta respiratório",
+    "Terapeuta da fala",
+    "Terapeuta psicomotor",
+    "Terapeuta psicomotora",
+    "Terapeuta ocupacional",
+    "Quiroprático",
+    "Hidroterapeuta"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/006cc1f9-2841-41c3-991a-dc3f2f3bd533"
+ },
+ "occupation:auditor": {
+  "label_en": "financial auditor",
+  "labels": {
+   "de": [
+    "Finanzauditor/Finanzauditorin",
+    "Finanzauditorin",
+    "Bankenprüfer",
+    "Innenrevisor/in",
+    "Betriebsprüfer",
+    "Finanzauditor",
+    "WirtschaftsprüferIn",
+    "Bankenprüferin",
+    "Betriebsprüferin"
+   ],
+   "en": [
+    "financial auditor",
+    "internal auditor",
+    "chartered accountant",
+    "bank examiner",
+    "auditor",
+    "internal examiner",
+    "internal auditors",
+    "external examiner",
+    "external auditor",
+    "external auditors",
+    "audit manager",
+    "financial examiner",
+    "bank examiners",
+    "financial systems analyst",
+    "bank auditor",
+    "senior internal auditor",
+    "auditors",
+    "finance auditor",
+    "finances auditor"
+   ],
+   "es": [
+    "auditor de cuentas/auditora de cuentas",
+    "auditora de cuentas",
+    "auditor de cuentas"
+   ],
+   "fr": [
+    "auditeur comptable et financier/auditrice comptable et financière",
+    "auditrice comptable et financière",
+    "auditeur comptable et financier"
+   ],
+   "pt": [
+    "Auditor financeiro/Auditora financeira",
+    "Técnico de auditora interna",
+    "Auditor",
+    "Técnica de auditora interna",
+    "Auditora financeira",
+    "Auditora externa",
+    "Auditora",
+    "Auditor externo",
+    "Auditor financeiro"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/1ad59946-d13e-441e-9b36-56e1df055e21"
+ },
+ "occupation:bank_teller": {
+  "label_en": "bank teller",
+  "labels": {
+   "de": [
+    "Bankbediensteter/Bankbedienstete",
+    "Sparkassenkaufmann",
+    "Bankschalterbediensteter",
+    "Bankbediensteter",
+    "Bankkundenberater",
+    "Bankprivatkundenbetreuer",
+    "Bankkauffrau",
+    "Bankkundenberaterin",
+    "Bankbedienstete",
+    "Bankschalterbedienstete",
+    "Bankprivatkundenbetreuerin",
+    "Bankkassierin",
+    "Bankfachfrau",
+    "Bankkaufmann",
+    "Bankfachmann",
+    "Bankkassier",
+    "Sparkassenkauffrau"
+   ],
+   "en": [
+    "bank teller",
+    "bank cashier",
+    "teller coordinator",
+    "bank counter clerk",
+    "bank vault attendant",
+    "bank office clerk",
+    "bank clerk",
+    "teller"
+   ],
+   "es": [
+    "empleado bancario/empleada bancaria",
+    "empleada de banca",
+    "empleado bancario",
+    "empleado de banca",
+    "cajero de banca",
+    "cajera de banca",
+    "empleada bancaria"
+   ],
+   "fr": [
+    "employé de banque/employée de banque",
+    "guichetière de banque",
+    "guichetier de banque/guichetière de banque",
+    "guichetier de banque",
+    "employé de banque",
+    "employée de banque"
+   ],
+   "pt": [
+    "Caixa bancário/Caixa bancária",
+    "Caixa bancário",
+    "Caixa bancária"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/2ff9e53c-6e7f-42af-8d71-b5dd7f283089"
+ },
+ "occupation:brand_pr": {
+  "label_en": "public relations manager",
+  "labels": {
+   "de": [
+    "Public-Relations-Manager/Public-Relations-Managerin",
+    "Public-Relations-Managerin",
+    "Public-Relations-Manager",
+    "PR-Managerin",
+    "Verantwortlicher für die Pressearbeit",
+    "Verantwortliche für die Öffentlichkeitsarbeit",
+    "PR-Manager",
+    "Verantwortlicher für die Öffentlichkeitsarbeit",
+    "Verantwortliche für die Pressearbeit"
+   ],
+   "en": [
+    "public relations manager",
+    "public information coordinator",
+    "press office manager",
+    "publicity manager",
+    "corporate profiler",
+    "marketing and communications manager",
+    "spokesperson",
+    "corporate affairs manager",
+    "public information manager",
+    "​public relations consultant",
+    "media relations manager",
+    "public affairs manager",
+    "communications manager",
+    "communications officer",
+    "public relations specialist"
+   ],
+   "es": [
+    "director de relaciones públicas/directora de relaciones públicas",
+    "directora de relaciones públicas",
+    "director de relaciones públicas"
+   ],
+   "fr": [
+    "responsable des relations publiques",
+    "chargé des relations publiques",
+    "chargée des relations publiques"
+   ],
+   "pt": [
+    "Diretor de relações públicas/Diretora de relações públicas",
+    "Técnico de relações públicas",
+    "Relações públicas",
+    "Diretora de relações públicas",
+    "Técnica de relações públicas",
+    "Diretor de relações públicas"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/6cc19251-763b-4de1-b4f7-526c9ff732d2"
+ },
+ "occupation:business_analyst": {
+  "label_en": "business analyst",
+  "labels": {
+   "de": [
+    "Unternehmensanalyst/Unternehmensanalystin",
+    "UnternehmensberaterIn",
+    "Unternehmensberaterin",
+    "Unternehmensanalyst",
+    "Unternehmensberater",
+    "UnternehmensanalystIn",
+    "Unternehmensanalystin"
+   ],
+   "en": [
+    "business analyst",
+    "standardisation expert",
+    "business strategy analyst",
+    "standardization expert",
+    "business development analyst",
+    "business strategy consultant",
+    "management consultant",
+    "standardisation manager",
+    "organisational developer"
+   ],
+   "es": [
+    "analista de negocios",
+    "consultor empresarial",
+    "consultora empresarial"
+   ],
+   "fr": [
+    "analyste de gestion",
+    "contrôleur de gestion",
+    "contrôleuse de gestion",
+    "contrôleur de gestion/contrôleuse de gestion"
+   ],
+   "pt": [
+    "Analista de organização e métodos"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed"
+ },
+ "occupation:buyer": {
+  "label_en": "purchasing manager",
+  "labels": {
+   "de": [
+    "Einkaufsleiter/Einkaufsleiterin",
+    "Einkaufsleiterin",
+    "Einkaufsmanagerin",
+    "Einkaufsmanager",
+    "Einkaufsleiter"
+   ],
+   "en": [
+    "purchasing manager",
+    "purchasing administrator",
+    "procurement manager",
+    "buying manager",
+    "purchasing managers",
+    "purchasing officer",
+    "buyer",
+    "purchasing coordinator"
+   ],
+   "es": [
+    "director de compras/directora de compras",
+    "directora de compras",
+    "director de compras",
+    "responsable de compras"
+   ],
+   "fr": [
+    "responsable des achats",
+    "directrice des achats",
+    "directeur des achats"
+   ],
+   "pt": [
+    "Gestor de compras/Gestora de compras",
+    "Gestor de stocks",
+    "Gestora de produto",
+    "Gestora de compras",
+    "Gestor de produto",
+    "Gestor de compras",
+    "Gestora de stocks"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/377865f0-c327-4599-8c7e-d428c6588edf"
+ },
+ "occupation:cloud_architect": {
+  "label_en": "ICT system architect",
+  "labels": {
+   "de": [
+    "IT-Systemarchitekt/IT-Systemarchitektin",
+    "IT System Architect",
+    "IT-Systemarchitekt",
+    "IKT-Systemarchitektin",
+    "IT-Systemarchitekten",
+    "IKT-Systemarchitekt",
+    "IT-Systemarchitektin"
+   ],
+   "en": [
+    "ICT system architect",
+    "ICT systems architect",
+    "solution architect",
+    "IT systems architect",
+    "IT system architect",
+    "systems architect",
+    "ICT system architects",
+    "ICT systems architects",
+    "information systems architect"
+   ],
+   "es": [
+    "arquitecto de sistemas de TIC/arquitecta de sistemas de TIC",
+    "arquitecta de sistemas de información",
+    "arquitecta de sistemas de TI",
+    "arquitecto/arquitecta de sistemas de TIC",
+    "arquitecto de sistemas de TI",
+    "arquitecta de sistemas",
+    "arquitecta de sistemas de TICs",
+    "arquitectos de sistemas de TIC",
+    "arquitecto de sistemas de TICs",
+    "arquitecto de sistemas",
+    "arquitecta de soluciones",
+    "arquitecto de sistemas de información",
+    "arquitecto de soluciones"
+   ],
+   "fr": [
+    "concepteur de systèmes informatiques/conceptrice de systèmes informatiques",
+    "concepteur de système de technologies de l'information et de la communication",
+    "conceptrice de système",
+    "concepteur de systèmes informatiques",
+    "conceptrice de systèmes",
+    "concepteur de système de TIC",
+    "conceptrice de systèmes informatiques",
+    "conceptrice de système de TIC",
+    "conceptrice système",
+    "architecte de système informatique",
+    "concepteur de système",
+    "concepteur système",
+    "conceptrice de système de technologies de l'information et de la communication",
+    "concepteur de systèmes"
+   ],
+   "pt": [
+    "Arquiteto de sistemas informáticos/Arquiteta de sistemas informáticos",
+    "Arquiteto de sistemas informáticos",
+    "Arquiteto de sistemas",
+    "Arquiteta de sistemas de TIC",
+    "Arquiteta de sistemas",
+    "Arquiteta de sistemas de tecnologias de informação e comunicação",
+    "Arquiteto de sistemas de TIC",
+    "Arquiteto de sistemas de tecnologias de informação e comunicação",
+    "Arquiteta de sistemas informáticos"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae"
+ },
+ "occupation:construction": {
+  "label_en": "construction manager",
+  "labels": {
+   "de": [
+    "Führungskraft bei Bauprojekten",
+    "Projektbaumeister",
+    "Projektbaumeisterin"
+   ],
+   "en": [
+    "construction manager",
+    "construction project manager",
+    "construction project cost consultant",
+    "development project cost manager",
+    "construction cost consultant",
+    "development project cost consultant",
+    "quantity surveying consultant",
+    "quantity surveyor"
+   ],
+   "es": [
+    "director de obra/directora de obra",
+    "director de obra",
+    "directora de obra"
+   ],
+   "fr": [
+    "directeur de la construction immobilière/directrice de la construction immobilière",
+    "directrice de la construction immobilière",
+    "directeur de la construction immobilière"
+   ],
+   "pt": [
+    "Diretor de fiscalização de obra/Diretora de fiscalização de obra",
+    "Diretora de obra",
+    "Diretor de fiscalização de obra",
+    "Diretor de obra",
+    "Diretora de fiscalização de obra"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/faed05c0-c1d1-4e34-b575-0dea96459e56"
+ },
+ "occupation:consultant": {
+  "label_en": "business consultant",
+  "labels": {
+   "de": [
+    "Unternehmensberater/Unternehmensberaterin",
+    "Unternehmensberaterin",
+    "Unternehmensberater",
+    "Business Consultant"
+   ],
+   "en": [
+    "business consultant",
+    "business process consultant"
+   ],
+   "es": [
+    "consultor empresarial/consultora empresarial",
+    "consultor empresarial",
+    "consultora empresarial"
+   ],
+   "fr": [
+    "consultant en gestion d’entreprise/consultante en gestion d’entreprise",
+    "consultant en gestion d’entreprise",
+    "consultante en gestion d’entreprise"
+   ],
+   "pt": [
+    "Consultor de gestão/Consultora de gestão",
+    "Consultora de negócios e gestão",
+    "Consultor de negócios e gestão",
+    "Consultor para negócios e gestão",
+    "Consultora para negócios e gestão",
+    "Consultor de gestão",
+    "Consultora de gestão"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/6a29d804-f775-446c-bec7-35fc4e28ac97"
+ },
+ "occupation:customer_support": {
+  "label_en": "call centre agent",
+  "labels": {
+   "de": [
+    "Mitarbeiter Callcenter/Mitarbeiterin Callcenter",
+    "Mitarbeiter Callcenter",
+    "Mitarbeiterin Callcenter"
+   ],
+   "en": [
+    "call centre agent",
+    "telemarketing agent",
+    "call centre operator",
+    "outbound call center agent",
+    "outbound telemarketer",
+    "telephone sales agent",
+    "inbound telemarketer",
+    "telephone sales generator",
+    "call centre service agent",
+    "inbound sales agent",
+    "telephone sales representative",
+    "telephone solicitor",
+    "call centre rep",
+    "call centre operative",
+    "telemarketing operator",
+    "telephone service attendant",
+    "inbound call center agent",
+    "call centre representative",
+    "call centre taker",
+    "outbound sales agent",
+    "telephone operator",
+    "call center representative",
+    "telemarketer",
+    "inbound call centre agent",
+    "outbound call centre agent"
+   ],
+   "es": [
+    "teleoperador/teleoperadora",
+    "teleoperador",
+    "teleoperadora"
+   ],
+   "fr": [
+    "agent de centre d’appels/agente de centre d’appels",
+    "téléopérateur",
+    "démarcheur téléphonique",
+    "agent de centre d'appels",
+    "agente de centre d'appels",
+    "démarcheuse téléphonique",
+    "téléopératrice"
+   ],
+   "pt": [
+    "Operador de centros de contacto/Operadora de centros de contacto",
+    "Operador de telemarketing",
+    "Operadora de telemarketing",
+    "Operadora de centros de contacto",
+    "Operador de centros de contacto",
+    "Operadora de call centre",
+    "Operador de call centre"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/0ededdc2-050a-4ec3-8e70-6295105fcd19"
+ },
+ "occupation:customer_support_lead": {
+  "label_en": "contact centre manager",
+  "labels": {
+   "de": [
+    "Leiter des Kundendienstes/Leiterin des Kundendienstes",
+    "Leiter des Kundendienstes",
+    "Leiter des Kundenservice",
+    "Leiterin des Kundendienstes"
+   ],
+   "en": [
+    "contact centre manager",
+    "customer service manager"
+   ],
+   "es": [
+    "director de servicio de atención al cliente/directora de servicio de atención al cliente",
+    "director de servicio de atención al cliente",
+    "directora de servicio de atención al cliente"
+   ],
+   "fr": [
+    "responsable service clientèle"
+   ],
+   "pt": [
+    "Gestor de serviço de clientes/Gestora de serviço de clientes",
+    "Gestora de serviço de clientes",
+    "Gestor de serviço de clientes"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/f5166c6b-3467-4fc4-9343-d12e870d9def"
+ },
+ "occupation:data_analyst": {
+  "label_en": "data analyst",
+  "labels": {
+   "de": [
+    "Datenanalytiker/Datenanalytikerin",
+    "Datenanalytikerin",
+    "Daten-Analytiker",
+    "Datenanalyst",
+    "Datenanalytiker",
+    "Daten-Analytikerin"
+   ],
+   "en": [
+    "data analyst",
+    "data warehousing analyst",
+    "data analysts",
+    "data warehouse analyst",
+    "data storage analyst"
+   ],
+   "es": [
+    "analista de datos",
+    "analizadora de datos",
+    "analista de depósitos de datos",
+    "analista de almacenamiento de datos",
+    "analistas de datos",
+    "analizador de datos"
+   ],
+   "fr": [
+    "analyste de données",
+    "analystes de données",
+    "analyste data",
+    "data analyst"
+   ],
+   "pt": [
+    "Analista de dados",
+    "Analista de informação"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2"
+ },
+ "occupation:data_scientist": {
+  "label_en": "data scientist",
+  "labels": {
+   "de": [
+    "Datenwissenschaftler/Datenwissenschaftlerin",
+    "Datenwissenschaftlerin",
+    "Datenwissenschaftler",
+    "Data Scientist"
+   ],
+   "en": [
+    "data scientist",
+    "data scientists",
+    "data engineer",
+    "research data scientist",
+    "data expert",
+    "data research scientist"
+   ],
+   "es": [
+    "científico de datos/científica de datos",
+    "especialista en datos",
+    "científica de datos",
+    "científico de datos",
+    "especialista en datos de investigación"
+   ],
+   "fr": [
+    "scientifique des données",
+    "scientifiques des données",
+    "expert en analyse des données",
+    "data scientist",
+    "experte en analyse des données",
+    "analyste scientifique des données"
+   ],
+   "pt": [
+    "Cientista de dados",
+    "Cientista de investigação de dados",
+    "Investigadora de dados",
+    "Investigador de dados"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30"
+ },
+ "occupation:digital_marketing": {
+  "label_en": "online marketer",
+  "labels": {
+   "de": [
+    "Online-Marketingspezialist/Online-Marketingspezialistin",
+    "Online-VermarkterIn",
+    "Online-Marketingspezialist",
+    "Online-Marketingspezialistin"
+   ],
+   "en": [
+    "online marketer",
+    "e-commerce marketer",
+    "assistant online marketer",
+    "online marketing specialist",
+    "trainee online marketer",
+    "social media marketing coordinator",
+    "digital marketer",
+    "social media marketing specialist",
+    "internet marketing specialist",
+    "internet marketer",
+    "senior online marketer",
+    "graduate online marketer",
+    "online sales channel marketer",
+    "e-commerce marketing specialist"
+   ],
+   "es": [
+    "especialista en marketing en línea",
+    "comercial de marketing on line",
+    "responsable de marketing en línea",
+    "especialista en marketing on line",
+    "especialista en ventas en línea"
+   ],
+   "fr": [
+    "agent de commercialisation en ligne"
+   ],
+   "pt": [
+    "Especialista em marketing digital",
+    "Especialista em marketing digital e e-business"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/356227b9-2263-4dbd-81e9-7dfc6d3f3af7"
+ },
+ "occupation:driver": {
+  "label_en": "delivery driver",
+  "labels": {
+   "de": [
+    "Lieferfahrer/Lieferfahrerin",
+    "Hauszustellerin",
+    "Lieferfahrerin",
+    "Pizzazusteller",
+    "Auslieferungsfahrerin",
+    "Lieferfahrer",
+    "Botenfahrer",
+    "Kurierfahrer",
+    "Hauszusteller",
+    "Speisenausfahrer",
+    "Pizzazustellerin",
+    "Speisenausfahrerin",
+    "Botenfahrerin",
+    "Auslieferungsfahrer",
+    "Kurierfahrerin"
+   ],
+   "en": [
+    "delivery driver",
+    "delivery van driver",
+    "chinese food delivery person",
+    "delivery car driver",
+    "groceries delivery person",
+    "telephone directory delivery driver",
+    "pizza delivery person",
+    "dry cleaning driver",
+    "deliveryman",
+    "fast food delivery driver",
+    "mediterranean food delivery person",
+    "deliverywoman",
+    "delivery person",
+    "food delivery person"
+   ],
+   "es": [
+    "conductor de vehículo de reparto/conductora de vehículo de reparto",
+    "conductora de vehículo de reparto",
+    "conductor de automóvil de reparto",
+    "conductor de vehículo de reparto",
+    "conductor repartidor",
+    "conductora repartidora",
+    "conductora de automóvil de reparto"
+   ],
+   "fr": [
+    "chauffeur-livreur/chauffeuse-livreuse",
+    "conducteur-livreur de marchandises",
+    "conductrice-livreuse",
+    "livreuse de marchandises à domicile",
+    "conducteur-livreur/conductrice-livreuse",
+    "livreur de marchandises à domicile/livreuse de marchandises à domicile",
+    "conductrice-livreuse de marchandises",
+    "conductrice livreuse poids lourds",
+    "conducteur-livreur",
+    "chauffeur-livreur",
+    "livreur de marchandises à domicile",
+    "livreur en alimentation/livreuse en alimentation",
+    "conducteur livreur poids lourds",
+    "livreur en alimentation",
+    "conducteur-livreur de marchandises/conductrice-livreuse de marchandises",
+    "chauffeuse-livreuse",
+    "livreuse en alimentation",
+    "conducteur livreur poids lourds/conductrice livreuse poids lourds"
+   ],
+   "pt": [
+    "Motorista de entregas"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/0c408028-c48f-4df8-ba5d-c3d3be15f5a2"
+ },
+ "occupation:embedded_engineer": {
+  "label_en": "embedded systems software developer",
+  "labels": {
+   "de": [
+    "Softwareentwickler für Embedded Systems/Softwareentwicklerin für Embedded Systems",
+    "Softwareentwicklerin für eingebettete Systeme",
+    "Softwareentwickler für eingebettete Systeme",
+    "Softwareentwickler für Embedded Systems",
+    "Softwareentwicklerin für Embedded Systems"
+   ],
+   "en": [
+    "embedded systems software developer",
+    "embedded systems designer",
+    "embedded systems software developers",
+    "embedded software developerl embedded systems engineer",
+    "embedded system software programmer",
+    "embedded system software developer",
+    "embedded software programmer"
+   ],
+   "es": [
+    "desarrollador de software para sistemas empotrados/desarrolladora de software para sistemas empotrados",
+    "desarrolladora de sistemas empotrados",
+    "desarrollador de software para sistemas empotrados",
+    "ingeniera de software para sistemas empotrados",
+    "desarrolladores de software para sistemas empotrados",
+    "desarrolladora de software para sistemas empotrados",
+    "desarrollador de sistemas empotrados",
+    "ingeniero de software para sistemas empotrados"
+   ],
+   "fr": [
+    "développeur de logiciels pour systèmes informatiques intégrés/développeuse de logiciels pour systèmes informatiques intégrés",
+    "conceptrice de logiciels systèmes emboîtés",
+    "concepteur de logiciels pour systèmes imbriqués",
+    "concepteur de logiciels pour systèmes informatiques intégrés à l'équipement",
+    "conceptrice de logiciels pour systèmes imbriqués",
+    "concepteur de logiciels systèmes emboîtés",
+    "développeuse de logiciels pour systèmes informatiques intégrés",
+    "développeur de logiciels pour systèmes informatiques intégrés",
+    "conceptrice de logiciels pour systèmes informatiques intégrés à l'équipement",
+    "concepteur de logiciels pour systèmes incorporés",
+    "conceptrice de logiciels pour systèmes incorporé"
+   ],
+   "pt": [
+    "Programador de software de sistemas incorporados/Programadora de software de sistemas incorporados",
+    "Programador de software de sistemas incorporados",
+    "Programadora de software de sistemas incorporados",
+    "Criador de software de sistemas incorporados",
+    "Criadora de software de sistemas incorporados"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/57af9090-55b4-4911-b2d0-86db01c00b02"
+ },
+ "occupation:engineer_other": {
+  "label_en": "mechanical engineer",
+  "labels": {
+   "de": [
+    "Maschinenbauingenieur/Maschinenbauingenieurin",
+    "Maschinenbauingenieur",
+    "Maschinenbauingenieurin"
+   ],
+   "en": [
+    "mechanical engineer",
+    "mechanics engineer",
+    "mechanical engineering adviser",
+    "mechanical engineering consultant",
+    "mechanical technology engineering adviser",
+    "mechanical technology engineer",
+    "mechanical technology engineering expert",
+    "mechanical technology engineering specialist",
+    "mechanical engineering specialist",
+    "mechanical engineering expert",
+    "machinery engineer",
+    "mechanical technology engineering consultant"
+   ],
+   "es": [
+    "ingeniero mecánico/ingeniera mecánica",
+    "ingeniera mecánica",
+    "ingeniero mecánico"
+   ],
+   "fr": [
+    "ingénieur mécanicien/ingénieure mécanicienne",
+    "ingénieur en mécanique/ingénieure en mécanique",
+    "ingénieur en mécanique",
+    "ingénieure en mécanique",
+    "ingénieur mécanicien",
+    "ingénieure mécanicienne"
+   ],
+   "pt": [
+    "Engenheiro mecânico/Engenheira mecânica",
+    "Engenheiro mecânico",
+    "Engenheira mecânica"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644"
+ },
+ "occupation:finance_manager": {
+  "label_en": "financial manager",
+  "labels": {
+   "de": [
+    "Finanzmanager/Finanzmanagerin",
+    "Finanzmanager",
+    "Finanzverwalterin",
+    "Finanzverwalter",
+    "Finanzmanagerin",
+    "Finanzdirektorin",
+    "Finanzdirektor"
+   ],
+   "en": [
+    "financial manager",
+    "financial administrator",
+    "finance chief",
+    "corporate finance manager",
+    "financial controller",
+    "CFO",
+    "finance manager",
+    "financial director"
+   ],
+   "es": [
+    "director financiero/directora financiera",
+    "director financiero",
+    "directora financiera"
+   ],
+   "fr": [
+    "directeur financier/directrice financière",
+    "directrice financière",
+    "directeur administratif et financier",
+    "directeur financier",
+    "directrice administrative et financière",
+    "directeur des affaires financières",
+    "directrice des affaires financières"
+   ],
+   "pt": [
+    "Diretor financeiro/Diretora financeira",
+    "Diretor financeiro",
+    "Gerente financeira",
+    "Diretora financeira",
+    "Gerente financeiro"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/30f3ea93-882a-4525-841c-1d5b4b64076f"
+ },
+ "occupation:financial_analyst": {
+  "label_en": "financial analyst",
+  "labels": {
+   "de": [
+    "Finanzanalyst/Finanzanalystin",
+    "Finanzanalystin",
+    "Finanzanalyst",
+    "FinanzanalystIn"
+   ],
+   "en": [
+    "financial analyst",
+    "financial markets report writer",
+    "structured finance analyst",
+    "financial markets analyst",
+    "company analyst",
+    "financial markets forecaster",
+    "stock market analyst",
+    "economic analyst",
+    "financial markets researcher",
+    "financial markets specialist",
+    "treasury analyst",
+    "banking analyst",
+    "capital markets analyst",
+    "credit analyst",
+    "financial researcher",
+    "m&a analyst"
+   ],
+   "es": [
+    "analista financiero/analista financiera",
+    "analista financiero",
+    "analista financiera"
+   ],
+   "fr": [
+    "analyste financier/analyste financière",
+    "analyste financière",
+    "analyste financier"
+   ],
+   "pt": [
+    "Analista financeiro/Analista financeira",
+    "Analista financeira",
+    "Analista de mercados financeiros",
+    "Analista financeiro"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/8d586ee9-0ab1-4155-a3b0-2ca786c8e48c"
+ },
+ "occupation:frontend_developer": {
+  "label_en": "web developer",
+  "labels": {
+   "de": [
+    "Web-Designer/Web-Designerin",
+    "Website-Programmiererin",
+    "Webdesignerin",
+    "Web-Developer",
+    "Web-Designerin",
+    "Websitegestalter",
+    "Webdesigner",
+    "Websitegestalterin",
+    "Web-Designer",
+    "Website-Programmierer"
+   ],
+   "en": [
+    "web developer",
+    "web programmer",
+    "web application developer",
+    "web engineer",
+    "web developers",
+    "web specialist"
+   ],
+   "es": [
+    "desarrollador web/desarrolladora web",
+    "desarrollador web",
+    "programador web",
+    "desarrolladora web",
+    "desarrolladores web",
+    "desarrollador de aplicaciones web",
+    "programadora web",
+    "desarrolladora de aplicaciones web"
+   ],
+   "fr": [
+    "développeur web/développeuse web",
+    "conceptrice web",
+    "créatrice de contenus web",
+    "développeur web",
+    "développeuse web",
+    "développeuse Internet",
+    "créateur de contenus web",
+    "développeur Internet",
+    "concepteur web"
+   ],
+   "pt": [
+    "Programador web/Programadora web",
+    "Programador web",
+    "Programador de aplicações web",
+    "Programadora web",
+    "Programadora de aplicações web"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d"
+ },
+ "occupation:game_developer": {
+  "label_en": "digital games developer",
+  "labels": {
+   "de": [
+    "Game-Programmierer/Game-Programmiererin",
+    "Game Designer",
+    "Spieleprogrammierer",
+    "Game-Programmierer",
+    "Game-Programmiererin",
+    "Spieleprogrammierin",
+    "Game Designerin"
+   ],
+   "en": [
+    "digital games developer",
+    "digital game developer",
+    "computer games developer",
+    "virtual games developer",
+    "video games developer",
+    "games programmer",
+    "digital games developers"
+   ],
+   "es": [
+    "desarrollador de videojuegos/desarrolladora de videojuegos",
+    "desarrollador de juegos digitales",
+    "desarrollador de juegos de ordenador",
+    "desarrolladora de juegos virtuales",
+    "desarrolador de juegos virtuales",
+    "desarrollador de juegos",
+    "desarrolladora de juegos",
+    "desarrollador de videojuegos",
+    "desarrolladora de videojuegos",
+    "desarrolladora de juegos de ordenador",
+    "programadora de juegos",
+    "desarrolladora de juegos digitales",
+    "programador de juegos"
+   ],
+   "fr": [
+    "développeur de jeux numériques/développeuse de jeux numériques",
+    "développeur de jeux numériques",
+    "développeuse de jeux en ligne",
+    "conceptrice de jeux vidéos",
+    "développeur de jeux vidéo",
+    "développeur de jeux virtuels",
+    "développeur de jeux en ligne",
+    "conceptrice de jeux numériques",
+    "développeuse de jeux numériques",
+    "développeuse de jeux sur Internet",
+    "développeuse de jeux vidéo",
+    "concepteur de jeux vidéos",
+    "concepteur de jeux numériques",
+    "développeur de jeux sur Internet",
+    "développeuse de jeux virtuels"
+   ],
+   "pt": [
+    "Programador de jogos digitais/Programadora de jogos digitais",
+    "Programadora de videojogos",
+    "Criadora de jogos digitais",
+    "Programadora de jogos digitais",
+    "Criador de jogos digitais",
+    "Programador de jogos digitais",
+    "Programadora de jogos virtuais",
+    "Programador de videojogos",
+    "Programador de jogos virtuais"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/9ebaf3f0-0be0-47b7-b2b1-b3b04130fa81"
+ },
+ "occupation:graphic_designer": {
+  "label_en": "graphic designer",
+  "labels": {
+   "de": [
+    "Grafikdesigner/Grafikdesignerin",
+    "Grafikdesignerin",
+    "Grafikdesigner"
+   ],
+   "en": [
+    "graphic designer",
+    "commercial graphic designer",
+    "graphic design specialist",
+    "commercial designer",
+    "graphic design expert",
+    "graphic artist",
+    "advertising artist",
+    "graphics designer"
+   ],
+   "es": [
+    "diseñador gráfico/diseñadora gráfica",
+    "diseñador gráfico",
+    "diseñadora gráfica"
+   ],
+   "fr": [
+    "graphiste",
+    "graphiste concepteur/graphiste conceptrice",
+    "designeuse graphiste",
+    "graphiste conceptrice",
+    "graphiste illustrateur",
+    "graphiste concepteur",
+    "graphiste illustrateur/graphiste illustratrice",
+    "designer graphiste",
+    "designer graphiste/designeuse graphiste",
+    "graphiste illustratice"
+   ],
+   "pt": [
+    "Designer gráfico/Designer gráfica",
+    "Designer gráfica",
+    "Designer gráfico",
+    "Designer comercial"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/69bcbb0a-8d80-4ecd-b0a4-9adea2a40de2"
+ },
+ "occupation:hospitality": {
+  "label_en": "cook",
+  "labels": {
+   "de": [
+    "Koch/Köchin",
+    "Köchin",
+    "Küchenchefin",
+    "Küchenchef",
+    "Koch"
+   ],
+   "en": [
+    "cook",
+    "food keeper",
+    "roast cook",
+    "kitchen chef",
+    "culinary operative",
+    "fish cook",
+    "under chief of the kitchen",
+    "entrée preparer",
+    "communard",
+    "deputy kitchen chef",
+    "junior cook",
+    "senior chef",
+    "chief of the group",
+    "fry cook",
+    "vegetable cook",
+    "pantry supervisor",
+    "grill cook",
+    "soup cook",
+    "food cook",
+    "second kitchen chef",
+    "chief of the kitchen",
+    "apprentice",
+    "saucemaker",
+    "sauté cook"
+   ],
+   "es": [
+    "cocinero/cocinera",
+    "encargado de cocina",
+    "trabajadora en cocinas",
+    "encargada de cocina",
+    "empleada en cocinas",
+    "empleado en cocinas",
+    "trabajador en cocinas",
+    "responsable de cocina"
+   ],
+   "fr": [
+    "cuisinier/cuisinière",
+    "cuisinière",
+    "cuisinier",
+    "chef de partie"
+   ],
+   "pt": [
+    "Chefe de cozinha",
+    "Técnica de restauração",
+    "Técnico de cozinha",
+    "Técnica de cozinha",
+    "Cozinheiro",
+    "Cozinheira",
+    "Técnico de restauração"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/90f75f67-495d-49fa-ab57-2f320e251d7e"
+ },
+ "occupation:hr_generalist": {
+  "label_en": "human resources manager",
+  "labels": {
+   "de": [
+    "Führungskraft im Personalwesen",
+    "Manager für Humanressourcen",
+    "Personalmanagerin",
+    "Führungskraft in der Personalrekrutierung",
+    "Personalmanager",
+    "Managerin für Humanressourcen"
+   ],
+   "en": [
+    "human resources manager",
+    "human resources specialist",
+    "career advice office manager",
+    "employee benefits manager",
+    "staffing manager",
+    "recruitment manager",
+    "benefits manager",
+    "industrial relations manager",
+    "personnel manager",
+    "HRM manager",
+    "relocation manager",
+    "outplacement office manager",
+    "personnel director",
+    "human resources director"
+   ],
+   "es": [
+    "director de recursos humanos/directora de recursos humanos",
+    "directora de recursos humanos",
+    "director de recursos humanos"
+   ],
+   "fr": [
+    "directeur des ressources humaines/directrice des ressources humaines",
+    "directrice des ressources humaines",
+    "directeur des ressources humaines",
+    "DRH",
+    "responsable des ressources humaines"
+   ],
+   "pt": [
+    "Diretor de recursos humanos/Diretora de recursos humanos",
+    "Diretor de pessoal",
+    "Chefe de pessoal",
+    "Diretor de recursos humanos",
+    "Diretora de pessoal",
+    "Diretora de recursos humanos"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/f605bcd2-90b6-45a0-a558-d05016d68a77"
+ },
+ "occupation:instructional_designer": {
+  "label_en": "instructional designer",
+  "labels": {
+   "de": [
+    "Instruktionsdesigner/Instruktionsdesignerin",
+    "Instruktionsdesignerin",
+    "Instructional Designerin",
+    "Instruktionsdesigner",
+    "Instructional Designer",
+    "Entwicklerin von digitalen Lernmaterialien",
+    "Entwickler von digitalen Lernmaterialien"
+   ],
+   "en": [
+    "instructional designer",
+    "training designer",
+    "designer of training courses",
+    "instructional course design practitioner",
+    "training course designer",
+    "instructional course designer",
+    "instructional design specialist",
+    "instructional designers",
+    "designer of corporate training",
+    "instructional developer",
+    "instructional engineer",
+    "instructional design professional",
+    "instructional systems designer",
+    "learning process designer",
+    "corporate training designer",
+    "designer of instructional courses",
+    "practitioner of instructional course design"
+   ],
+   "es": [
+    "diseñador de contenidos didácticos/diseñadora de contenidos didácticos",
+    "diseñadora instruccional",
+    "diseñadora instructiva",
+    "diseñador instruccional",
+    "diseñador instructivo",
+    "diseñador de programas de enseñanza",
+    "diseñador de materiales educativos",
+    "diseñadora de materiales educativos",
+    "diseñador de contenidos de la enseñanza",
+    "diseñadora de contenidos de la enseñanza",
+    "diseñadora de programas de enseñanza"
+   ],
+   "fr": [
+    "concepteur pédagogique/conceptrice pédagogique",
+    "conceptrice de formation",
+    "conceptrice de programmes d'études",
+    "concepteur de formation",
+    "concepteur de matériel pédagogique",
+    "conceptrice pédagogique",
+    "conceptrice de matériel pédagogique",
+    "concepteur pédagogique",
+    "concepteur de programmes d'études"
+   ],
+   "pt": [
+    "Designer instrucional",
+    "Engenheira pedagógica",
+    "Engenheiro pedagógico"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/a9c30651-ccbc-4a80-900c-7880615cdf6e"
+ },
+ "occupation:interior_architect": {
+  "label_en": "architect",
+  "labels": {
+   "de": [
+    "Architekt/Architektin",
+    "Architekt",
+    "Architektin"
+   ],
+   "en": [
+    "architect",
+    "architectural designer",
+    "architects",
+    "residential architect",
+    "architectural planner",
+    "commercial architect",
+    "building designer",
+    "urban architect"
+   ],
+   "es": [
+    "arquitecto/arquitecta",
+    "arquitecta",
+    "arquitecto"
+   ],
+   "fr": [
+    "architecte"
+   ],
+   "pt": [
+    "Arquiteto/Arquiteta",
+    "Arquiteta de edifícios",
+    "Arquiteto de edifícios",
+    "Arquiteta",
+    "Arquiteto"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b"
+ },
+ "occupation:it_manager": {
+  "label_en": "ICT operations manager",
+  "labels": {
+   "de": [
+    "IT-Prozessmanager/IT-Prozessmanagerin",
+    "ICT Operations Manager",
+    "IT-Prozessmanager",
+    "IT-Prozessmanagerin"
+   ],
+   "en": [
+    "ICT operations manager",
+    "ICT data processing manager",
+    "data processing manager",
+    "ICT operations managers",
+    "IT data processing manager",
+    "IT process manager",
+    "IT operations manager",
+    "systems and networks manager",
+    "ICT acquisitions manager"
+   ],
+   "es": [
+    "gestor de operaciones de TIC/gestora de operaciones de TIC",
+    "administrador e operaciones de TI",
+    "responsable de operaciones de TIC",
+    "gestor de operaciones de TIC",
+    "gestor e operaciones de TICs",
+    "administradora de operaciones de TIC",
+    "gestor de operaciones de TI",
+    "gestora de operaciones de TICs",
+    "gestora de operaciones de TIC",
+    "gestora de operaciones de TI"
+   ],
+   "fr": [
+    "responsable des activités informatiques",
+    "directrice des activités de TIC",
+    "responsable de l'activité en TIC",
+    "responsable des opérations informatiques",
+    "directrice de l'exploitation des technologies de l'information et de la communication",
+    "directeur de l'exploitation des technologies de l'information et de la communication",
+    "directeur des activités de TIC",
+    "responsable de l'activité en technologies de l'information et de la communication"
+   ],
+   "pt": [
+    "Gestor de operações informáticas/Gestora de operações informáticas",
+    "Gestora de operações informáticas",
+    "Gestor de sistemas e redes",
+    "Gestora de sistemas e redes",
+    "Gestora de processamento de dados",
+    "Gestor de processos informáticos",
+    "Gestor de processamento de dados",
+    "Gestora de processos informáticos",
+    "Gestor de redes e sistemas",
+    "Gestora de redes e sistemas",
+    "Gestor de operações informáticas"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/f0ca39a8-1e30-487c-95f9-ef2d5e734adc"
+ },
+ "occupation:it_support": {
+  "label_en": "ICT help desk agent",
+  "labels": {
+   "de": [
+    "IT-Helpdesk-Manager/IT-Helpdesk-Managerin",
+    "IKT-Helpdesk-Mitarbeiterin",
+    "IT-Helpdesk-Manager",
+    "Helpdesk-Mitarbeiter für IT",
+    "IT-Helpdesk-Managerin",
+    "Helpdesk-Mitarbeiterin für IT",
+    "IKT-Helpdesk-Mitarbeiter"
+   ],
+   "en": [
+    "ICT help desk agent",
+    "IT help desk advisor",
+    "ICT service desk agent",
+    "ICT help desk advisor",
+    "IT help desk agent",
+    "ICT help desk agents",
+    "ICT helpdesk agents",
+    "ICT helpdesk agent"
+   ],
+   "es": [
+    "agente del servicio de asistencia de TIC",
+    "agente de asistencia informática",
+    "agente del servicio de asistencia de TICs",
+    "agente del servicio de asistencia de TI",
+    "agentes del servicio de asistencia de TIC",
+    "agente de apoyo técnico"
+   ],
+   "fr": [
+    "agent de service d’assistance informatique/agente de service d’assistance informatique",
+    "agente du service d'assistance en TIC",
+    "agente du service d'aide aux utilisateurs",
+    "agent help desk informatique",
+    "agent du service d'aide aux utilisateurs",
+    "agente help desk informatique",
+    "agent du service d'assistance en TIC",
+    "agent du service d'assistance en technologies de l'information et de la communication",
+    "agente de service d'assistance informatique",
+    "agent de service d'assistance informatique",
+    "agente du service d'assistance en technologies de l'information et de la communication"
+   ],
+   "pt": [
+    "Operador do serviço de assistência informática/Operadora do serviço de assistência informática",
+    "Operador de assistência técnica informática",
+    "Operador do serviço de apoio informático",
+    "Operadora do serviço de apoio informático",
+    "Operadora do serviço de suporte informático",
+    "Operadora de assistência técnica informática",
+    "Operadora do serviço de assistência informática",
+    "Operador do serviço de assistência informática",
+    "Operador do serviço de suporte informático"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/aaeec9a7-dc57-4485-890c-86b3eef735f9"
+ },
+ "occupation:lawyer": {
+  "label_en": "lawyer",
+  "labels": {
+   "de": [
+    "Rechtsanwalt/Rechtsanwältin",
+    "Fachanwalt Verkehrsrecht",
+    "Amtsanwalt",
+    "Fachanwältin Medizinrecht",
+    "Fachanwalt Handels- und Gesellschaftsrecht",
+    "Fachanwalt Sozialrecht",
+    "Fachanwalt Steuerrecht",
+    "Fachanwältin Urheber- und Medienrecht",
+    "Patentassessorin",
+    "Fachanwalt Vergaberecht",
+    "Fachanwältin Internationales Wirtschaftsrecht",
+    "Fachanwalt Agrarrecht",
+    "Fachanwältin Steuerrecht",
+    "Fachanwalt",
+    "Fachanwältin Sozialrecht",
+    "Fachanwältin",
+    "Fachanwalt Gewerblicher Rechtsschutz",
+    "Fachanwalt Versicherungsrecht",
+    "Rechtsanwalt",
+    "Patentanwältin",
+    "Amtsanwältin",
+    "Staatsanwalt",
+    "Fachanwalt Miet-/Wohnungseigentumsrecht",
+    "Fachanwalt Verwaltungsrecht",
+    "Syndikusanwalt",
+    "Fachanwältin Familienrecht",
+    "Fachanwältin Bank- und Kapitalmarktrecht",
+    "Fachanwalt Internationales Wirtschaftsrecht",
+    "Fachanwältin Arbeitsrecht",
+    "Fachanwalt Informationstechnologierecht",
+    "Syndikusanwältin",
+    "Jurist",
+    "Fachanwalt Bank- und Kapitalmarktrecht",
+    "Rechtsanwältin",
+    "Fachanwalt Strafrecht",
+    "Fachanwältin Handels- und Gesellschaftsrecht",
+    "Fachanwalt Arbeitsrecht",
+    "Advokatin",
+    "Fachanwalt Erbrecht",
+    "Fachanwalt Bau- und Architektenrecht",
+    "Fachanwältin Verkehrsrecht",
+    "Fachanwältin Informationstechnologierecht",
+    "Fachanwalt Medizinrecht",
+    "Fachanwalt Urheber- und Medienrecht",
+    "Fachanwältin Miet-/Wohnungseigentumsrecht",
+    "Fachanwältin Bau- und Architektenrecht",
+    "Fachanwältin Transport- und Speditionsrecht",
+    "Patentassessor",
+    "Fachanwältin Agrarrecht",
+    "Fachanwältin Vergaberecht",
+    "Staatsanwältin",
+    "Patentanwalt",
+    "Fachanwältin Erbrecht",
+    "Fachanwältin Versicherungsrecht",
+    "Fachanwalt Familienrecht",
+    "Fachanwältin Strafrecht",
+    "Advokat",
+    "Fachanwalt Transport- und Speditionsrecht",
+    "Fachanwältin Gewerblicher Rechtsschutz",
+    "Fachanwältin Verwaltungsrecht",
+    "Juristin"
+   ],
+   "en": [
+    "lawyer",
+    "administrative law lawyer",
+    "insurance lawyers",
+    "traffic law lawyer",
+    "barrister",
+    "labour lawyer",
+    "advocate",
+    "social law lawyer",
+    "counsellor",
+    "building  lawyer",
+    "employment lawyer",
+    "agricultural lawyer",
+    "building and construction dispute lawyer",
+    "family law lawyer",
+    "inheritance law lawyer",
+    "property law lawyer",
+    "procurement law lawyer",
+    "prosecutor assistant",
+    "information technology lawyer",
+    "fiscal lawyer",
+    "patent law lawyer",
+    "copyright and media  lawyer",
+    "commercial and company lawyer",
+    "intellectual property lawyer",
+    "industrial property lawyer",
+    "attorney",
+    "medical  lawyer",
+    "bank and capital market lawyer",
+    "financial lawyer",
+    "property law attorney",
+    "international business law lawyer",
+    "personal law lawyer"
+   ],
+   "es": [
+    "abogado/abogada",
+    "abogado",
+    "abogada"
+   ],
+   "fr": [
+    "avocat/avocate",
+    "avocat pénaliste",
+    "avocate pénaliste",
+    "avocat",
+    "avocate  en droit de l'informatique",
+    "avocate",
+    "avocat en droit de la propriété industrielle/avocate en droit de la propriété industrielle",
+    "avocat  en droit de l'informatique/avocate  en droit de l'informatique",
+    "avocat fiscaliste/avocate fiscaliste",
+    "avocat du droit des personnes",
+    "avocat pénaliste/avocate pénaliste",
+    "avocat en droit de la propriété industrielle",
+    "avocat fiscaliste",
+    "avocate en droit de la propriété industrielle",
+    "avocate du droit des personnes",
+    "avocat  en droit de l'informatique",
+    "avocat du droit des personnes/avocate du droit des personnes",
+    "avocate fiscaliste"
+   ],
+   "pt": [
+    "Advogado/Advogada",
+    "Advogada",
+    "Advogado",
+    "Solicitador",
+    "Solicitadora"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/974d4eab-fbee-4c52-b16e-73bdd8c25b53"
+ },
+ "occupation:marketing_manager": {
+  "label_en": "marketing manager",
+  "labels": {
+   "de": [
+    "Führungskraft für Marketing",
+    "Marketingmanagerin",
+    "Marketingmanager"
+   ],
+   "en": [
+    "marketing manager",
+    "advertising sales manager",
+    "promotions manager",
+    "marketing executive",
+    "telemarketing manager",
+    "product marketing manager",
+    "market manager",
+    "sales and marketing manager",
+    "marketing and promotions manager",
+    "market development manager",
+    "marketing director"
+   ],
+   "es": [
+    "responsable de marketing",
+    "responsable de mercadotecnia"
+   ],
+   "fr": [
+    "responsable du marketing",
+    "responsable marketing"
+   ],
+   "pt": [
+    "Gestor de marketing/Gestora de marketing",
+    "Diretor de marketing de produtos",
+    "Gestora de operações de marketing",
+    "Gestor de marketing",
+    "Gestora de marketing",
+    "Diretor de telemarketing",
+    "Diretora de vendas e marketing",
+    "Gestor de operações de marketing",
+    "Diretora de marketing de produtos",
+    "Diretora de telemarketing",
+    "Diretor de vendas e marketing"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/6fcf4638-e7c7-4978-9302-9a7b63a3d57c"
+ },
+ "occupation:mobile_developer": {
+  "label_en": "mobile application developer",
+  "labels": {
+   "de": [
+    "App-Entwickler/App-Entwicklerin",
+    "App-Entwickler",
+    "App-Entwicklerin",
+    "Entwicklerin für mobile Anwendungen",
+    "App-Developer",
+    "Entwickler für mobile Anwendungen"
+   ],
+   "en": [
+    "mobile application developer",
+    "app developer",
+    "mobile app specialist",
+    "mobile app developer",
+    "mobile application developers",
+    "app programmer",
+    "app coder"
+   ],
+   "es": [
+    "desarrollador de aplicaciones móviles/desarrolladora de aplicaciones móviles",
+    "desarrolladora de aplicaciones móviles",
+    "codificadora de aplicaciones",
+    "desarrolladores de aplicaciones móviles",
+    "desarrollador de apps",
+    "programador de aplicaciones",
+    "desarrolladora de apps",
+    "desarrolladora de aplicaciones",
+    "desarrollador de aplicaciones",
+    "codificador de aplicaciones",
+    "programadora de aplicaciones",
+    "desarrollador de aplicaciones móviles"
+   ],
+   "fr": [
+    "développeur d’applications mobiles/développeuse d’applications mobiles",
+    "développeur d'applications pour dispositifs mobiles",
+    "développeuse d'applications pour mobile",
+    "développeur d'applications mobiles",
+    "conceptrice d'applications mobiles",
+    "développeur mobile",
+    "concepteur d'applications mobiles",
+    "développeuse d'applications pour portables",
+    "développeuse d'applications pour dispositifs mobiles",
+    "développeuse d'applications mobiles",
+    "développeur d'applications pour portables",
+    "développeur d'applications pour mobile",
+    "développeuse mobile"
+   ],
+   "pt": [
+    "Programador de aplicações móveis/Programadora de aplicações móveis",
+    "Programadora de aplicações",
+    "Codificadora de aplicações",
+    "Programador de aplicações móveis",
+    "Programadora de aplicações móveis",
+    "Codificador de aplicações",
+    "Programador de aplicações"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/2ed56c3f-61d6-4f7e-9ef8-8849eb102e4c"
+ },
+ "occupation:nurse": {
+  "label_en": "nurse responsible for general care",
+  "labels": {
+   "de": [
+    "Krankenpfleger Allgemeine Krankenpflege/Krankenschwester Allgemeine Krankenpflege",
+    "Krankenschwester Allgemeine Krankenpflege",
+    "Krankenpfleger Allgemeine Krankenpflege"
+   ],
+   "en": [
+    "nurse responsible for general care",
+    "district nurse",
+    "healthcare nurse",
+    "learning disability nurse",
+    "community staff nurse",
+    "adult nurse",
+    "children's nurse",
+    "children's community nurse",
+    "practice nurse",
+    "ward sister",
+    "mental health nurse",
+    "ward nurse",
+    "healthcarer"
+   ],
+   "es": [
+    "enfermero responsable de cuidados generales/enfermera responsable de cuidados generales",
+    "enfermera responsable de cuidados generales",
+    "enfermero responsable de cuidados generales"
+   ],
+   "fr": [
+    "infirmier de soins généraux/infirmière de soins généraux",
+    "infirmier en soins généraux",
+    "infirmier en soins généraux/infirmière en soins généraux",
+    "infirmière de soins généraux",
+    "infirmier de soins généraux",
+    "infirmière en soins généraux"
+   ],
+   "pt": [
+    "Enfermeiro de cuidados gerais/Enfermeira de cuidados gerais",
+    "Enfermeiro de cuidados gerais",
+    "Enfermeiro generalista",
+    "Enfermeira generalista",
+    "Enfermeira de cuidados gerais"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50"
+ },
+ "occupation:nursing_assistant": {
+  "label_en": "healthcare assistant",
+  "labels": {
+   "de": [
+    "Pflegehelfer/Pflegehelferin",
+    "Pflegehelferin",
+    "Pflegehelfer"
+   ],
+   "en": [
+    "healthcare assistant",
+    "maternity care assistant",
+    "health care assistant",
+    "primary healthcare assistant",
+    "resident care assistant",
+    "elderly care assistant",
+    "resident healthcare assistant",
+    "patient care assistant",
+    "assistant healthcarer"
+   ],
+   "es": [
+    "técnico de atención sociosanitaria/técnica de atención sociosanitaria",
+    "técnica de atención a personas en situacìón de dependencia",
+    "técnica de atención sociosanitaria",
+    "auxiliar de enfermería",
+    "técnico de atención a personas en situacìón de dependencia",
+    "técnico de atención sociosanitaria",
+    "asistente de cuidados de salud"
+   ],
+   "fr": [
+    "aide-soignant en institution/aide-soignante en institution",
+    "sage-femme",
+    "aide-soignante en institution",
+    "aide-soignant en institution"
+   ],
+   "pt": [
+    "Assistente de cuidados de saúde",
+    "Auxiliar de ação médica"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082"
+ },
+ "occupation:operations_manager": {
+  "label_en": "operations manager",
+  "labels": {
+   "de": [
+    "Betriebsleiter/Betriebsleiterin",
+    "Betriebsmanager",
+    "Betriebsmanagerin",
+    "Betriebsleiterin",
+    "Betriebsleiter"
+   ],
+   "en": [
+    "operations manager",
+    "division operations manager",
+    "operations administrator",
+    "operations supervisor",
+    "operations general manager",
+    "operations director",
+    "business operations manager"
+   ],
+   "es": [
+    "director de operaciones/directora de operaciones",
+    "director de operaciones de producción",
+    "directora de operaciones en fábrica",
+    "director de operaciones en fábrica",
+    "directora de operaciones de producción"
+   ],
+   "fr": [
+    "directeur des opérations/directrice des opérations",
+    "directeur des opérations",
+    "directeur de l'exploitation",
+    "responsable des opérations",
+    "directrice de l'exploitation",
+    "directrice des opérations"
+   ],
+   "pt": [
+    "Gestor de operações/Gestora de operações",
+    "Gestor de exploração",
+    "Gestor de operações",
+    "Diretor operacional",
+    "Gestora de operações",
+    "Diretor de operações",
+    "Diretora operacional",
+    "Diretora de operações",
+    "Gestora de exploração"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/c6bd511a-d966-4df9-a48e-4f800354f268"
+ },
+ "occupation:physician": {
+  "label_en": "general practitioner",
+  "labels": {
+   "de": [
+    "Arzt für Allgemeinmedizin/Ärztin für Allgemeinmedizin",
+    "Ärztin für Allgemeinmedizin",
+    "Arzt für Allgemeinmedizin"
+   ],
+   "en": [
+    "general practitioner"
+   ],
+   "es": [
+    "médico generalista/médica generalista",
+    "médica generalista",
+    "médico generalista"
+   ],
+   "fr": [
+    "médecin généraliste"
+   ],
+   "pt": [
+    "Médico generalista/Médica generalista",
+    "Médico generalista",
+    "Médica generalista"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/71f09c8b-a172-408c-b9e7-32e580e39ff6"
+ },
+ "occupation:product_manager": {
+  "label_en": "product manager",
+  "labels": {
+   "de": [
+    "Produktleiter/Produktleiterin",
+    "Produktverantwortliche",
+    "Produktleiter",
+    "Produktmangerin",
+    "Produktmanager",
+    "Produktleiterin",
+    "Produktverantwortlicher"
+   ],
+   "en": [
+    "product manager",
+    "product marketing manager",
+    "product developer",
+    "product design engineer",
+    "research and development manager",
+    "product development manager",
+    "sports product engineer"
+   ],
+   "es": [
+    "director de productos/directora de productos",
+    "responsable de producto",
+    "director de productos",
+    "directora de productos"
+   ],
+   "fr": [
+    "chef de produit",
+    "chef de groupe produits",
+    "cheffe de produit",
+    "responsable de produit",
+    "cheffe de groupe produits",
+    "responsable de gamme produits"
+   ],
+   "pt": [
+    "Diretor de produtos/Diretora de produtos",
+    "Diretora de produtos comerciais",
+    "Diretor de desenvolvimento de novos produtos",
+    "Diretora de produtos",
+    "Diretor de produtos comerciais",
+    "Diretor de produtos",
+    "Diretora de desenvolvimento de novos produtos"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/9f508305-80ce-4111-8722-f2c9b4a44890"
+ },
+ "occupation:project_manager": {
+  "label_en": "project manager",
+  "labels": {
+   "de": [
+    "Projektmanager/Projektmanagerin",
+    "Projektleiterin",
+    "Projektkoordinator",
+    "Projektkoordinatorin",
+    "Projektmanager",
+    "Projektmanagerin",
+    "Projektleiter"
+   ],
+   "en": [
+    "project manager",
+    "project coordinator",
+    "project leader",
+    "special project manager",
+    "project expediter",
+    "senior project manager",
+    "project director",
+    "projects manager"
+   ],
+   "es": [
+    "gestor de proyectos/gestora de proyectos",
+    "jefa de proyecto",
+    "director de proyecto",
+    "jefe de proyecto",
+    "directora de proyecto"
+   ],
+   "fr": [
+    "chef de projet",
+    "responsable de projet",
+    "cheffe de projet"
+   ],
+   "pt": [
+    "Chefe de projeto",
+    "Diretora de projetos",
+    "Diretor de projetos",
+    "Coordenador de projetos",
+    "Coordenadora de projetos"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/bea99fea-0383-4c63-b944-70d4799de2c5"
+ },
+ "occupation:qa_engineer": {
+  "label_en": "ICT test analyst",
+  "labels": {
+   "de": [
+    "IT-Testanalytiker/IT-Testanalytikerin",
+    "IT-Testanalytiker",
+    "IT-Testanalytikerin"
+   ],
+   "en": [
+    "ICT test analyst",
+    "IT test analyst",
+    "test designer"
+   ],
+   "es": [
+    "analista de pruebas"
+   ],
+   "fr": [
+    "analyste-testeur informatique/analyste-testeuse informatique",
+    "analyste-testeuse informatique",
+    "analyste-testeur en informatique/analyste-testeuse en informatique",
+    "analyste-testeur en informatique",
+    "analyste-testeur informatique",
+    "analyste-testeuse en informatique"
+   ],
+   "pt": [
+    "Analista de testes de TIC"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/0ab5c12c-c1c1-4772-8345-aa287d0e391d"
+ },
+ "occupation:recruiter": {
+  "label_en": "recruitment consultant",
+  "labels": {
+   "de": [
+    "Einstellungsberater/Einstellungsberaterin",
+    "Einstellungsberaterin",
+    "Rekrutierungsberater/in",
+    "Recruiting BeraterIn",
+    "Einstellungsberater"
+   ],
+   "en": [
+    "recruitment consultant",
+    "job placement consultant",
+    "recruiting process consultant",
+    "employment agent",
+    "recruitment officer",
+    "employee recruiter",
+    "job placement officer",
+    "head hunter",
+    "temporary labour agent",
+    "temporary labour officer"
+   ],
+   "es": [
+    "consultor de selección de personal/consultora de selección de personal",
+    "agente de empresa de trabajo temporal",
+    "consultor de selección de personal",
+    "consultora de selección de personal",
+    "cazatalentos"
+   ],
+   "fr": [
+    "consultant en recrutement/consultante en recrutement",
+    "consultant en recrutement",
+    "consultante en recrutement"
+   ],
+   "pt": [
+    "Consultor de recrutamento e seleção/Consultora de recrutamento e seleção",
+    "Consultor de recrutamento e seleção",
+    "Consultora de recrutamento e seleção"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/068370e0-9c27-4814-87d0-44fbb3140815"
+ },
+ "occupation:retail_sales": {
+  "label_en": "shop assistant",
+  "labels": {
+   "de": [
+    "Verkaufshilfskraft",
+    "Aushilfe Verkauf",
+    "Verkaufsassistentin",
+    "Helfer im Bereich Verkauf",
+    "Verkaufsgehilfin",
+    "Ladnerin",
+    "Verkaufsgehilfe",
+    "Ladner",
+    "Verkaufsassistent",
+    "Verkaufshilfe",
+    "Helferin im Bereich Verkauf"
+   ],
+   "en": [
+    "shop assistant",
+    "senior shop worker",
+    "filling station shop assistant",
+    "trainee shop worker",
+    "filling station shop worker",
+    "department store shop worker",
+    "garden centre shop worker",
+    "garden centre shop assistant",
+    "supermarket shop worker",
+    "museum shop assistant",
+    "outlet centre shop worker",
+    "supermarket shop assistant",
+    "hypermarket shop worker",
+    "hypermarket shop assistant",
+    "outlet centre shop assistant",
+    "senior shop assistant",
+    "trainee shop assistant",
+    "department store shop assistant"
+   ],
+   "es": [
+    "asistente de tienda"
+   ],
+   "fr": [
+    "employé de magasin/employée de magasin",
+    "employée de magasin",
+    "assistante de magasin",
+    "employé de boutique",
+    "employée de boutique",
+    "assistant de magasin",
+    "employé de magasin"
+   ],
+   "pt": [
+    "Assistente de loja"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/0b15375e-dfdd-4047-9efb-096e0aaee7d2"
+ },
+ "occupation:sales_manager": {
+  "label_en": "sales manager",
+  "labels": {
+   "de": [
+    "Führungskraft im Vertrieb",
+    "Vertriebsleiterin",
+    "Verkaufsmanagerin",
+    "Vertriebsmanager",
+    "Verkaufsmanager",
+    "Vertriebsmanagerin",
+    "Verkaufsleiter",
+    "Verkaufsleiterin",
+    "Vertriebsleiter"
+   ],
+   "en": [
+    "sales manager",
+    "group sales manager",
+    "sales coordinator",
+    "area sales manager",
+    "inside sales manager",
+    "sales director",
+    "international sales manage",
+    "sales commercial manager",
+    "sales executive"
+   ],
+   "es": [
+    "director de ventas/directora de ventas",
+    "jefa de ventas",
+    "directora de ventas",
+    "director de ventas",
+    "jefe de ventas"
+   ],
+   "fr": [
+    "directeur des ventes/directrice des ventes",
+    "directeur des ventes",
+    "directrice des ventes",
+    "responsable des ventes",
+    "chef des ventes",
+    "cheffe des ventes"
+   ],
+   "pt": [
+    "Diretor de vendas/Diretora de vendas",
+    "Diretora de vendas",
+    "Diretor de vendas e comércio internacional",
+    "Diretora de vendas e comércio internacional",
+    "Diretor de marketing",
+    "Diretor de vendas",
+    "Diretora de marketing"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/a7594892-ff23-4e2a-aedf-2f967ebca15c"
+ },
+ "occupation:school_leader": {
+  "label_en": "secondary school head teacher",
+  "labels": {
+   "de": [
+    "Leiter einer Sekundarschule/Leiterin einer Sekundarschule",
+    "Schulleiter",
+    "Leiter einer Sekundarschule",
+    "Leiterin einer Sekundarschule",
+    "Direktorin einer Sekundarschule",
+    "Schulleiterin",
+    "Direktor einer Sekundarschule"
+   ],
+   "en": [
+    "secondary school head teacher",
+    "secondary school principal",
+    "head teacher of secondary school",
+    "secondary school director",
+    "head of secondary school",
+    "secondary school headmaster",
+    "high school principal",
+    "secondary school head",
+    "secondary school headteacher",
+    "headteacher of secondary school",
+    "high school head teacher",
+    "high school director"
+   ],
+   "es": [
+    "director de centro de enseñanza secundaria/directora de centro de enseñanza secundaria",
+    "directora de instituto de enseñanza secundaria",
+    "directora de centro de enseñanza secundaria",
+    "director de instituto de enseñanza secundaria",
+    "director de centro de enseñanza secundaria"
+   ],
+   "fr": [
+    "chef d'établissement secondaire",
+    "principal de collège",
+    "directeur d'école secondaire",
+    "proviseur de lycée",
+    "principale de collège",
+    "proviseure de lycée",
+    "directrice d'école secondaire",
+    "cheffe d'établissement secondaire"
+   ],
+   "pt": [
+    "Diretor de escola secundária/Diretora de escola secundária",
+    "Diretora de liceu",
+    "Diretor de escola secundária",
+    "Diretora de escola secundária",
+    "Diretor de liceu"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/53db8c0d-7aed-47aa-a339-eb9d485d25dc"
+ },
+ "occupation:security_engineer": {
+  "label_en": "ICT security technician",
+  "labels": {
+   "de": [
+    "IT-Sicherheitstechniker/IT-Sicherheitstechnikerin",
+    "IT-Sicherheitstechnikerin",
+    "IT Security Technician",
+    "IT-Sicherheitstechniker"
+   ],
+   "en": [
+    "ICT security technician",
+    "ICT security technicians",
+    "IT security officer",
+    "IT security technician",
+    "ICT security officer"
+   ],
+   "es": [
+    "técnico de seguridad de TIC/técnica de seguridad de TIC",
+    "técnica de seguridad de TIC",
+    "técnico de seguridad de TIC",
+    "técnica de seguridad de TI",
+    "técnico de seguridad de TI",
+    "técnica de seguridad de TICs",
+    "técnico de seguridad de TICs",
+    "especialista en seguridad de TIC"
+   ],
+   "fr": [
+    "technicien en sécurité informatique/technicienne en sécurité informatique",
+    "technicienne en sécurité des TIC",
+    "technicien en sécurité informatique",
+    "technicien en sécurité des technologies de l'information et de la sécurité",
+    "technicienne en sécurité informatique",
+    "agente de sécurité informatique",
+    "responsable de la sécurité informatique",
+    "agent de sécurité informatique",
+    "technicien en sécurité des TIC",
+    "technicienne en sécurité des technologies de l'information et de la sécurité"
+   ],
+   "pt": [
+    "Técnico de segurança informática/Técnica de segurança informática",
+    "Técnica de segurança das tecnologias de informação e comunicação",
+    "Técnico de segurança informática",
+    "Técnica de segurança das TIC",
+    "Técnico de segurança das TIC",
+    "Técnico de segurança das tecnologias de informação e comunicação",
+    "Técnica de segurança informática"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/a44a1dc5-be08-4840-8bd5-770c4ac1ca6d"
+ },
+ "occupation:security_guard": {
+  "label_en": "security guard",
+  "labels": {
+   "de": [
+    "Fachkraft Schutz- und Sicherheit"
+   ],
+   "en": [
+    "security guard",
+    "garage security guard",
+    "corporate security guard",
+    "airport security guard",
+    "security professional",
+    "pre-boarding security guard",
+    "cemetery guard",
+    "security supervisor",
+    "security chief",
+    "garden guardian",
+    "stadium guard",
+    "parks guardian",
+    "event security guard",
+    "building security guard",
+    "plant security guard",
+    "security manager"
+   ],
+   "es": [
+    "vigilante de seguridad",
+    "guarda de seguridad"
+   ],
+   "fr": [
+    "agent de sécurité/agente de sécurité",
+    "gardienne",
+    "agente de sûreté",
+    "agent de sûreté",
+    "surveillant",
+    "surveillante",
+    "gardien",
+    "agent de sécurité",
+    "agente de sécurité",
+    "vigile"
+   ],
+   "pt": [
+    "Guarda",
+    "Vigilante"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/31808988-fc0a-4bc3-9e47-27216d6759f5"
+ },
+ "occupation:social_media_manager": {
+  "label_en": "online community manager",
+  "labels": {
+   "de": [
+    "Online Community Manager/Online Community Managerin",
+    "Online Community Manager",
+    "Online-Community-Managerin",
+    "Online-Community-Manager",
+    "Online Community Managerin"
+   ],
+   "en": [
+    "online community manager",
+    "digital community manager",
+    "online reachout manager",
+    "social media manager",
+    "social media reachout manager",
+    "online content and community manager",
+    "social media specialist",
+    "social media strategist",
+    "online community managers",
+    "online community specialist",
+    "interactive media specialist"
+   ],
+   "es": [
+    "gestor de la información para las redes sociales/gestora de la información para las redes sociales",
+    "gestora de la información para las redes sociales",
+    "gestora de medios sociales",
+    "administrador de comunidades en línea",
+    "administradora de comunidades en línea",
+    "gestor de comunidades en línea",
+    "especialista en gestión de comunidades en línea",
+    "community manager",
+    "gestor de la información para las redes sociales",
+    "gestora de comunidades en línea",
+    "gestor de medios sociales"
+   ],
+   "fr": [
+    "responsable de la communauté en ligne",
+    "directrice des médias sociaux",
+    "directrice de la communauté Internet",
+    "directeur de la communauté Internet",
+    "directeur des médias sociaux",
+    "responsable de la communauté Internet",
+    "responsable des médias sociaux"
+   ],
+   "pt": [
+    "Gestor de comunidades online/Gestora de comunidades online",
+    "Gestor de comunidades em linha",
+    "Gestor de comunidades online",
+    "Gestor de redes sociais",
+    "Gestora de comunidades em linha",
+    "Especialista em redes sociais",
+    "Gestora de redes sociais",
+    "Gestor de comunidades digitais",
+    "Gestora de comunidades online"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/137b1d11-c4bc-4016-89ba-45345d4c71f0"
+ },
+ "occupation:software_engineer": {
+  "label_en": "software developer",
+  "labels": {
+   "de": [
+    "Softwareentwickler/Softwareentwicklerin",
+    "Softwareentwicklerin",
+    "Softwareentwickler",
+    "Software-Developer"
+   ],
+   "en": [
+    "software developer",
+    "application developer",
+    "application programmer",
+    "solutions developer",
+    "programmer",
+    "software specialist",
+    "application software developer",
+    "software developers",
+    "software engineer",
+    "applications engineer",
+    "soft developer",
+    "developer of software"
+   ],
+   "es": [
+    "desarrollador de software/desarrolladora de software",
+    "ingeniera de aplicaciones",
+    "desarrolladora de aplicaciones",
+    "desarrollador de aplicaciones",
+    "desarrollador de soluciones",
+    "desarrollador de software",
+    "desarrolladora de software",
+    "desarrolladora de soluciones",
+    "ingeniero de aplicaciones",
+    "desarrolladores de software"
+   ],
+   "fr": [
+    "développeur de logiciels/développeuse de logiciels",
+    "développeur logiciels",
+    "développeuse de logiciels",
+    "développeur de logiciels",
+    "développeur applications",
+    "développeur de programmes",
+    "concepteur logiciel",
+    "concepteur d'applications",
+    "conceptrice logiciel",
+    "développeuse applications",
+    "développeuse logiciels",
+    "concepteur de logiciels"
+   ],
+   "pt": [
+    "Programador de software/Programadora de software",
+    "Programadora de aplicações",
+    "Engenheira de aplicações",
+    "Engenheiro de aplicações",
+    "Programador de software",
+    "Programador de aplicações",
+    "Programadora de software",
+    "Programadora de software de aplicações",
+    "Programador de software de aplicações"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1"
+ },
+ "occupation:supply_chain": {
+  "label_en": "supply chain manager",
+  "labels": {
+   "de": [
+    "Supply-Chain-Manager/Supply-Chain-Managerin",
+    "Supply-Chain-Manager",
+    "Supply-Chain-Managerin"
+   ],
+   "en": [
+    "supply chain manager",
+    "global sourcing manager",
+    "supply chain specialist",
+    "supply chain managers",
+    "supply chain procurement manager",
+    "supply chain project manager",
+    "supply and distribution manager",
+    "supply chain coordinator"
+   ],
+   "es": [
+    "director de la cadena de suministro/directora de la cadena de suministro",
+    "director de la cadena de suministro",
+    "directora de la cadena de suministro",
+    "responsable de la cadena de suministro"
+   ],
+   "fr": [
+    "responsable de la logistique approvisionnement",
+    "supply chain manager"
+   ],
+   "pt": [
+    "Gestor da cadeia logística/Gestora da cadeia logística",
+    "Gestora de canais",
+    "Gestora da cadeia de abastecimento",
+    "Gestor da cadeia de abastecimento",
+    "Gestor da cadeia logística",
+    "Gestor de canais",
+    "Gestora da cadeia logística"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/aacc3918-b5d3-484b-9480-5d29aa550d74"
+ },
+ "occupation:sysadmin": {
+  "label_en": "ICT system administrator",
+  "labels": {
+   "de": [
+    "IT-Systemadministrator/IT-Systemadministratorin",
+    "IT-Systemadministrator",
+    "System-Administratorin",
+    "IT-Systembetreuerin",
+    "System-Administrator",
+    "IT-Systembetreuer",
+    "IT-Systemadministratorin"
+   ],
+   "en": [
+    "ICT system administrator",
+    "enterprise administrator",
+    "IT system administrator",
+    "ICT systems administrator",
+    "ICT sysadmins",
+    "IT systems administrator",
+    "ICT sysadmin",
+    "ICT systems administrators",
+    "system and network administrator",
+    "server administrator",
+    "system and networks administrator",
+    "network administrator",
+    "ICT system administrators",
+    "sysadmin"
+   ],
+   "es": [
+    "administrador de sistemas de TIC/administradora de sistemas de TIC",
+    "administradora de sistemas de TICs",
+    "administrador de TIC",
+    "administrador de sistemas informáticos",
+    "administrador de sistemas de TICs",
+    "administradora de sistemas de TIC",
+    "administradora de TIC",
+    "administrador de sistemas de TI",
+    "administrador de sistemas de TIC",
+    "administradora de sistemas de TI",
+    "administradora de sistemas informáticos"
+   ],
+   "fr": [
+    "administrateur de systèmes informatiques/administratrice de systèmes informatiques",
+    "administrateur de systèmes TIC",
+    "administratrice de systèmes informatiques",
+    "administrateur de systèmes informatiques",
+    "administrateur de systèmes des technologies de l'information et de la communication",
+    "administrateur système",
+    "administratrice systèmes",
+    "administrateur systèmes",
+    "administratrice système"
+   ],
+   "pt": [
+    "Administrador de sistemas informáticos/Administradora de sistemas informáticos",
+    "Administrador de sistemas",
+    "Administrador de tecnologias de informação e comunicação",
+    "Administradora de servidores",
+    "Administradora de tecnologias de informação e comunicação",
+    "Administradora de TIC",
+    "Administrador de sistemas informáticos",
+    "Administradora de sistemas informáticos",
+    "Administrador de TIC",
+    "Administradora de sistemas",
+    "Administrador de servidores"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300"
+ },
+ "occupation:tax_specialist": {
+  "label_en": "tax advisor",
+  "labels": {
+   "de": [
+    "Steuerberater/Steuerberaterin",
+    "Steuerexpertin",
+    "Steuerexperte",
+    "Steuerberater",
+    "Steuerberaterin",
+    "SteuerberaterIn"
+   ],
+   "en": [
+    "tax advisor",
+    "corporate tax preparer",
+    "tax consultant",
+    "tax specialist",
+    "tax advisors",
+    "chartered tax adviser",
+    "tax adviser",
+    "fiscal advisor",
+    "tax evaluator",
+    "tax expert",
+    "tax preparer",
+    "tax examiner",
+    "licensed tax consultant"
+   ],
+   "es": [
+    "asesor fiscal/asesora fiscal",
+    "asesor fiscal",
+    "asesora fiscal"
+   ],
+   "fr": [
+    "fiscaliste",
+    "juriste en droit fiscal"
+   ],
+   "pt": [
+    "Consultor fiscal/Consultora fiscal",
+    "Consultora fiscal",
+    "Consultor fiscal"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/59c22779-4d89-4bc9-ba8b-d64bea236723"
+ },
+ "occupation:teacher": {
+  "label_en": "secondary school teacher",
+  "labels": {
+   "de": [
+    "Lehrkraft Sekundarstufe",
+    "HauptschullehrerIn",
+    "BerufsschullehrerIn",
+    "AHS-Lehrer/in",
+    "BHS-LehrerIn",
+    "Gymnasiallehrer/in",
+    "GesamtschullehrerIn",
+    "Sekundarschullehrer",
+    "Sekundarschullehrerin",
+    "NMS-Lehrer/in"
+   ],
+   "en": [
+    "secondary school teacher",
+    "secondary school head of department",
+    "home economics teacher",
+    "secondary school schoolteacher",
+    "maths teacher",
+    "religious education teacher",
+    "science teacher",
+    "secondary school educator",
+    "academy school teacher",
+    "academy teacher",
+    "art teacher",
+    "secondary school teaching assistant",
+    "design & technology teacher",
+    "history teacher",
+    "language teacher",
+    "comprehensive school teacher",
+    "general studies teacher",
+    "grammar school teacher",
+    "physical education teacher",
+    "geography teacher"
+   ],
+   "es": [
+    "profesor de educación secundaria y bachillerato/profesora de educación secundaria y bachillerato",
+    "profesor de educación secundaria y bachillerato",
+    "profesora de educación secundaria y bachillerato"
+   ],
+   "fr": [
+    "chargé/chargée d'enseignement général du second degré",
+    "professeur de collège et de lycée",
+    "professeure de collège et de lycée",
+    "enseignant/enseignante du second degré",
+    "enseignante du second degré",
+    "professeur/professeure de collège et de lycée",
+    "chargée d'enseignement général du second degré",
+    "chargé d'enseignement général du second degré",
+    "enseignant du second degré"
+   ],
+   "pt": [
+    "Professor do ensino secundário/Professora do ensino secundário",
+    "Professora do ensino secundário",
+    "Professor do ensino secundário"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/5efb2c08-ba3a-4659-a2e4-1883f54e77b6"
+ },
+ "occupation:technician": {
+  "label_en": "maintenance and repair engineer",
+  "labels": {
+   "de": [
+    "Wartungsingenieur/Wartungsingenieurin",
+    "Betriebsingenieurin",
+    "Betriebsingenieur",
+    "Wartungsingenieurin",
+    "Wartungsingenieur"
+   ],
+   "en": [
+    "maintenance and repair engineer",
+    "machine engineer",
+    "mechanical engineer",
+    "production engineer",
+    "plant repair engineer",
+    "site superintendent",
+    "manufacturing engineer",
+    "repair engineer",
+    "maintenance engineer",
+    "manufacturing systems engineer",
+    "maintenance and repair superintendent",
+    "maintenance and repair manager",
+    "equipment engineer",
+    "plant maintenance engineer",
+    "engineering manager",
+    "plant engineer"
+   ],
+   "es": [
+    "técnico de mantenimiento y reparación/técnica de mantenimiento y reparación",
+    "técnico de mantenimiento y reparación",
+    "ingeniera de mantenimiento y reparación",
+    "técnica de mantenimiento y reparación",
+    "ingeniero de mantenimiento y reparación"
+   ],
+   "fr": [
+    "ingénieur maintenance/ingénieure maintenance",
+    "ingénieur maintenance et réparation des ouvrages d’art/ingénieure maintenance et réparation des ouvrages d’art",
+    "ingénieur maintenance aéronautique/ingénieure maintenance aéronautique",
+    "ingénieure de maintenance industrielle",
+    "ingénieure maintenance",
+    "ingénieure maintenance aéronautique",
+    "ingénieur maintenance aéronautique",
+    "ingénieur maintenance",
+    "ingénieur de maintenance industrielle/ingénieure de maintenance industrielle",
+    "ingénieur de maintenance industrielle",
+    "ingénieur maintenance et réparation des ouvrages d'art",
+    "ingénieure maintenance et réparation des ouvrages d’art"
+   ],
+   "pt": [
+    "Engenheiro de manutenção e reparação/Engenheira de manutenção e reparação",
+    "Engenheira de manutenção e reparação",
+    "Engenheiro de manutenção e reparação"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/615920c5-4f63-4eb3-8b60-afaaed3ab1ff"
+ },
+ "occupation:ux_designer": {
+  "label_en": "user interface designer",
+  "labels": {
+   "de": [
+    "Multimedia-Designer/Multimedia-Designerin",
+    "Multimediadesignerin",
+    "Multimediadesigner",
+    "Interface-Designerin",
+    "Multimedia-Designer",
+    "Interface-Designer",
+    "Multimedia-Designerin"
+   ],
+   "en": [
+    "user interface designer",
+    "accessibility designer",
+    "user interface designers",
+    "UI designer"
+   ],
+   "es": [
+    "diseñador de interfaces de usuario/diseñadora de interfaces de usuario",
+    "ingeniero de usabilidad",
+    "diseñador de interfaces de usuario",
+    "diseñador de IU",
+    "diseñadora de accesibilidad",
+    "responsable del diseño de interfaces de usuario",
+    "diseñadora de IU",
+    "ingeniera de usabilidad",
+    "diseñadora de interfaces de usuario",
+    "diseñador de interfaces",
+    "diseñador de accesibilidad",
+    "diseñadora de interfaces"
+   ],
+   "fr": [
+    "concepteur d’interface utilisateur/conceptrice d’interface utilisatrice",
+    "conceptrice d'interface",
+    "concepteur IU",
+    "concepteur d'interface utilisateur",
+    "concepteur d'interface",
+    "conceptrice d'interface utilisatrice",
+    "designer d'interface",
+    "conceptrice IU"
+   ],
+   "pt": [
+    "Designer de interfaces do utilizador",
+    "Engenheira de usabilidade",
+    "Designer de IU",
+    "Engenheiro de usabilidade",
+    "Designer de acessibilidade",
+    "Designer de UI"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/96e20037-0a25-4bf6-a25e-808d1605d890"
+ },
+ "occupation:warehouse_manager": {
+  "label_en": "warehouse manager",
+  "labels": {
+   "de": [
+    "Führungskraft in der Lagerwirtschaft",
+    "Lagerleiterin",
+    "Lagerverwalterin",
+    "Lagerleiter",
+    "Lagerverwalter"
+   ],
+   "en": [
+    "warehouse manager",
+    "manager of warehouse",
+    "warehouse administration manager",
+    "warehouse supervisor",
+    "warehouse superintendent",
+    "warehouse operations manager",
+    "inventory manager",
+    "transportation warehouse manager"
+   ],
+   "es": [
+    "jefe de almacén/jefa de almacén",
+    "jefa de almacén",
+    "jefe de almacén",
+    "reponsable de almacén"
+   ],
+   "fr": [
+    "responsable d'entrepôt",
+    "directeur de site d'entreposage",
+    "directeur de sites d'entreposage",
+    "directrice de sites d'entreposage",
+    "directrice de site d'entreposage"
+   ],
+   "pt": [
+    "Gestor de armazém/Gestora de armazém",
+    "Gestora de armazém",
+    "Gestor de armazém"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/2f5de1ab-eddf-4715-8193-e994912c22ea"
+ },
+ "occupation:warehouse_worker": {
+  "label_en": "warehouse worker",
+  "labels": {
+   "de": [
+    "Lagerarbeiter/Lagerarbeiterin",
+    "Warenlagerarbeiterin",
+    "Lagerarbeiterin",
+    "Lagerarbeiter",
+    "Lagerhelfer",
+    "Lagerhelferin",
+    "Warenlagerarbeiter"
+   ],
+   "en": [
+    "warehouse worker",
+    "order picker",
+    "warehouse operative",
+    "packer",
+    "order clerk",
+    "warehouse picker",
+    "packer and shipper",
+    "warehouse operator",
+    "warehouse packager",
+    "packager",
+    "warehouse packer"
+   ],
+   "es": [
+    "mozo de almacén/moza de almacén",
+    "moza de almacén",
+    "mozo de almacén"
+   ],
+   "fr": [
+    "magasinier/magasinière",
+    "magasinière",
+    "magasinier"
+   ],
+   "pt": [
+    "Fiel de armazém"
+   ]
+  },
+  "type": "occupation",
+  "uri": "http://data.europa.eu/esco/occupation/bea705fe-06ac-4147-b8e0-6e8ac1208d8f"
+ },
+ "skill:abap": {
+  "label_en": "ABAP",
+  "labels": {
+   "de": [
+    "ABAP"
+   ],
+   "en": [
+    "ABAP"
+   ],
+   "es": [
+    "ABAP"
+   ],
+   "fr": [
+    "ABAP"
+   ],
+   "pt": [
+    "ABAP"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5"
+ },
+ "skill:accounting": {
+  "label_en": "accounting",
+  "labels": {
+   "de": [
+    "Buchführung",
+    "Buchhaltung"
+   ],
+   "en": [
+    "accounting",
+    "bookkeeping"
+   ],
+   "es": [
+    "contabilidad",
+    "teneduría de libros"
+   ],
+   "fr": [
+    "comptabilité"
+   ],
+   "pt": [
+    "documentação e processamento de dados contabilísticos"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b"
+ },
+ "skill:agile": {
+  "label_en": "Agile project management",
+  "labels": {
+   "de": [
+    "agiles Projektmanagement"
+   ],
+   "en": [
+    "Agile project management"
+   ],
+   "es": [
+    "gestión de proyectos basada en metodologías ágiles",
+    "gestión de proyectos con herramientas TIC",
+    "método de gestión ágil de proyectos",
+    "herramientas de software para gestión de proyectos ágiles",
+    "dirección ágil de proyectos",
+    "metodologías de gestión ágil en el sector de las TIC"
+   ],
+   "fr": [
+    "gestion de projets par méthode Agile"
+   ],
+   "pt": [
+    "gestão ágil de projetos"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4"
+ },
+ "skill:ai": {
+  "label_en": "principles of artificial intelligence",
+  "labels": {
+   "de": [
+    "Grundlagen der künstlichen Intelligenz",
+    "Grundlagen der Automatisierung intelligenten Verhaltens",
+    "Grundsätze der künstlichen Intelligenz",
+    "Prinzipien der künstlichen Intelligenz",
+    "Theorien zur künstlichen Intelligenz",
+    "Grundlage der künstlichen Intelligenz"
+   ],
+   "en": [
+    "principles of artificial intelligence",
+    "principles of AI"
+   ],
+   "es": [
+    "principios de la inteligencia artificial",
+    "principios aplicables a la inteligencia artificial",
+    "leyes de la inteligencia artificial",
+    "fundamentos de la inteligencia artificial",
+    "bases de la inteligencia artificial",
+    "nociones de la inteligencia artificial"
+   ],
+   "fr": [
+    "principes de l’intelligence artificielle",
+    "principe de l’intelligence artificielle",
+    "théorie de l’intelligence artificielle",
+    "principe de l’IdO",
+    "bases de l’intelligence artificielle",
+    "principes de l’IA",
+    "principe de l’Internet des objets"
+   ],
+   "pt": [
+    "princípios da inteligência artificial",
+    "bases da inteligência artificial",
+    "teorias da inteligência artificial",
+    "princípios da AI",
+    "princípios da IA",
+    "fundamentos da inteligência artificial"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2"
+ },
+ "skill:ansible": {
+  "label_en": "Ansible",
+  "labels": {
+   "de": [
+    "Ansible"
+   ],
+   "en": [
+    "Ansible"
+   ],
+   "es": [
+    "Ansible"
+   ],
+   "fr": [
+    "Ansible"
+   ],
+   "pt": [
+    "Ansible"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed"
+ },
+ "skill:assembly": {
+  "label_en": "Assembly (computer programming)",
+  "labels": {
+   "de": [
+    "Assembly (Computerprogrammierung)"
+   ],
+   "en": [
+    "Assembly (computer programming)"
+   ],
+   "es": [
+    "Assembly (programación informática)"
+   ],
+   "fr": [
+    "Assembly (programmation informatique)"
+   ],
+   "pt": [
+    "Assembly (programação informática)"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3"
+ },
+ "skill:audit": {
+  "label_en": "audit techniques",
+  "labels": {
+   "de": [
+    "Auditverfahren"
+   ],
+   "en": [
+    "audit techniques"
+   ],
+   "es": [
+    "técnicas de auditoría"
+   ],
+   "fr": [
+    "techniques d’audit"
+   ],
+   "pt": [
+    "técnicas de auditoria"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/6a536b36-c5c7-4d10-bf67-a4fb0f8549b2"
+ },
+ "skill:bls": {
+  "label_en": "resuscitation",
+  "labels": {
+   "de": [
+    "Reanimation",
+    "Wiederbelebung"
+   ],
+   "en": [
+    "resuscitation",
+    "cardiopulmonary resuscitation",
+    "CPR",
+    "cardiac resuscitation"
+   ],
+   "es": [
+    "reanimación",
+    "reanimación cardiopulmonar",
+    "reanimación cardiaca",
+    "resucitación",
+    "RCP"
+   ],
+   "fr": [
+    "réanimation"
+   ],
+   "pt": [
+    "reanimação"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/8bd49d04-ab2f-4333-b5d9-12d716e4e2f6"
+ },
+ "skill:brand_management": {
+  "label_en": "brand marketing techniques",
+  "labels": {
+   "de": [
+    "Techniken des Markenmarketings"
+   ],
+   "en": [
+    "brand marketing techniques",
+    "brand marketing skills",
+    "a brand marketing technique",
+    "brand marketing technique",
+    "brand marketing approaches",
+    "marketing technique brand",
+    "brand marketing methods",
+    "brand marketing performance"
+   ],
+   "es": [
+    "técnicas de marketing de una marca",
+    "sistemas de marketing de una marca",
+    "métodos de marketing de una marca"
+   ],
+   "fr": [
+    "techniques de marketing d'une marque"
+   ],
+   "pt": [
+    "técnicas de marketing da marca"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/9242ad54-dc3d-41b3-9cfe-142fa8582511"
+ },
+ "skill:budgeting": {
+  "label_en": "manage budgets",
+  "labels": {
+   "de": [
+    "Finanzmittel verwalten"
+   ],
+   "en": [
+    "manage budgets"
+   ],
+   "es": [
+    "gestionar presupuestos"
+   ],
+   "fr": [
+    "gérer des budgets"
+   ],
+   "pt": [
+    "gerir orçamentos"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/21c5790c-0930-4d74-b3b0-84caf5af12ea"
+ },
+ "skill:cad": {
+  "label_en": "CADD software",
+  "labels": {
+   "de": [
+    "CADD-Software"
+   ],
+   "en": [
+    "CADD software",
+    "CADD software specifications and operations",
+    "computer-aided design and drafting software",
+    "CADD softwares"
+   ],
+   "es": [
+    "software CADD"
+   ],
+   "fr": [
+    "logiciel de CAO-DAO"
+   ],
+   "pt": [
+    "software CADD"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/3a33cec3-4b44-471a-8864-5cc8567a8b1f"
+ },
+ "skill:classroom_mgmt": {
+  "label_en": "perform classroom management",
+  "labels": {
+   "de": [
+    "Klasse managen"
+   ],
+   "en": [
+    "perform classroom management",
+    "practice classroom management",
+    "conduct classroom management",
+    "carry out classroom management",
+    "performing classroom management",
+    "performs classroom management",
+    "implement classroom management"
+   ],
+   "es": [
+    "llevar una clase",
+    "ocuparse de una clase",
+    "gestionar el aula"
+   ],
+   "fr": [
+    "gérer une classe"
+   ],
+   "pt": [
+    "gerir uma turma"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/cedd0710-62ae-4ff4-89ae-ac52375f86ec"
+ },
+ "skill:clinical_research": {
+  "label_en": "conduct clinical research",
+  "labels": {
+   "de": [
+    "klinische Forschung betreiben"
+   ],
+   "en": [
+    "conduct clinical research",
+    "do clinical research",
+    "oversee necessary clinical research",
+    "conduct clinical research studies",
+    "carry out clinical research"
+   ],
+   "es": [
+    "realizar investigación clínica",
+    "supervisar la compra de software de atención sanitaria al paciente",
+    "adquirir software de atención primaria al paciente",
+    "ocuparse de la compra de software clínico que se ajuste a las normas sanitarias",
+    "estudiar el software de atención clínica al paciente que ofrece el mercado"
+   ],
+   "fr": [
+    "mener une recherche clinique"
+   ],
+   "pt": [
+    "realizar investigação clínica"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/557c86b8-a0bc-4545-bb30-d141b1d60bc1"
+ },
+ "skill:cobol": {
+  "label_en": "COBOL",
+  "labels": {
+   "de": [
+    "COBOL"
+   ],
+   "en": [
+    "COBOL"
+   ],
+   "es": [
+    "COBOL"
+   ],
+   "fr": [
+    "COBOL"
+   ],
+   "pt": [
+    "COBOL"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1"
+ },
+ "skill:complaint_handling": {
+  "label_en": "handle customer complaints",
+  "labels": {
+   "de": [
+    "Kundenbeschwerden bearbeiten",
+    "Kundenreklamationen bearbeiten",
+    "Beschwerden von Kundinnen und Kunden abwickeln",
+    "Reklamationen von Kundinnen und Kunden bearbeiten"
+   ],
+   "en": [
+    "handle customer complaints",
+    "handle customers' complaints",
+    "deal with client's negative feedback",
+    "handle complaints by customers",
+    "address guest complaints"
+   ],
+   "es": [
+    "gestionar reclamaciones de clientes",
+    "gestionar reclamaciones de huéspedes",
+    "tramitar reclamaciones de clientes",
+    "atender quejas de clientes",
+    "gestionar quejas de clientes"
+   ],
+   "fr": [
+    "gérer les réclamations des clients",
+    "répondre aux réclamations de la clientèle",
+    "répondre aux plaintes des clients",
+    "gérer les réclamations de la clientèle",
+    "répondre aux plaintes de la clientèle"
+   ],
+   "pt": [
+    "lidar com as reclamações dos clientes",
+    "tratar reclamações de clientes",
+    "lidar com reclamações de clientes",
+    "tratar reclamações dos clientes",
+    "responder às reclamações",
+    "tratar reclamações",
+    "responder a reclamações"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/28d715e3-3e5b-4fb6-8dd2-4be4919c8587"
+ },
+ "skill:corporate_law": {
+  "label_en": "corporate law",
+  "labels": {
+   "de": [
+    "Gesellschaftsrecht"
+   ],
+   "en": [
+    "corporate law",
+    "corporate regulation",
+    "corporate statutes",
+    "corporation law",
+    "corporate rules",
+    "corporation regulation",
+    "corporation statutes",
+    "corporation rules"
+   ],
+   "es": [
+    "Derecho de sociedades",
+    "ley corporativa",
+    "legislación de sociedades"
+   ],
+   "fr": [
+    "droit des sociétés"
+   ],
+   "pt": [
+    "direito das sociedades"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/d77d7685-04fb-43a4-a1ac-09a10811f646"
+ },
+ "skill:cpp": {
+  "label_en": "C++",
+  "labels": {
+   "de": [
+    "C++"
+   ],
+   "en": [
+    "C++"
+   ],
+   "es": [
+    "C++"
+   ],
+   "fr": [
+    "C++"
+   ],
+   "pt": [
+    "C++"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f"
+ },
+ "skill:crm": {
+  "label_en": "customer relationship management",
+  "labels": {
+   "de": [
+    "Kundenbeziehungsmanagement"
+   ],
+   "en": [
+    "customer relationship management",
+    "customers relationship management",
+    "customer-oriented management",
+    "CRM",
+    "management of customer relationship"
+   ],
+   "es": [
+    "gestión de la relación con los clientes",
+    "administración de la relación con los clientes",
+    "gestión de la relación con la clientela"
+   ],
+   "fr": [
+    "gestion de la relation client",
+    "gestion des relations avec la clientèle",
+    "gestion des relations avec les clients"
+   ],
+   "pt": [
+    "gestão das relações com os clientes"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/dc9a236c-c640-43c3-812f-269403591edb"
+ },
+ "skill:csharp": {
+  "label_en": "C#",
+  "labels": {
+   "de": [
+    "C#"
+   ],
+   "en": [
+    "C#",
+    "C Sharp"
+   ],
+   "es": [
+    "C#"
+   ],
+   "fr": [
+    "C#"
+   ],
+   "pt": [
+    "C#"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a"
+ },
+ "skill:css": {
+  "label_en": "CSS",
+  "labels": {
+   "de": [
+    "CSS"
+   ],
+   "en": [
+    "CSS",
+    "Cascading Style Sheets"
+   ],
+   "es": [
+    "CSS"
+   ],
+   "fr": [
+    "CSS"
+   ],
+   "pt": [
+    "CSS"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+ },
+ "skill:curriculum": {
+  "label_en": "develop curriculum",
+  "labels": {
+   "de": [
+    "Lehrplan entwickeln"
+   ],
+   "en": [
+    "develop curriculum",
+    "design teaching and training plans",
+    "curriculum planning",
+    "establish teaching and training plans",
+    "produce curriculum",
+    "establish curriculum",
+    "produce teaching and training plans",
+    "design curriculum",
+    "teaching and training plans planning"
+   ],
+   "es": [
+    "concebir programas de estudio"
+   ],
+   "fr": [
+    "élaborer un programme scolaire"
+   ],
+   "pt": [
+    "desenvolver programas curriculares"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/7ee872de-db39-4ae3-8e19-75d1a2cdf697"
+ },
+ "skill:customer_service": {
+  "label_en": "customer service",
+  "labels": {
+   "de": [
+    "Kundendienst"
+   ],
+   "en": [
+    "customer service",
+    "customer well being",
+    "customer services",
+    "customer satisfaction",
+    "customer care",
+    "customer servicing",
+    "customer support"
+   ],
+   "es": [
+    "servicio al cliente"
+   ],
+   "fr": [
+    "service clients"
+   ],
+   "pt": [
+    "serviço ao cliente"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/15a33d76-4640-438d-ae64-fdc0c1d3eebc"
+ },
+ "skill:customs": {
+  "label_en": "customs law",
+  "labels": {
+   "de": [
+    "Zollrecht"
+   ],
+   "en": [
+    "customs law",
+    "customs statutes",
+    "customs regulations",
+    "excise and duty regulations",
+    "excise and duty rules",
+    "customs rules",
+    "customs legislation",
+    "excise and duty legislation",
+    "excise and duty statutes"
+   ],
+   "es": [
+    "Derecho aduanero",
+    "ley aduanera",
+    "legislación aduanera"
+   ],
+   "fr": [
+    "droit douanier"
+   ],
+   "pt": [
+    "direito aduaneiro"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/666e7d29-247b-4032-a3ce-8ee27554a044"
+ },
+ "skill:ecommerce": {
+  "label_en": "e-commerce systems",
+  "labels": {
+   "de": [
+    "Systeme des elektronischen Geschäftsverkehrs"
+   ],
+   "en": [
+    "e-commerce systems",
+    "e-commerce system",
+    "e commerce structure",
+    "e commerce organisation",
+    "e-commerce arrangement",
+    "e-commercial system",
+    "e-commercial systems",
+    "e-commerce scheme"
+   ],
+   "es": [
+    "sistemas de comercio electrónico"
+   ],
+   "fr": [
+    "systèmes de commerce électronique"
+   ],
+   "pt": [
+    "sistemas de comércio eletrónico"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/b1272de4-1f5f-408b-8b26-061f2550fc72"
+ },
+ "skill:erlang": {
+  "label_en": "Erlang",
+  "labels": {
+   "de": [
+    "Erlang"
+   ],
+   "en": [
+    "Erlang"
+   ],
+   "es": [
+    "Erlang"
+   ],
+   "fr": [
+    "Erlang"
+   ],
+   "pt": [
+    "Erlang"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386"
+ },
+ "skill:financial_analysis": {
+  "label_en": "financial analysis",
+  "labels": {
+   "de": [
+    "Finanzanalyse"
+   ],
+   "en": [
+    "financial analysis",
+    "commercial analysis",
+    "economic analysis",
+    "business analysis",
+    "fiscal analysis",
+    "fiscal audit",
+    "economic audit"
+   ],
+   "es": [
+    "análisis financiero",
+    "análisis fiscal",
+    "análisis bursátil"
+   ],
+   "fr": [
+    "analyse financière"
+   ],
+   "pt": [
+    "análise financeira"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/99571e68-801f-49af-a897-5f75996642e1"
+ },
+ "skill:financial_reporting": {
+  "label_en": "financial statements",
+  "labels": {
+   "de": [
+    "Jahresabschluss",
+    "Geschäftsbericht"
+   ],
+   "en": [
+    "financial statements",
+    "records of financial activities",
+    "statements on finances",
+    "financial statement"
+   ],
+   "es": [
+    "estados financieros",
+    "estados bursátiles",
+    "estados económicos"
+   ],
+   "fr": [
+    "états financiers",
+    "rapport de gestion"
+   ],
+   "pt": [
+    "demonstrações financeiras"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/4a460161-eaea-4fe2-bd0e-164ccc635be1"
+ },
+ "skill:food_safety": {
+  "label_en": "food safety principles",
+  "labels": {
+   "de": [
+    "Grundsätze der Lebensmittelsicherheit",
+    "Grundsätze der Nahrungsmittelsicherheit",
+    "Prinzipien der Nahrungsmittelsicherheit",
+    "Prinzipien der Lebensmittelsicherheit"
+   ],
+   "en": [
+    "food safety principles",
+    "principles of food safety",
+    "food safety tenets",
+    "food safety rules",
+    "food safety measures",
+    "a food safety principle",
+    "food safety procedures",
+    "a principle of food safety"
+   ],
+   "es": [
+    "principios de seguridad alimentaria",
+    "principios para garantizar la seguridad alimentaria",
+    "principios generales de seguridad alimentaria"
+   ],
+   "fr": [
+    "principes de sécurité alimentaire"
+   ],
+   "pt": [
+    "princípios de segurança dos géneros alimentícios"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/3f4e4eab-a8e0-4aed-b8bb-79afe7c890e3"
+ },
+ "skill:forklift": {
+  "label_en": "operate forklift",
+  "labels": {
+   "de": [
+    "Gabelstapler bedienen"
+   ],
+   "en": [
+    "operate forklift",
+    "use a forklift",
+    "drive forklift",
+    "drive a forklift",
+    "run a forklift",
+    "operate a forklift"
+   ],
+   "es": [
+    "manejar carretillas elevadoras",
+    "manipular carretillas elevadoras",
+    "utilizar carretillas elevadoras",
+    "conducir carretillas elevadoras"
+   ],
+   "fr": [
+    "utiliser un chariot élévateur"
+   ],
+   "pt": [
+    "operar empilhadoras"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/28cb374e-6261-4133-8371-f9a5470145da"
+ },
+ "skill:gaap": {
+  "label_en": "national generally accepted accounting principles",
+  "labels": {
+   "de": [
+    "nationale Grundsätze ordnungsmäßiger Rechnungslegung",
+    "nationale Grundsätze ordnungsgemäßer Buchführung"
+   ],
+   "en": [
+    "national generally accepted accounting principles",
+    "national accounting principles which are generally accepted",
+    "national generally accepted accounting principle",
+    "national accepted accounting principles",
+    "national generally accepted accounting theories",
+    "national generally accepted accountancy principles"
+   ],
+   "es": [
+    "principios contables generalmente aceptados",
+    "principios bursátiles generalmente aceptados",
+    "fundamentos contables generalmente aceptados"
+   ],
+   "fr": [
+    "principes comptables nationaux généralement admis",
+    "principes comptables généralement reconnus au niveau national"
+   ],
+   "pt": [
+    "princípios contabilísticos nacionais geralmente aceites"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/d0c425c6-e3de-465e-923d-d4d30ec4be9b"
+ },
+ "skill:graphic_design": {
+  "label_en": "graphic design",
+  "labels": {
+   "de": [
+    "Grafikdesign",
+    "Graphikdesign"
+   ],
+   "en": [
+    "graphic design",
+    "graphic designs",
+    "visual design",
+    "graphic designing"
+   ],
+   "es": [
+    "diseño gráfico"
+   ],
+   "fr": [
+    "conception graphique",
+    "création graphique",
+    "graphisme"
+   ],
+   "pt": [
+    "design gráfico"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/7fb699d9-182a-430e-b7a0-6d8ed05c284b"
+ },
+ "skill:groovy": {
+  "label_en": "Groovy",
+  "labels": {
+   "de": [
+    "Groovy"
+   ],
+   "en": [
+    "Groovy"
+   ],
+   "es": [
+    "Groovy"
+   ],
+   "fr": [
+    "Groovy"
+   ],
+   "pt": [
+    "Groovy"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1"
+ },
+ "skill:haskell": {
+  "label_en": "Haskell",
+  "labels": {
+   "de": [
+    "Haskell"
+   ],
+   "en": [
+    "Haskell"
+   ],
+   "es": [
+    "Haskell"
+   ],
+   "fr": [
+    "Haskell"
+   ],
+   "pt": [
+    "Haskell"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02"
+ },
+ "skill:hse": {
+  "label_en": "health and safety in the workplace",
+  "labels": {
+   "de": [
+    "Gesundheit und Sicherheit am Arbeitsplatz"
+   ],
+   "en": [
+    "health and safety in the workplace",
+    "health and safety programmes and implementation",
+    "health and safety programmes",
+    "safety, health and welfare in the workplace",
+    "safety and health in the workplace",
+    "workplace health and safety",
+    "health, safety and welfare in the workplace",
+    "health and safety"
+   ],
+   "es": [
+    "salud y seguridad en el lugar de trabajo",
+    "salud y seguridad laboral",
+    "higiene y seguridad en el lugar de trabajo",
+    "medidas sanitarias y de seguridad en el trabajo"
+   ],
+   "fr": [
+    "hygiène et sécurité sur le lieu de travail"
+   ],
+   "pt": [
+    "saúde e segurança no local de trabalho"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/198b614d-a9af-46f5-b3fd-2672b401dd8e"
+ },
+ "skill:html": {
+  "label_en": "use markup languages",
+  "labels": {
+   "de": [
+    "Auszeichnungssprachen verwenden",
+    "Mark-up-Sprachen verwenden",
+    "Markup-Sprachen verwenden",
+    "HTML verwenden",
+    "XHTML verwenden",
+    "Auszeichnungssprache verwenden"
+   ],
+   "en": [
+    "use markup languages",
+    "use HTML",
+    "use XHTML",
+    "use mark-up languages"
+   ],
+   "es": [
+    "utilizar lenguajes de marcado",
+    "manejar lenguajes de marcado",
+    "definir lenguajes de marcado",
+    "emplear lenguajes de marcado",
+    "detallar lenguajes de marcado",
+    "usar lenguajes de marcado"
+   ],
+   "fr": [
+    "utiliser des langages de balisage",
+    "utiliser HTML",
+    "utiliser XML",
+    "utiliser SVG",
+    "utiliser des langages de description de page",
+    "utiliser des langages de description",
+    "utiliser RSS",
+    "utiliser XHTML"
+   ],
+   "pt": [
+    "utilizar linguagens de marcação",
+    "utilizar HTML",
+    "recorrer a linguagens de marcação",
+    "usar linguagens de marcação",
+    "utilizar linguagens de markup",
+    "utilizar as linguagens de marcação"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26"
+ },
+ "skill:ifrs": {
+  "label_en": "international financial reporting standards",
+  "labels": {
+   "de": [
+    "internationale Rechnungslegungsstandards",
+    "internationale Rechnungslegungsvorschriften"
+   ],
+   "en": [
+    "international financial reporting standards",
+    "international financial reporting standard",
+    "international finance reporting standards",
+    "reporting standards for international finance",
+    "international accounting reporting standards",
+    "international financial reporting guidelines"
+   ],
+   "es": [
+    "Normas Internacionales de Información Financiera",
+    "NIIF",
+    "Normas Internacionales de Información Financiera (NIIF)"
+   ],
+   "fr": [
+    "normes internationales d’information financière",
+    "international financial reporting standards",
+    "IFRS"
+   ],
+   "pt": [
+    "normas internacionais de relato financeiro"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/4a855abe-ac5b-4e95-ac10-3c1adceeee28"
+ },
+ "skill:illustrator": {
+  "label_en": "Adobe Illustrator",
+  "labels": {
+   "de": [
+    "Adobe Illustrator"
+   ],
+   "en": [
+    "Adobe Illustrator",
+    "Adobe Illustrator CS6",
+    "Adobe Illustrator CS4",
+    "Adobe Illustrator CS5",
+    "Adobe Illustrator CS3",
+    "Adobe Illustrator CC"
+   ],
+   "es": [
+    "Adobe Illustrator"
+   ],
+   "fr": [
+    "Adobe Illustrator"
+   ],
+   "pt": [
+    "Adobe Illustrator"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326"
+ },
+ "skill:interaction_design": {
+  "label_en": "software interaction design",
+  "labels": {
+   "de": [
+    "Software-Interaktionsdesign",
+    "Software-Interaktionsgestaltung",
+    "IxD",
+    "Software-Interaktionsdesigns",
+    "Benutzerinteraktionsdesign",
+    "Interaktionsdesign",
+    "zielorientiertes Interaktionsdesign",
+    "Interaction Design",
+    "Softwareinteraktionsdesign",
+    "zielgruppenorientiertes Interaktionsdesign"
+   ],
+   "en": [
+    "software interaction design",
+    "interaction design"
+   ],
+   "es": [
+    "diseño de interacción de software",
+    "diseño de un software interactivo",
+    "elaboración de la interacción de software",
+    "adición de interacción al software",
+    "creación de un software interactivo",
+    "creación de la interacción de software"
+   ],
+   "fr": [
+    "conception de l’interaction du logiciel",
+    "mise au point de l’interaction du logiciel",
+    "conception d’un logiciel interactif",
+    "création de l’interaction du logiciel",
+    "élaboration de l’interaction du logiciel",
+    "création d’un logiciel interactif"
+   ],
+   "pt": [
+    "design de interação de software",
+    "conceção de interação de software",
+    "design de interação",
+    "design de interação de aplicações",
+    "design de interação para software"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/de0be6e8-644c-4cc9-9c8d-925dd98dda56"
+ },
+ "skill:inventory": {
+  "label_en": "inventory management rules",
+  "labels": {
+   "de": [
+    "warenwirtschaftliche Vorschriften"
+   ],
+   "en": [
+    "inventory management rules",
+    "inventory management rule",
+    "inventory managing rules",
+    "inventory managing rule",
+    "inventory oversight rules",
+    "inventory administration rules",
+    "inventory regulation rules",
+    "inventory supervision rules"
+   ],
+   "es": [
+    "normas relativas a la gestión del inventario"
+   ],
+   "fr": [
+    "règles de gestion des stocks"
+   ],
+   "pt": [
+    "normas de gestão de inventários"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/5aaf2780-04d7-4bbf-8b06-af36eafe8eba"
+ },
+ "skill:ip_law": {
+  "label_en": "intellectual property law",
+  "labels": {
+   "de": [
+    "Recht am geistigen Eigentum"
+   ],
+   "en": [
+    "intellectual property law",
+    "the law of intellectual property",
+    "intellectual property rules",
+    "intellectual property laws",
+    "intellectual property regulation",
+    "intellectual property legislation",
+    "the laws of intellectual property",
+    "intellectual property statutes"
+   ],
+   "es": [
+    "Derecho de la propiedad intelectual"
+   ],
+   "fr": [
+    "droit de la propriété intellectuelle"
+   ],
+   "pt": [
+    "direito da propriedade intelectual"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/2ad081e6-0a3f-4612-ac15-7ace75d39e26"
+ },
+ "skill:java": {
+  "label_en": "Java (computer programming)",
+  "labels": {
+   "de": [
+    "Java (Computerprogrammierung)",
+    "Javax",
+    "Java Posse"
+   ],
+   "en": [
+    "Java (computer programming)",
+    "Javax",
+    "Java Posse"
+   ],
+   "es": [
+    "Java (programación informática)",
+    "Javax",
+    "Java Posse"
+   ],
+   "fr": [
+    "Java (programmation informatique)",
+    "Javax",
+    "Java Posse"
+   ],
+   "pt": [
+    "Java (programação informática)",
+    "Javax",
+    "Java Posse"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389"
+ },
+ "skill:javascript": {
+  "label_en": "JavaScript",
+  "labels": {
+   "de": [
+    "JavaScript",
+    "JavaScript 1.7",
+    "JavaScript 1.6",
+    "Escript",
+    "CSJS",
+    "Live Script",
+    "Server-side JavaScript",
+    "Mocha",
+    "Live script",
+    "Client-side JavaScript",
+    "JavaScripts"
+   ],
+   "en": [
+    "JavaScript",
+    "JavaScript 1.7",
+    "JavaScript 1.6",
+    "Escript",
+    "CSJS",
+    "Live Script",
+    "Server-side JavaScript",
+    "Mocha",
+    "Live script",
+    "Client-side JavaScript",
+    "JavaScripts"
+   ],
+   "es": [
+    "JavaScript",
+    "JavaScript 1.7",
+    "JavaScript 1.6",
+    "Escript",
+    "CSJS",
+    "Live Script",
+    "Server-side JavaScript",
+    "Mocha",
+    "Live script",
+    "Client-side JavaScript",
+    "JavaScripts"
+   ],
+   "fr": [
+    "JavaScript",
+    "JavaScript 1.7",
+    "JavaScript 1.6",
+    "Escript",
+    "CSJS",
+    "Live Script",
+    "Server-side JavaScript",
+    "Mocha",
+    "Live script",
+    "Client-side JavaScript",
+    "JavaScripts"
+   ],
+   "pt": [
+    "JavaScript",
+    "JavaScript 1.7",
+    "JavaScript 1.6",
+    "Escript",
+    "CSJS",
+    "Live Script",
+    "Server-side JavaScript",
+    "Mocha",
+    "Live script",
+    "Client-side JavaScript",
+    "JavaScripts"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7"
+ },
+ "skill:jenkins": {
+  "label_en": "Jenkins (tools for software configuration management)",
+  "labels": {
+   "de": [
+    "Jenkins (Werkzeuge für das Software-Konfigurationsmanagement)"
+   ],
+   "en": [
+    "Jenkins (tools for software configuration management)",
+    "Jenkins CI",
+    "Jenkins Continuous Integration server"
+   ],
+   "es": [
+    "Jenkins (herramientas para la gestión de la configuración del software)"
+   ],
+   "fr": [
+    "Jenkins (outils de gestion de configuration logicielle)"
+   ],
+   "pt": [
+    "Jenkins (ferramentas de gestão de configuração de software)"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da"
+ },
+ "skill:labor_law": {
+  "label_en": "labour legislation",
+  "labels": {
+   "de": [
+    "Arbeitsrecht",
+    "Arbeitsgesetzgebung"
+   ],
+   "en": [
+    "labour legislation",
+    "employment law",
+    "employment legislation",
+    "legislation on labour"
+   ],
+   "es": [
+    "derecho laboral",
+    "derecho del trabajo"
+   ],
+   "fr": [
+    "législation sociale",
+    "législation du travail"
+   ],
+   "pt": [
+    "legislação laboral"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/08fe5910-8c4c-4679-a988-eb2ded3c4909"
+ },
+ "skill:lang_ar": {
+  "label_en": "Arabic",
+  "labels": {
+   "de": [
+    "Arabisch"
+   ],
+   "en": [
+    "Arabic"
+   ],
+   "es": [
+    "árabe"
+   ],
+   "fr": [
+    "arabe"
+   ],
+   "pt": [
+    "árabe"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/33859d93-987c-4caa-a0a9-6159ea7bbc2a"
+ },
+ "skill:lang_ca": {
+  "label_en": "Catalan",
+  "labels": {
+   "de": [
+    "Katalanisch"
+   ],
+   "en": [
+    "Catalan"
+   ],
+   "es": [
+    "catalán"
+   ],
+   "fr": [
+    "catalan"
+   ],
+   "pt": [
+    "catalão"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/8ee2b6f2-7017-4b9a-9de2-4dedf0711394"
+ },
+ "skill:lang_de": {
+  "label_en": "German",
+  "labels": {
+   "de": [
+    "Deutsch"
+   ],
+   "en": [
+    "German"
+   ],
+   "es": [
+    "alemán"
+   ],
+   "fr": [
+    "allemand"
+   ],
+   "pt": [
+    "alemão"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/4812a4ea-dc55-4dc6-b9b0-4a59bba2c647"
+ },
+ "skill:lang_en": {
+  "label_en": "English",
+  "labels": {
+   "de": [
+    "Englisch"
+   ],
+   "en": [
+    "English"
+   ],
+   "es": [
+    "inglés"
+   ],
+   "fr": [
+    "anglais"
+   ],
+   "pt": [
+    "inglês"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0"
+ },
+ "skill:lang_es": {
+  "label_en": "Spanish",
+  "labels": {
+   "de": [
+    "Spanisch"
+   ],
+   "en": [
+    "Spanish",
+    "Castilian"
+   ],
+   "es": [
+    "español",
+    "castellano"
+   ],
+   "fr": [
+    "espagnol",
+    "castillan"
+   ],
+   "pt": [
+    "espanhol"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/14ee9f76-3524-43d5-8a1a-5ba8283f8bd7"
+ },
+ "skill:lang_fr": {
+  "label_en": "French",
+  "labels": {
+   "de": [
+    "Französisch"
+   ],
+   "en": [
+    "French"
+   ],
+   "es": [
+    "francés"
+   ],
+   "fr": [
+    "Français"
+   ],
+   "pt": [
+    "francês"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/e747e77e-0ea1-4001-8b07-1d11946b5f1b"
+ },
+ "skill:lang_hi": {
+  "label_en": "Hindi",
+  "labels": {
+   "de": [
+    "Hindi"
+   ],
+   "en": [
+    "Hindi"
+   ],
+   "es": [
+    "hindi"
+   ],
+   "fr": [
+    "hindi"
+   ],
+   "pt": [
+    "hindi"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/d93a7370-bf56-43f5-be54-e108f8ec3107"
+ },
+ "skill:lang_it": {
+  "label_en": "Italian",
+  "labels": {
+   "de": [
+    "Italienisch"
+   ],
+   "en": [
+    "Italian"
+   ],
+   "es": [
+    "italiano"
+   ],
+   "fr": [
+    "italien"
+   ],
+   "pt": [
+    "italiano"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/87219dfe-a21c-4160-8cc8-1eabf9b16b44"
+ },
+ "skill:lang_ja": {
+  "label_en": "Japanese",
+  "labels": {
+   "de": [
+    "Japanisch"
+   ],
+   "en": [
+    "Japanese"
+   ],
+   "es": [
+    "japonés"
+   ],
+   "fr": [
+    "japonais"
+   ],
+   "pt": [
+    "japonês"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/39c675c4-af13-49db-bbed-cf762102f85e"
+ },
+ "skill:lang_ko": {
+  "label_en": "Korean",
+  "labels": {
+   "de": [
+    "Koreanisch"
+   ],
+   "en": [
+    "Korean"
+   ],
+   "es": [
+    "coreano"
+   ],
+   "fr": [
+    "Coréen"
+   ],
+   "pt": [
+    "coreano"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/f9bc2890-d1f2-4a83-bd7b-b150a7679c79"
+ },
+ "skill:lang_nl": {
+  "label_en": "Dutch",
+  "labels": {
+   "de": [
+    "Niederländisch"
+   ],
+   "en": [
+    "Dutch",
+    "from the Netherlands",
+    "from Holland"
+   ],
+   "es": [
+    "neerlandés",
+    "holandés"
+   ],
+   "fr": [
+    "néerlandais",
+    "hollandais"
+   ],
+   "pt": [
+    "neerlandês"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/cad4f44b-28a8-4448-86e5-7389e5ebf3eb"
+ },
+ "skill:lang_pl": {
+  "label_en": "Polish",
+  "labels": {
+   "de": [
+    "Polnisch"
+   ],
+   "en": [
+    "Polish"
+   ],
+   "es": [
+    "polaco"
+   ],
+   "fr": [
+    "polonais"
+   ],
+   "pt": [
+    "polaco"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/f3e9b964-0c2d-46c4-a895-8b3583054d69"
+ },
+ "skill:lang_pt": {
+  "label_en": "Portuguese",
+  "labels": {
+   "de": [
+    "Portugiesisch"
+   ],
+   "en": [
+    "Portuguese"
+   ],
+   "es": [
+    "portugués"
+   ],
+   "fr": [
+    "portugais"
+   ],
+   "pt": [
+    "português"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/584c13e8-fd06-4ca3-a45b-cca5b2f147a7"
+ },
+ "skill:lang_ru": {
+  "label_en": "Russian",
+  "labels": {
+   "de": [
+    "Russisch"
+   ],
+   "en": [
+    "Russian"
+   ],
+   "es": [
+    "ruso"
+   ],
+   "fr": [
+    "russe"
+   ],
+   "pt": [
+    "russo"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/6891bbce-20bf-4afc-bd5e-75bdf54c0165"
+ },
+ "skill:lang_sv": {
+  "label_en": "Swedish",
+  "labels": {
+   "de": [
+    "Schwedisch"
+   ],
+   "en": [
+    "Swedish"
+   ],
+   "es": [
+    "sueco"
+   ],
+   "fr": [
+    "suédois"
+   ],
+   "pt": [
+    "sueco"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/7ee51257-8947-4b69-9bdf-322baf0a6398"
+ },
+ "skill:lang_tr": {
+  "label_en": "Turkish",
+  "labels": {
+   "de": [
+    "Türkisch"
+   ],
+   "en": [
+    "Turkish"
+   ],
+   "es": [
+    "turco"
+   ],
+   "fr": [
+    "turc"
+   ],
+   "pt": [
+    "turco"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/aa66a033-8522-40e9-a5c0-ff2593e2669c"
+ },
+ "skill:lang_zh": {
+  "label_en": "Chinese",
+  "labels": {
+   "de": [
+    "Chinesisch"
+   ],
+   "en": [
+    "Chinese",
+    "Standard Chinese",
+    "Cantonese"
+   ],
+   "es": [
+    "chino"
+   ],
+   "fr": [
+    "chinois",
+    "mandarin"
+   ],
+   "pt": [
+    "chinês"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/1fe42b38-cd42-4fc7-ae77-14e4c9e96295"
+ },
+ "skill:lean": {
+  "label_en": "continuous improvement philosophies",
+  "labels": {
+   "de": [
+    "Konzepte zur kontinuierlichen Verbesserung",
+    "Konzepte zur ständigen Verbesserung"
+   ],
+   "en": [
+    "continuous improvement philosophies",
+    "continuous improvement systems",
+    "continuous improvement processes",
+    "continuous improvement strategies",
+    "a continuous improvement philosophy",
+    "continuous improvement policies",
+    "continuous improvement philosophy"
+   ],
+   "es": [
+    "filosofías de la mejora continua",
+    "sistemas de mejora continua",
+    "estrategias de mejora continua",
+    "políticas de mejora continua"
+   ],
+   "fr": [
+    "philosophies d’amélioration continue"
+   ],
+   "pt": [
+    "filosofias de melhoria contínua"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/0550431f-9c8b-4204-9c45-59bc5feacf06"
+ },
+ "skill:logistics": {
+  "label_en": "logistics",
+  "labels": {
+   "de": [
+    "Logistik"
+   ],
+   "en": [
+    "logistics",
+    "logistic",
+    "transport",
+    "coordination"
+   ],
+   "es": [
+    "logística",
+    "transporte",
+    "organización de la distribución",
+    "coordinación de la distribución"
+   ],
+   "fr": [
+    "logistique"
+   ],
+   "pt": [
+    "logística"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/e843973c-23dd-416a-8a9c-9e89512542fb"
+ },
+ "skill:machine_learning": {
+  "label_en": "utilise machine learning",
+  "labels": {
+   "de": [
+    "maschinelles Lernen einsetzen"
+   ],
+   "en": [
+    "utilise machine learning"
+   ],
+   "es": [
+    "utilizar aprendizaje automático"
+   ],
+   "fr": [
+    "utiliser l’apprentissage automatique"
+   ],
+   "pt": [
+    "utilizar aprendizagem por máquina"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433"
+ },
+ "skill:manufacturing": {
+  "label_en": "manufacturing processes",
+  "labels": {
+   "de": [
+    "Fertigungsverfahren"
+   ],
+   "en": [
+    "manufacturing processes",
+    "a manufacturing process",
+    "manufacturing mechanisms",
+    "manufacturing process",
+    "manufacturing system",
+    "process of manufacturing",
+    "manufacturing procedures",
+    "manufacturing measures"
+   ],
+   "es": [
+    "métodos de fabricación"
+   ],
+   "fr": [
+    "procédés de fabrication"
+   ],
+   "pt": [
+    "processos de fabrico"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/3786b61f-f22e-48d1-af8d-ad4c354534db"
+ },
+ "skill:market_research": {
+  "label_en": "market research",
+  "labels": {
+   "de": [
+    "Marktforschung"
+   ],
+   "en": [
+    "market research",
+    "market studies",
+    "market analysis"
+   ],
+   "es": [
+    "estudios de mercado",
+    "análisis de mercado",
+    "investigaciones de mercado"
+   ],
+   "fr": [
+    "étude de marché"
+   ],
+   "pt": [
+    "estudos de mercado"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/8770350e-746f-4adb-9556-18ca68104be6"
+ },
+ "skill:matlab": {
+  "label_en": "MATLAB",
+  "labels": {
+   "de": [
+    "MATLAB"
+   ],
+   "en": [
+    "MATLAB"
+   ],
+   "es": [
+    "MATLAB"
+   ],
+   "fr": [
+    "MATLAB"
+   ],
+   "pt": [
+    "MATLAB"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d"
+ },
+ "skill:ms_office": {
+  "label_en": "use microsoft office",
+  "labels": {
+   "de": [
+    "Microsoft Office nutzen"
+   ],
+   "en": [
+    "use microsoft office",
+    "utilise microsoft office software",
+    "be a proficient microsoft office user",
+    "use microsoft office software",
+    "utilise microsoft office programmes",
+    "have proficiency in microsoft office",
+    "be a proficient MS office user",
+    "utilise microsoft office",
+    "use microsoft office programmes",
+    "possess proficiency in microsoft office",
+    "use microsoft office applications",
+    "utilise microsoft office applications",
+    "have proficiency in MS office",
+    "possess proficiency in MS office"
+   ],
+   "es": [
+    "utilizar Microsoft Office",
+    "emplear Microsoft Office",
+    "usar Microsoft Office"
+   ],
+   "fr": [
+    "utiliser Microsoft Office"
+   ],
+   "pt": [
+    "utilizar os programas do Microsoft Office"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/f683ae1d-cb7c-4aa1-b9fe-205e1bd23535"
+ },
+ "skill:mysql": {
+  "label_en": "MySQL",
+  "labels": {
+   "de": [
+    "MySQL"
+   ],
+   "en": [
+    "MySQL",
+    "MySQL Embedded (OEM/ISV)",
+    "MySQL Enterprise Edition",
+    "MySQL Cluster CGE",
+    "MySQL Standard Edition",
+    "MySQL Classic Edition"
+   ],
+   "es": [
+    "MySQL"
+   ],
+   "fr": [
+    "MySQL"
+   ],
+   "pt": [
+    "MySQL"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f"
+ },
+ "skill:nosql": {
+  "label_en": "NoSQL",
+  "labels": {
+   "de": [
+    "NoSQL"
+   ],
+   "en": [
+    "NoSQL"
+   ],
+   "es": [
+    "NoSQL"
+   ],
+   "fr": [
+    "NoSQL"
+   ],
+   "pt": [
+    "NoSQL"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c"
+ },
+ "skill:nursing": {
+  "label_en": "nursing science",
+  "labels": {
+   "de": [
+    "Pflegewissenschaft"
+   ],
+   "en": [
+    "nursing science",
+    "healthcare science",
+    "sciences of nursing",
+    "nursing sciences",
+    "science of nursing and healthcare",
+    "science of nursing",
+    "study of nursing and healthcare",
+    "therapeutic interventions to promote health"
+   ],
+   "es": [
+    "ciencia de la enfermería",
+    "conocimientos de enfermería y cuidado de la salud",
+    "tratamientos terapéuticos para mejorar la salud"
+   ],
+   "fr": [
+    "sciences en soins infirmiers"
+   ],
+   "pt": [
+    "ciências de enfermagem"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/d429b19a-132f-44d3-971b-bb0ccd94f979"
+ },
+ "skill:nutrition": {
+  "label_en": "nutrition",
+  "labels": {
+   "de": [
+    "Ernährung"
+   ],
+   "en": [
+    "nutrition",
+    "diet"
+   ],
+   "es": [
+    "nutrición",
+    "bromatología",
+    "ciencias de la alimentación"
+   ],
+   "fr": [
+    "nutrition"
+   ],
+   "pt": [
+    "nutrição"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/13d96098-2ff0-46b8-b326-b7c0e18cc1f1"
+ },
+ "skill:objc": {
+  "label_en": "Objective-C",
+  "labels": {
+   "de": [
+    "Objective-C",
+    "Smalltalk and C",
+    "Objective-C 2.0",
+    "Objective C++",
+    "Obj-C",
+    "Object-C"
+   ],
+   "en": [
+    "Objective-C",
+    "Smalltalk and C",
+    "Objective-C 2.0",
+    "Objective C++",
+    "Obj-C",
+    "Object-C"
+   ],
+   "es": [
+    "Objective-C",
+    "Smalltalk and C",
+    "Objective-C 2.0",
+    "Objective C++",
+    "Obj-C",
+    "Object-C"
+   ],
+   "fr": [
+    "Objective-C",
+    "Smalltalk and C",
+    "Objective-C 2.0",
+    "Objective C++",
+    "Obj-C",
+    "Object-C"
+   ],
+   "pt": [
+    "Objective-C",
+    "Smalltalk and C",
+    "Objective-C 2.0",
+    "Objective C++",
+    "Obj-C",
+    "Object-C"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8"
+ },
+ "skill:occupational_therapy": {
+  "label_en": "apply techniques of occupational therapy",
+  "labels": {
+   "de": [
+    "Techniken der Ergotherapie anwenden"
+   ],
+   "en": [
+    "apply techniques of occupational therapy",
+    "apply occupational therapy techniques",
+    "perform occupational therapy",
+    "apply processes of occupational therapy"
+   ],
+   "es": [
+    "aplicar técnicas de ergoterapia",
+    "aplicar la terapia ocupacional",
+    "emplear técnicas de ergoterapia",
+    "usar técnicas de terapia ocupacional"
+   ],
+   "fr": [
+    "appliquer des techniques d’ergothérapie"
+   ],
+   "pt": [
+    "aplicar técnicas de terapia ocupacional"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/8460496d-aa54-495f-af9a-a4b571a5f994"
+ },
+ "skill:oracle_db": {
+  "label_en": "Oracle Relational Database",
+  "labels": {
+   "de": [
+    "Oracle Relational Database"
+   ],
+   "en": [
+    "Oracle Relational Database",
+    "Rdb",
+    "Oracle Rdb"
+   ],
+   "es": [
+    "Oracle Relational Database"
+   ],
+   "fr": [
+    "Oracle Relational Database"
+   ],
+   "pt": [
+    "Oracle Relational Database"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655"
+ },
+ "skill:payroll": {
+  "label_en": "manage payroll",
+  "labels": {
+   "de": [
+    "Löhne und Gehälter verwalten"
+   ],
+   "en": [
+    "manage payroll",
+    "oversee payroll",
+    "handle payroll",
+    "managing payroll",
+    "administer payroll"
+   ],
+   "es": [
+    "gestionar nóminas"
+   ],
+   "fr": [
+    "gérer des salaires"
+   ],
+   "pt": [
+    "gerir folhas de pagamento"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/9d916d7c-89b3-4084-a6d9-e2b0b3091404"
+ },
+ "skill:perl": {
+  "label_en": "Perl",
+  "labels": {
+   "de": [
+    "Perl",
+    "Ponie",
+    "Perl Camel",
+    "PERL",
+    "Perl golf"
+   ],
+   "en": [
+    "Perl",
+    "Ponie",
+    "Perl Camel",
+    "PERL",
+    "Perl golf"
+   ],
+   "es": [
+    "Perl",
+    "Ponie",
+    "Perl Camel",
+    "PERL",
+    "Perl golf"
+   ],
+   "fr": [
+    "Perl",
+    "Ponie",
+    "Perl Camel",
+    "PERL",
+    "Perl golf"
+   ],
+   "pt": [
+    "Perl",
+    "Ponie",
+    "Perl Camel",
+    "PERL",
+    "Perl golf"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8"
+ },
+ "skill:pharmacovigilance": {
+  "label_en": "ensure pharmacovigilance",
+  "labels": {
+   "de": [
+    "Arzneimittelüberwachung sichern",
+    "Pharmakovigilanz sichern"
+   ],
+   "en": [
+    "ensure pharmacovigilance",
+    "report on adverse reactions of pharmaceutical products",
+    "ensure pharmaco-vigilance",
+    "assure pharmacovigilance"
+   ],
+   "es": [
+    "garantizar la farmacovigilancia",
+    "informar sobre las reacciones adversas a los productos farmacéuticos"
+   ],
+   "fr": [
+    "assurer la pharmacovigilance"
+   ],
+   "pt": [
+    "assegurar a farmacovigilância"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/979fdc05-7bfe-41f8-b071-7d3ec4c9540b"
+ },
+ "skill:phlebotomy": {
+  "label_en": "perform venepuncture procedures",
+  "labels": {
+   "de": [
+    "Venenpunktionen vornehmen"
+   ],
+   "en": [
+    "perform venepuncture procedures",
+    "conduct venepuncture procedures",
+    "phlebotomy",
+    "perform routine venepuncture procedures"
+   ],
+   "es": [
+    "hacer una venopunción",
+    "hacer una punción venosa",
+    "realizar una venopunción"
+   ],
+   "fr": [
+    "exécuter des procédures de ponction veineuse"
+   ],
+   "pt": [
+    "efetuar procedimentos de venopunção"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/0646be77-a425-40da-8577-f77d1198c67f"
+ },
+ "skill:photoshop": {
+  "label_en": "Adobe Photoshop",
+  "labels": {
+   "de": [
+    "Adobe Photoshop"
+   ],
+   "en": [
+    "Adobe Photoshop",
+    "Adobe Photoshop CC",
+    "Adobe Photoshop CS5",
+    "Adobe Photoshop CS6",
+    "Adobe Photoshop Elements",
+    "Adobe Photoshop CS3",
+    "Adobe Photoshop CS4"
+   ],
+   "es": [
+    "Adobe Photoshop"
+   ],
+   "fr": [
+    "Adobe Photoshop"
+   ],
+   "pt": [
+    "Adobe Photoshop"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0"
+ },
+ "skill:php": {
+  "label_en": "PHP",
+  "labels": {
+   "de": [
+    "PHP",
+    "PHP-FPM",
+    "Phtml",
+    "ElePHPant",
+    "Php 5.0",
+    "PHP5-FPM",
+    "Php 4",
+    "Php 6.0",
+    "Php 5.1",
+    "Php 5.2",
+    "Php 5.3",
+    "Php 5.4",
+    "Php5",
+    "PHP7",
+    "Php6",
+    "Php1",
+    "Php3",
+    "Php2"
+   ],
+   "en": [
+    "PHP",
+    "PHP-FPM",
+    "Phtml",
+    "ElePHPant",
+    "Php 5.0",
+    "PHP5-FPM",
+    "Php 4",
+    "Php 6.0",
+    "Php 5.1",
+    "Php 5.2",
+    "Php 5.3",
+    "Php 5.4",
+    "Php5",
+    "PHP7",
+    "Php6",
+    "Php1",
+    "Php3",
+    "Php2"
+   ],
+   "es": [
+    "PHP",
+    "PHP-FPM",
+    "Phtml",
+    "ElePHPant",
+    "Php 5.0",
+    "PHP5-FPM",
+    "Php 4",
+    "Php 6.0",
+    "Php 5.1",
+    "Php 5.2",
+    "Php 5.3",
+    "Php 5.4",
+    "Php5",
+    "PHP7",
+    "Php6",
+    "Php1",
+    "Php3",
+    "Php2"
+   ],
+   "fr": [
+    "PHP",
+    "PHP-FPM",
+    "Phtml",
+    "ElePHPant",
+    "Php 5.0",
+    "PHP5-FPM",
+    "Php 4",
+    "Php 6.0",
+    "Php 5.1",
+    "Php 5.2",
+    "Php 5.3",
+    "Php 5.4",
+    "Php5",
+    "PHP7",
+    "Php6",
+    "Php1",
+    "Php3",
+    "Php2"
+   ],
+   "pt": [
+    "PHP",
+    "PHP-FPM",
+    "Phtml",
+    "ElePHPant",
+    "Php 5.0",
+    "PHP5-FPM",
+    "Php 4",
+    "Php 6.0",
+    "Php 5.1",
+    "Php 5.2",
+    "Php 5.3",
+    "Php 5.4",
+    "Php5",
+    "PHP7",
+    "Php6",
+    "Php1",
+    "Php3",
+    "Php2"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f"
+ },
+ "skill:physiotherapy": {
+  "label_en": "physiotherapy",
+  "labels": {
+   "de": [
+    "Physiotherapie",
+    "physiotherapie"
+   ],
+   "en": [
+    "physiotherapy",
+    "physical therapy",
+    "specialism in physiotherapy"
+   ],
+   "es": [
+    "medicina física y rehabilitación",
+    "terapia física",
+    "fisioterapia",
+    "especialización en fisioterapia"
+   ],
+   "fr": [
+    "médecine physique et de réadaptation",
+    "physiothérapie"
+   ],
+   "pt": [
+    "medicina física e de reabilitação",
+    "fisioterapia"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/f4d1fce0-6d7f-4a5e-b317-2040b64758f2"
+ },
+ "skill:postgresql": {
+  "label_en": "PostgreSQL",
+  "labels": {
+   "de": [
+    "PostgreSQL"
+   ],
+   "en": [
+    "PostgreSQL",
+    "Postgres"
+   ],
+   "es": [
+    "PostgreSQL"
+   ],
+   "fr": [
+    "PostgreSQL"
+   ],
+   "pt": [
+    "PostgreSQL"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996"
+ },
+ "skill:powerpoint": {
+  "label_en": "use presentation software",
+  "labels": {
+   "de": [
+    "Präsentationssoftware verwenden"
+   ],
+   "en": [
+    "use presentation software",
+    "produce electronic presentations",
+    "apply presentation software",
+    "use presentation program",
+    "make use of presentation software",
+    "utilise presentation software",
+    "able to use presentation software",
+    "use slide show software",
+    "using presentation software"
+   ],
+   "es": [
+    "utilizar software para presentaciones"
+   ],
+   "fr": [
+    "utiliser un logiciel de présentation"
+   ],
+   "pt": [
+    "utilizar software de apresentação"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb"
+ },
+ "skill:pr": {
+  "label_en": "public relations",
+  "labels": {
+   "de": [
+    "Öffentlichkeitsarbeit",
+    "Public Relations"
+   ],
+   "en": [
+    "public relations",
+    "PR",
+    "PR, public image"
+   ],
+   "es": [
+    "relaciones públicas"
+   ],
+   "fr": [
+    "relations publiques"
+   ],
+   "pt": [
+    "relações públicas"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/5330b70e-16f5-43a7-a6de-18fd6a4bd063"
+ },
+ "skill:procurement": {
+  "label_en": "coordinate purchasing activities",
+  "labels": {
+   "de": [
+    "Einkaufstätigkeiten koordinieren"
+   ],
+   "en": [
+    "coordinate purchasing activities",
+    "control purchasing activities",
+    "coordination of purchasing activities",
+    "manage purchasing activities",
+    "coordinating purchasing activities",
+    "coordinate purchasing activity",
+    "sustain purchasing activities",
+    "preserve purchasing activities"
+   ],
+   "es": [
+    "coordinar actividades de compra",
+    "organizar las actividades de compra",
+    "programar las actividades de compra"
+   ],
+   "fr": [
+    "coordonner les activités d'achat"
+   ],
+   "pt": [
+    "coordenar atividades de compra"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/650f44e2-cb4c-41ba-9095-581fe6bea4b1"
+ },
+ "skill:product_management": {
+  "label_en": "plan product management",
+  "labels": {
+   "de": [
+    "Produktmanagement planen"
+   ],
+   "en": [
+    "plan product management",
+    "arrange product management",
+    "set up product management",
+    "planning product management",
+    "plan products management",
+    "plan production management",
+    "implement product management",
+    "timetable product management"
+   ],
+   "es": [
+    "planificar la gestión de productos"
+   ],
+   "fr": [
+    "planifier la gestion des produits"
+   ],
+   "pt": [
+    "planear a gestão de produtos"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/29fb886c-6be0-4e93-9ea1-232881f2092a"
+ },
+ "skill:project_management": {
+  "label_en": "project management",
+  "labels": {
+   "de": [
+    "Projektleitung"
+   ],
+   "en": [
+    "project management",
+    "project management activities",
+    "management of projects",
+    "fundamentals of programme management",
+    "managing of programmes",
+    "management of programmes",
+    "principles of programme management",
+    "managing of projects",
+    "fundamentals of project management",
+    "programme management activities",
+    "programme management",
+    "principles of project management"
+   ],
+   "es": [
+    "gestión de proyectos"
+   ],
+   "fr": [
+    "gestion de projets"
+   ],
+   "pt": [
+    "gestão de projetos"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388"
+ },
+ "skill:python": {
+  "label_en": "Python (computer programming)",
+  "labels": {
+   "de": [
+    "Python (Computerprogrammierung)",
+    "Python3000",
+    "Python prog",
+    "Python2",
+    "Python 3k",
+    "Py3K",
+    "Python3",
+    "Pyston"
+   ],
+   "en": [
+    "Python (computer programming)",
+    "Python3000",
+    "Python prog",
+    "Python2",
+    "Python 3k",
+    "Py3K",
+    "Python3",
+    "Pyston"
+   ],
+   "es": [
+    "Python (programación informática)",
+    "Python3000",
+    "Python prog",
+    "Python2",
+    "Python 3k",
+    "Py3K",
+    "Python3",
+    "Pyston"
+   ],
+   "fr": [
+    "Python (programmation informatique)",
+    "Python3000",
+    "Python prog",
+    "Python2",
+    "Python 3k",
+    "Py3K",
+    "Python3",
+    "Pyston"
+   ],
+   "pt": [
+    "Python (programação informática)",
+    "Python3000",
+    "Python prog",
+    "Python2",
+    "Python 3k",
+    "Py3K",
+    "Python3",
+    "Pyston"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d"
+ },
+ "skill:quality_control": {
+  "label_en": "oversee quality control",
+  "labels": {
+   "de": [
+    "Qualitätskontrolle beaufsichtigen"
+   ],
+   "en": [
+    "oversee quality control",
+    "supervise quality control",
+    "manage quality control",
+    "oversee quality controls",
+    "overseeing quality control",
+    "oversight of quality control",
+    "administer quality control",
+    "control quality control"
+   ],
+   "es": [
+    "supervisar el control de calidad"
+   ],
+   "fr": [
+    "surveiller le contrôle de la qualité"
+   ],
+   "pt": [
+    "supervisionar o controlo de qualidade"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/5d34adde-0b78-42b4-9d3d-69e9388d8398"
+ },
+ "skill:r_lang": {
+  "label_en": "R",
+  "labels": {
+   "de": [
+    "R"
+   ],
+   "en": [
+    "R"
+   ],
+   "es": [
+    "R"
+   ],
+   "fr": [
+    "R"
+   ],
+   "pt": [
+    "R"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b"
+ },
+ "skill:recruiting": {
+  "label_en": "recruit employees",
+  "labels": {
+   "de": [
+    "Mitarbeiter einstellen",
+    "Personal einstellen",
+    "Mitarbeiter suchen",
+    "Personal anwerben"
+   ],
+   "en": [
+    "recruit employees",
+    "recruit staff",
+    "recruit, select and employ kitchen staff",
+    "manage recruitment of employees",
+    "recruiting employees"
+   ],
+   "es": [
+    "contratar personal",
+    "contratar recursos humanos",
+    "seleccionar recursos humanos",
+    "seleccionar personal"
+   ],
+   "fr": [
+    "recruter des employés",
+    "embaucher les employés",
+    "embaucher le personnel",
+    "recruter le personnel"
+   ],
+   "pt": [
+    "recrutar trabalhadores",
+    "recrutar RH",
+    "recrutar pessoal",
+    "recrutar empregados",
+    "recrutar recursos humanos"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/496932f1-0b6b-4f73-9432-d95c7ddcd43b"
+ },
+ "skill:risk_management": {
+  "label_en": "risk management",
+  "labels": {
+   "de": [
+    "Risikomanagement"
+   ],
+   "en": [
+    "risk management",
+    "hazard manamagent",
+    "risk assessment",
+    "risk administration",
+    "risk governance"
+   ],
+   "es": [
+    "gestión de riesgos",
+    "establecimiento de riesgos",
+    "administración de riesgos"
+   ],
+   "fr": [
+    "gestion des risques"
+   ],
+   "pt": [
+    "gestão de riscos"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/6eff134b-e34f-4d6e-a6e8-5e47cf2228d0"
+ },
+ "skill:ruby": {
+  "label_en": "Ruby (computer programming)",
+  "labels": {
+   "de": [
+    "Ruby (Computerprogrammierung)",
+    "Ruby lang",
+    "Ruby-gnome2",
+    "Ruby prog"
+   ],
+   "en": [
+    "Ruby (computer programming)",
+    "Ruby lang",
+    "Ruby-gnome2",
+    "Ruby prog"
+   ],
+   "es": [
+    "Ruby (programación informática)",
+    "Ruby lang",
+    "Ruby-gnome2",
+    "Ruby prog"
+   ],
+   "fr": [
+    "Ruby (programmation informatique)",
+    "Ruby lang",
+    "Ruby-gnome2",
+    "Ruby prog"
+   ],
+   "pt": [
+    "Ruby (programação informática)",
+    "Ruby lang",
+    "Ruby-gnome2",
+    "Ruby prog"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3"
+ },
+ "skill:sales": {
+  "label_en": "sales activities",
+  "labels": {
+   "de": [
+    "Verkaufstätigkeiten"
+   ],
+   "en": [
+    "sales activities",
+    "sales operations",
+    "sales strategies",
+    "sales exercises",
+    "sales activity",
+    "selling activities",
+    "sales actions",
+    "a sales activity"
+   ],
+   "es": [
+    "actividades de venta"
+   ],
+   "fr": [
+    "activités de vente",
+    "activités commerciales"
+   ],
+   "pt": [
+    "atividades de venda"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/450de541-797a-4da0-9fe4-a81471c8047d"
+ },
+ "skill:sap": {
+  "label_en": "SAP R3",
+  "labels": {
+   "de": [
+    "SAP R3"
+   ],
+   "en": [
+    "SAP R3",
+    "SAP S/4 HANA",
+    "SAP R/2",
+    "SAP ERP 6.0: Enhancement Packages",
+    "SAP R/1",
+    "SAP ERP",
+    "SAP R/3 Enterprise Central Component",
+    "SAP R/3 Enterprise Edition",
+    "SAP R/3"
+   ],
+   "es": [
+    "SAP R3"
+   ],
+   "fr": [
+    "SAP R3"
+   ],
+   "pt": [
+    "SAP R3"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426"
+ },
+ "skill:sas": {
+  "label_en": "SAS language",
+  "labels": {
+   "de": [
+    "SAS language"
+   ],
+   "en": [
+    "SAS language"
+   ],
+   "es": [
+    "lenguaje de programación SAS (SAS language)"
+   ],
+   "fr": [
+    "SAS language"
+   ],
+   "pt": [
+    "SAS language"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93"
+ },
+ "skill:scala": {
+  "label_en": "Scala",
+  "labels": {
+   "de": [
+    "Scala"
+   ],
+   "en": [
+    "Scala"
+   ],
+   "es": [
+    "Scala"
+   ],
+   "fr": [
+    "Scala"
+   ],
+   "pt": [
+    "Scala"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6"
+ },
+ "skill:seo": {
+  "label_en": "search engine optimisation",
+  "labels": {
+   "de": [
+    "Suchmaschinenoptimierung",
+    "Suchmaschinenmarketing",
+    "SEM",
+    "Optimierung von Suchmaschinen",
+    "Suchmaschinen-Marketing",
+    "Search Marketing"
+   ],
+   "en": [
+    "search engine optimisation",
+    "Search marketing",
+    "search engine marketing",
+    "SEM"
+   ],
+   "es": [
+    "optimización de motores de búsqueda",
+    "marketing en los motores de búsqueda",
+    "optimización de la búsqueda",
+    "mercadotecnia en motores de búsqueda",
+    "optimización de motores"
+   ],
+   "fr": [
+    "optimisation des moteurs de recherche",
+    "référencement naturel",
+    "optimisation du positionnement dans les moteurs de recherche",
+    "SERP",
+    "marketing des moteurs de recherche",
+    "SEM",
+    "SEO",
+    "optimisation pour les moteurs de recherche",
+    "search engine optimisation"
+   ],
+   "pt": [
+    "otimização de motores de busca",
+    "otimização de motor de busca",
+    "otimização dos motores de busca",
+    "SEM",
+    "SEO",
+    "marketing dos motores de busca"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/eda4d727-4374-49af-ace4-118c7c906835"
+ },
+ "skill:social_media": {
+  "label_en": "social media management",
+  "labels": {
+   "de": [
+    "Social Media Management"
+   ],
+   "en": [
+    "social media management",
+    "computer media management",
+    "management of social media",
+    "handling of social media strategies"
+   ],
+   "es": [
+    "gestión de los medios sociales de comunicación",
+    "gestión de los medios sociales",
+    "gestión de las redes sociales",
+    "gestión de los social media",
+    "administración de las redes sociales"
+   ],
+   "fr": [
+    "gestion des réseaux sociaux",
+    "gestion des médias sociaux"
+   ],
+   "pt": [
+    "gestão das redes sociais"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/5303169c-75d6-4751-9136-a4b88343388c"
+ },
+ "skill:social_work": {
+  "label_en": "social work theory",
+  "labels": {
+   "de": [
+    "Theorien der Sozialarbeit"
+   ],
+   "en": [
+    "social work theory",
+    "social work theoretical framework",
+    "social work theories",
+    "apply social work theory to practice",
+    "fundamentals of social work",
+    "theoretical framework of social work",
+    "development and characteristics of social work"
+   ],
+   "es": [
+    "teoría del trabajo social",
+    "desarrollo y características del trabajo social",
+    "fundamentos del trabajo social",
+    "marco teórico del trabajo social"
+   ],
+   "fr": [
+    "théories du travail social"
+   ],
+   "pt": [
+    "teoria do trabalho social"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/0d9c959a-cdd4-41f7-aa82-5e2e25b27e3f"
+ },
+ "skill:special_education": {
+  "label_en": "special needs education",
+  "labels": {
+   "de": [
+    "Pädagogik für Menschen mit besonderen Bedürfnissen",
+    "Sonderpädagogik"
+   ],
+   "en": [
+    "special needs education",
+    "special-needs education",
+    "teaching methods for special needs students",
+    "teaching methods for special-needs students",
+    "teaching equipment for special needs students",
+    "teaching method for special needs students"
+   ],
+   "es": [
+    "educación especial",
+    "educación para necesidades especiales",
+    "educación de personas con necesidades especiales"
+   ],
+   "fr": [
+    "besoins éducatifs spéciaux"
+   ],
+   "pt": [
+    "ensino especial"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/ef1e63c9-f8c1-46ad-8c74-3cea311c9377"
+ },
+ "skill:spreadsheets": {
+  "label_en": "use spreadsheets software",
+  "labels": {
+   "de": [
+    "Tabellenkalkulationsprogramme verwenden",
+    "Tabellenkalkulationssoftware verwenden"
+   ],
+   "en": [
+    "use spreadsheets software",
+    "design spreadsheets",
+    "use spreadsheets program"
+   ],
+   "es": [
+    "utilizar software de hojas de cálculo"
+   ],
+   "fr": [
+    "utiliser un logiciel de tableur"
+   ],
+   "pt": [
+    "utilizar software de folha de cálculo"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be"
+ },
+ "skill:sql": {
+  "label_en": "SQL",
+  "labels": {
+   "de": [
+    "SQL",
+    "Informix 4GL/SQL",
+    "SEQUEL",
+    "Subquery"
+   ],
+   "en": [
+    "SQL",
+    "Informix 4GL/SQL",
+    "SEQUEL",
+    "Subquery"
+   ],
+   "es": [
+    "SQL",
+    "Informix 4GL/SQL",
+    "SEQUEL",
+    "Subquery"
+   ],
+   "fr": [
+    "SQL",
+    "Informix 4GL/SQL",
+    "SEQUEL",
+    "Subquery"
+   ],
+   "pt": [
+    "SQL",
+    "Informix 4GL/SQL",
+    "SEQUEL",
+    "Subquery"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742"
+ },
+ "skill:sqlserver": {
+  "label_en": "SQL Server",
+  "labels": {
+   "de": [
+    "SQL Server"
+   ],
+   "en": [
+    "SQL Server",
+    "SQL Server Enterprise Edition",
+    "Microsoft SQL Server Compact",
+    "Microsoft SQL Server",
+    "SQL Server Workgroup Edition",
+    "SQL Server 2005",
+    "SQL Server 2014",
+    "SQL Server Standard Edition",
+    "SQL Server 2012",
+    "SQL Server Web Edition",
+    "Azure SQL Database",
+    "SQL Server 2008",
+    "SQL Server Express Edition",
+    "SQL Server Developer Edition",
+    "MS SQL Server"
+   ],
+   "es": [
+    "SQL Server"
+   ],
+   "fr": [
+    "SQL Server"
+   ],
+   "pt": [
+    "SQL Server"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead"
+ },
+ "skill:statistics": {
+  "label_en": "statistics",
+  "labels": {
+   "de": [
+    "Statistik"
+   ],
+   "en": [
+    "statistics",
+    "use of statistics in performance of work",
+    "data analysis",
+    "data",
+    "stats",
+    "use of data",
+    "use of data in performance of work",
+    "statistical analysis",
+    "use of statistics"
+   ],
+   "es": [
+    "estadística"
+   ],
+   "fr": [
+    "statistiques"
+   ],
+   "pt": [
+    "estatística"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833"
+ },
+ "skill:strategy": {
+  "label_en": "strategic planning",
+  "labels": {
+   "de": [
+    "strategische Planung"
+   ],
+   "en": [
+    "strategic planning",
+    "strategic plan",
+    "strategic plans",
+    "tactical planning"
+   ],
+   "es": [
+    "planificación estratégica",
+    "proyección estratégica",
+    "plan estratégico"
+   ],
+   "fr": [
+    "planning stratégique",
+    "planification stratégique"
+   ],
+   "pt": [
+    "planeamento estratégico"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/949ced5f-7536-4614-ac60-563ffc91a2f2"
+ },
+ "skill:supply_chain": {
+  "label_en": "supply chain management",
+  "labels": {
+   "de": [
+    "Lieferkettenmanagement"
+   ],
+   "en": [
+    "supply chain management",
+    "supply chain oversight",
+    "management of a supply chain",
+    "supply chain regulation",
+    "supply chain managing",
+    "manage a supply chain",
+    "supply chain supervision",
+    "supply chain administration"
+   ],
+   "es": [
+    "gestión de la cadena de suministro"
+   ],
+   "fr": [
+    "gestion de la chaîne d’approvisionnement"
+   ],
+   "pt": [
+    "gestão da cadeia de abastecimento"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/f929c89e-c363-4132-a918-e021d57b307c"
+ },
+ "skill:swift": {
+  "label_en": "Swift (computer programming)",
+  "labels": {
+   "de": [
+    "Swift (Computerprogrammierung)"
+   ],
+   "en": [
+    "Swift (computer programming)"
+   ],
+   "es": [
+    "Swift (programación informática)"
+   ],
+   "fr": [
+    "Swift (programmation informatique)"
+   ],
+   "pt": [
+    "Swift (programação informática)"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a"
+ },
+ "skill:tax": {
+  "label_en": "tax legislation",
+  "labels": {
+   "de": [
+    "Steuerrecht"
+   ],
+   "en": [
+    "tax legislation",
+    "fiscal rules",
+    "fiscal regulations",
+    "tax regulations",
+    "tax laws",
+    "tax rules",
+    "tax statutes",
+    "fiscal laws",
+    "fiscal statutes"
+   ],
+   "es": [
+    "legislación fiscal",
+    "normativa fiscal",
+    "leyes fiscales"
+   ],
+   "fr": [
+    "législation fiscale",
+    "droit fiscal",
+    "règlementation fiscale"
+   ],
+   "pt": [
+    "legislação fiscal"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/d669af41-756c-48d9-a286-1443253f54b1"
+ },
+ "skill:typescript": {
+  "label_en": "TypeScript",
+  "labels": {
+   "de": [
+    "TypeScript"
+   ],
+   "en": [
+    "TypeScript"
+   ],
+   "es": [
+    "TypeScript"
+   ],
+   "fr": [
+    "TypeScript"
+   ],
+   "pt": [
+    "TypeScript"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68"
+ },
+ "skill:warehouse": {
+  "label_en": "warehouse operations",
+  "labels": {
+   "de": [
+    "Betrieb von Lagerhäusern"
+   ],
+   "en": [
+    "warehouse operations",
+    "principles and practices of warehouse operations",
+    "operations of warehouses",
+    "fundamental principles of warehouse operations",
+    "principles of warehouse operations",
+    "functions of warehouses",
+    "operations in warehouses",
+    "warehouse practices",
+    "paradigms of warehouse operations",
+    "warehouse functions",
+    "fundamentals of warehouse operations"
+   ],
+   "es": [
+    "operaciones en almacenes",
+    "operaciones en los depósitos"
+   ],
+   "fr": [
+    "opérations d'entreposage"
+   ],
+   "pt": [
+    "operações de armazéns"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/089ddb19-1c7a-43ff-ba64-070f7ce4787a"
+ },
+ "skill:word": {
+  "label_en": "use word processing software",
+  "labels": {
+   "de": [
+    "Textverarbeitungsprogramme verwenden",
+    "Textverarbeitungssoftware verwenden"
+   ],
+   "en": [
+    "use word processing software",
+    "use text processing program",
+    "using word processor",
+    "produce text files",
+    "use document processing program",
+    "make use of word processing software",
+    "use word processor",
+    "able to use using word processing software",
+    "apply word processing software",
+    "utilise word processing software",
+    "type text",
+    "use word processing"
+   ],
+   "es": [
+    "utilizar programas informáticos de tratamiento de texto"
+   ],
+   "fr": [
+    "utiliser un logiciel de traitement de texte"
+   ],
+   "pt": [
+    "utilizar «software» de processamento de texto"
+   ]
+  },
+  "type": "skill",
+  "uri": "http://data.europa.eu/esco/skill/81633a44-f1db-4a01-a940-804c6905e330"
+ }
+}

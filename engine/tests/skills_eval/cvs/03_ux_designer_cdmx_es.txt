@@ -1,0 +1,19 @@
+Persona Ejemplo Tres
+Diseñador UX/UI
+Ciudad de México
+
+Sobre mí
+Diseñador de producto con 5 años de experiencia en investigación de usuarios, wireframes y prototipado en Figma.
+He creado sistemas de diseño para apps móviles y web, y colaboro con equipos de ingeniería en metodología ágil.
+
+Experiencia
+Diseñador UX/UI Senior, Startup de Movilidad (2022 - hoy)
+- Entrevistas con usuarios y pruebas de usabilidad.
+- Diseño de interacción y arquitectura de información para la app iOS y Android.
+- Mantenimiento del design system en Figma.
+
+Diseñador Gráfico, Estudio Creativo (2019 - 2022)
+- Branding, ilustración y piezas para redes sociales con Adobe Illustrator y Photoshop.
+
+Herramientas: Figma, FigJam, Adobe XD, Photoshop, Illustrator, Miro, Maze
+Idiomas: Español nativo, inglés avanzado

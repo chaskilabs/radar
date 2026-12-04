@@ -1,0 +1,40 @@
+/* Atlas prototypes (?proto=1 only). Loaded after t-atlas.css. */
+
+/* ---------- prototype 1: "Dónde te aceptan" globe. Without script, WebGL or a wide screen, only the
+   list shows (it is the content, not decoration). */
+.globe-sec {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 24px 56px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 28px 40px;
+}
+.globe-box { display: none; }
+/* where the globe will run, its square is reserved from the first paint, so nothing moves when it starts
+   (no layout shift); if WebGL or the data fails, the script adds .globe-off and the list takes the row */
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .globe-sec { grid-template-columns: 440px minmax(0, 1fr); }
+  .globe-box { display: block; width: 440px; aspect-ratio: 1; }
+  .globe-sec.globe-off { grid-template-columns: minmax(0, 1fr); }
+  .globe-off .globe-box { display: none; }
+}
+.globe-canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s ease; }
+.globe-on .globe-canvas { opacity: 1; }
+.globe-cap { margin: 0 0 12px; font: 400 12.5px/1.4 var(--mono); color: var(--quiet); }
+.globe-h { margin: 0; font: 400 clamp(32px, 3.4vw, 44px)/1.05 var(--display); letter-spacing: -0.015em; color: var(--ink); }
+.globe-note { margin: 10px 0 18px; font-size: 14.5px; color: var(--meta); max-width: 36em; }
+.globe-list { columns: 2; column-gap: 40px; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--gold); }
+.globe-list li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); break-inside: avoid; font-size: 15px; color: var(--text); }
+.globe-list .gl-n { font: 400 13px/1.6 var(--mono); color: var(--meta); }
+@media (max-width: 700px) {
+  .globe-sec { padding: 8px 16px 28px; }
+  .globe-list { columns: 1; }
+}
+
+/* ---------- prototype 2: painterly dissolve. The canvas sits over the sharp <picture>; while it runs it
+   replaces the CSS soften and melt (the text, caption and frame keep their CSS timing). */
+.gl-canvas { position: absolute; inset: 0; z-index: -2; display: block; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+.plate.gl-on picture.sharp, .plate.gl-on::before { animation: none !important; }
+.plate.gl-on::before { opacity: 0; }

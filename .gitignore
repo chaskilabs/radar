@@ -1,0 +1,9 @@
+engine/data/
+dist/
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+web/static/atlas/
+.pytest_cache/
+*.pyc

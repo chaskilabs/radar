@@ -1,0 +1,202 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "22d85a56-5500-40a5-9913-c98558d77f41",
+   "title": "Account Executive",
+   "department": "Go To Market",
+   "team": "Sales ",
+   "employmentType": "FullTime",
+   "location": "Remote (US)",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-07-16T17:20:31.928+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "United States"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/openrouter/22d85a56-5500-40a5-9913-c98558d77f41",
+   "applyUrl": "https://jobs.ashbyhq.com/openrouter/22d85a56-5500-40a5-9913-c98558d77f41/application",
+   "descriptionHtml": "<h2><strong>About OpenRouter</strong></h2><p style=\"min-height:1.5em\">OpenRouter is the open AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power some of the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.</p><p style=\"min-height:1.5em\">As enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs acros",
+   "descriptionPlain": "ABOUT OPENROUTER\n\nOpenRouter is the open AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power some of the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.\n\nAs enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs across research, product, and production workloads.\n\n\n\nABOUT THE ROLE\n\nAs an Account Ex",
+   "compensation": {
+    "compensationTierSummary": "$280K – $300K",
+    "scrapeableCompensationSalarySummary": "$280K - $300K",
+    "compensationTiers": [
+     {
+      "id": "d0d81295-6889-405e-86f3-738d7528cccd",
+      "tierSummary": "Compensation reflects OTE range $280K – $300K",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "a040a373-c3dc-4f3f-b3ab-16d9e26c7650",
+        "summary": "Compensation reflects OTE range $280K – $300K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 280000,
+        "maxValue": 300000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 280000,
+      "maxValue": 300000
+     }
+    ]
+   }
+  },
+  {
+   "id": "dcc05e06-39fa-4860-a50c-5e2f8d57263a",
+   "title": "Software Engineer, Developer Products",
+   "department": "Engineering",
+   "team": "Engineering",
+   "employmentType": "FullTime",
+   "location": "Remote (US)",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-03T19:00:54.171+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "United States"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/openrouter/dcc05e06-39fa-4860-a50c-5e2f8d57263a",
+   "applyUrl": "https://jobs.ashbyhq.com/openrouter/dcc05e06-39fa-4860-a50c-5e2f8d57263a/application",
+   "descriptionHtml": "<h1><strong>About OpenRouter</strong></h1><p style=\"min-height:1.5em\">OpenRouter is the leading AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.</p><p style=\"min-height:1.5em\">As enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs across res",
+   "descriptionPlain": "ABOUT OPENROUTER\n\nOpenRouter is the leading AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.\n\nAs enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs across research, product, and production workloads.\n\n\n\n\nABOUT THE ROLE\n\nWe're hiring a Softw",
+   "compensation": {
+    "compensationTierSummary": "$215K – $285K • Offers Equity",
+    "scrapeableCompensationSalarySummary": "$215K - $285K",
+    "compensationTiers": [
+     {
+      "id": "30de99e0-df07-4970-9183-cb20fa2e93e1",
+      "tierSummary": "$215K – $285K • Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "44989e8a-a265-413c-bc0a-acf84aca6fe3",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "110472ff-1c53-4828-81fc-61969b841665",
+        "summary": "$215K – $285K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 215000,
+        "maxValue": 285000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 215000,
+      "maxValue": 285000
+     }
+    ]
+   }
+  },
+  {
+   "id": "58dd70b9-f387-4ba1-8bee-1033f91e76ee",
+   "title": "AI Provider Operations & Support Engineer",
+   "department": "Engineering",
+   "team": "Engineering",
+   "employmentType": "FullTime",
+   "location": "Remote (US)",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-01-29T19:44:21.771+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "United States"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/openrouter/58dd70b9-f387-4ba1-8bee-1033f91e76ee",
+   "applyUrl": "https://jobs.ashbyhq.com/openrouter/58dd70b9-f387-4ba1-8bee-1033f91e76ee/application",
+   "descriptionHtml": "<h2><strong>About OpenRouter</strong></h2><p style=\"min-height:1.5em\">OpenRouter is the open AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power some of the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.</p><p style=\"min-height:1.5em\">As enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs acros",
+   "descriptionPlain": "ABOUT OPENROUTER\n\nOpenRouter is the open AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power some of the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.\n\nAs enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs across research, product, and production workloads.\n\n\n\n\nABOUT THE ROLE\n\nOpenRouter is a",
+   "compensation": {
+    "compensationTierSummary": "$215K – $280K • Offers Equity",
+    "scrapeableCompensationSalarySummary": "$215K - $280K",
+    "compensationTiers": [
+     {
+      "id": "86d4b891-6510-4582-a475-a26b8a902610",
+      "tierSummary": "$215K – $280K • Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "d4049e27-d76d-4a54-b6e3-daf46d8f83c1",
+        "summary": "$215K – $280K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 215000,
+        "maxValue": 280000
+       },
+       {
+        "id": "23ed7d81-7a86-4e28-84c7-8048e8bf5698",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 215000,
+      "maxValue": 280000
+     },
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "totalCount": 2
+ },
+ "result": [
+  {
+   "id": "251",
+   "jobOpeningName": "Event Manager, Upper Bound ",
+   "departmentId": "18776",
+   "departmentLabel": "Department: Events & Hosting",
+   "employmentStatusLabel": "Full-Time Permanent",
+   "employmentType": null,
+   "location": {
+    "city": "Edmonton",
+    "state": "Alberta"
+   },
+   "atsLocation": {
+    "country": null,
+    "state": null,
+    "province": null,
+    "city": null
+   },
+   "isRemote": null,
+   "locationType": "2"
+  },
+  {
+   "id": "252",
+   "jobOpeningName": "Product Owner, Startups",
+   "departmentId": "18692",
+   "departmentLabel": "Department:  Startups",
+   "employmentStatusLabel": "Full-Time Permanent",
+   "employmentType": null,
+   "location": {
+    "city": "Edmonton",
+    "state": "Alberta"
+   },
+   "atsLocation": {
+    "country": null,
+    "state": null,
+    "province": null,
+    "city": null
+   },
+   "isRemote": null,
+   "locationType": "2"
+  }
+ ]
+}

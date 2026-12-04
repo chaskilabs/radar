@@ -1,0 +1,10 @@
+[Unit]
+Description=radar daily DB snapshot at 04:30 UTC
+
+[Timer]
+OnCalendar=*-*-* 04:30:00 UTC
+RandomizedDelaySec=10min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

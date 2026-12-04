@@ -1,0 +1,26 @@
+Copyright (c) 2026 Chaski Labs. All rights reserved.
+
+This repository is published so that its source code can be read and evaluated. It is NOT open source.
+
+Permitted: viewing and reading the source code on GitHub, and forking it on GitHub only to the extent
+GitHub's Terms of Service require for public repositories.
+
+Not permitted without prior written permission from Chaski Labs (hello@chaskilabs.com):
+  1. Using, running, hosting or deploying this software or any part of it, for any purpose.
+  2. Copying, reproducing, modifying, translating or creating derivative works of it, including its
+     data files, taxonomies, rules, evaluation sets, prompts, designs and page templates.
+  3. Distributing, sublicensing, selling or otherwise making it available to third parties.
+  4. Using it, in whole or in part, to build, train, evaluate or operate a competing product or service,
+     including job search engines, job aggregators and CV matching services.
+
+No license or other right is granted by implication, estoppel or otherwise, except as stated above.
+
+Third-party components keep their own licenses and are not covered by this notice:
+  - pdf.js (web/static/pdfjs), Apache License 2.0, Mozilla Foundation.
+  - tesseract.js, tesseract.js-core and tessdata models (web/static/ocr), Apache License 2.0.
+  - Fonts under web/static (see LICENSE-fonts-OFL.txt), SIL Open Font License 1.1.
+  - ESCO classification data used to build engine/skills, CC BY 4.0, European Commission.
+  - Public-domain paintings downloaded by web/tools/atlas_download.py (not stored in this repository).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL
+CHASKI LABS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.

@@ -1,0 +1,184 @@
+# Item metadata for matching (skillmatch step 5c): id | flags | implied ids
+# flags: "broad" = a generic, weakly discriminating skill that phase 2 should down-weight (it appears in many ads
+#        of every family and annotators often treat it as generic). Extraction is unchanged.
+# implied ids (comma-separated): parent skills a CV earns credit for when it has this one (postgresql -> sql).
+#        Data only: extraction never adds implied ids. Keep it shallow (one hop); phase 2 may follow chains.
+
+# ---- broad
+process_improvement | broad |
+business_development | broad |
+customer_service | broad |
+sales | broad |
+project_management | broad |
+stakeholder_mgmt | broad |
+data_analysis | broad |
+ai | broad |
+consulting | broad |
+compliance | broad |
+computer_skills | broad |
+ms_office | broad |
+negotiation | broad |
+office_admin | broad |
+risk_management | broad |
+strategy | broad |
+digital_marketing | broad |
+agile | broad |
+
+# ---- databases -> SQL / NoSQL
+postgresql | | sql,databases
+mysql | | sql,databases
+sqlserver | | sql,databases
+oracle_db | | sql,databases
+sqlite | | sql,databases
+plsql | | sql,oracle_db
+tsql | | sql,sqlserver
+clickhouse | | sql,databases
+duckdb | | sql
+bigquery | | sql,data_warehouse,gcp
+redshift | | sql,data_warehouse,aws
+snowflake | | sql,data_warehouse
+mongodb | | nosql,databases
+cassandra | | nosql,databases
+dynamodb | | nosql,aws
+redis | | nosql,caching
+neo4j | | nosql
+elasticsearch | | search_eng
+oracle_dba | | oracle_db,databases
+
+# ---- languages / frameworks
+react | | javascript,frontend_dev
+react_native | | react,javascript,mobile_dev
+nextjs | | react,javascript,frontend_dev
+vue | | javascript,frontend_dev
+angular | | typescript,javascript,frontend_dev
+svelte | | javascript,frontend_dev
+jquery | | javascript
+redux | | react,javascript
+nodejs | | javascript,backend_dev
+deno | | typescript,javascript
+typescript | | javascript
+django | | python,backend_dev
+flask | | python,backend_dev
+fastapi | | python,backend_dev
+pandas | | python,data_analysis
+numpy | | python
+spring | | java,backend_dev
+hibernate | | java,orm
+rails | | ruby,backend_dev
+laravel | | php,backend_dev
+symfony | | php,backend_dev
+dotnet_blazor | | dotnet,csharp
+flutter | | dart,mobile_dev
+swiftui | | swift,ios
+jetpack_compose | | kotlin,android
+ios | | mobile_dev
+android | | mobile_dev
+xamarin | | csharp,mobile_dev
+ionic | | mobile_dev
+tailwind | | css
+bootstrap | | css
+graphql | | rest_api
+tsql | | sql
+r_lang | | statistics
+
+# ---- data / ML
+pytorch | | machine_learning,deep_learning,python
+tensorflow | | machine_learning,deep_learning
+sklearn | | machine_learning,python
+xgboost | | machine_learning
+huggingface | | machine_learning,nlp
+langchain | | llm,python
+opencv | | computer_vision
+deep_learning | | machine_learning
+nlp | | machine_learning
+computer_vision | | machine_learning
+reinforcement_learning | | machine_learning
+recommender | | machine_learning
+llm | | ai
+machine_learning | | ai
+mlops | | machine_learning
+spark | | bigdata
+databricks | | spark,bigdata
+airflow | | etl,data_engineering
+dbt | | sql,etl,analytics_eng
+fivetran | | etl
+etl | | data_engineering
+tableau | | data_visualization,bi
+powerbi | | data_visualization,bi
+looker | | data_visualization,bi
+qlik | | data_visualization,bi
+metabase | | data_visualization,bi
+
+# ---- cloud / devops
+aws_services | | aws
+azure_services | | azure
+gcp_services | | gcp
+aws | | cloud_computing
+azure | | cloud_computing
+gcp | | cloud_computing
+kubernetes | | docker,devops_practices
+terraform | | iac
+jenkins | | cicd
+github_actions | | cicd,github
+github | | git
+
+# ---- business tools
+salesforce | | crm
+hubspot | | crm
+pipedrive | | crm
+excel | | spreadsheets,ms_office
+google_sheets | | spreadsheets
+powerpoint | | ms_office
+word | | ms_office
+outlook | | ms_office
+sap | | erp_generic
+oracle_erp | | erp_generic
+dynamics | | erp_generic
+odoo | | erp_generic
+netsuite | | erp_generic,accounting
+google_ads | | sem,paid_media
+meta_ads | | paid_media,social_media
+figma | | ui_design
+adobe_xd | | ui_design
+sketch | | ui_design
+photoshop | | adobe_cc
+illustrator | | adobe_cc
+indesign | | adobe_cc
+after_effects | | adobe_cc,motion_design
+premiere | | adobe_cc
+
+# ---- methods / domains
+scrum | | agile
+kanban | | agile
+six_sigma | | lean
+tdd | | unit_testing
+selenium | | test_automation
+cypress | | test_automation
+ifrs | | accounting
+gaap | | accounting
+ap | | accounting
+ar | | accounting
+general_ledger | | accounting,bookkeeping
+month_end | | accounting
+bookkeeping | | accounting
+fpa | | financial_analysis
+financial_modeling | | financial_analysis
+cold_calling | | prospecting
+prospecting | | lead_generation
+b2b_sales | | sales
+b2c_sales | | sales
+field_sales | | sales
+deal_closing | | sales
+seo_tools | | seo
+wms | | warehouse
+picking | | warehouse
+lesson_planning | | teaching
+classroom_mgmt | | teaching
+medication_admin | | nursing,patient_care
+vital_signs | | patient_care
+wound_care | | nursing
+phlebotomy | | laboratory
+pmp | | project_management
+quarkus | | java,backend_dev
+fullstack_dev | | frontend_dev,backend_dev
+integration_testing | | test_automation

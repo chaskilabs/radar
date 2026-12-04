@@ -1,0 +1,1262 @@
+[
+{
+"id": "ashby:airwallex:b2187af7-8fc3-4429-a866-1b45fa065349",
+"title": "Director, SME, Sweden",
+"department": "SME & Growth Business",
+"company": "Airwallex",
+"lang": "en"
+},
+{
+"id": "greenhouse:goatgroup:4741495005",
+"title": "Marketing Engineer I",
+"department": "Marcom",
+"company": "GOAT Group",
+"lang": "en"
+},
+{
+"id": "ashby:antares:5bfb3e86-ddef-4025-9283-188e865c4d49",
+"title": "Senior Test Engineer - Space",
+"department": "Space",
+"company": "Antares",
+"lang": "en"
+},
+{
+"id": "greenhouse:btgpactual:6251961004",
+"title": "Especialista de Vida B2C",
+"department": "SALES & PERFORMANCE - 59351",
+"company": "BTG Pactual",
+"lang": "pt"
+},
+{
+"id": "greenhouse:inter:4738998005",
+"title": "DATA ENGINEER III | DATA & AI PLATFORM GLOBAL MG",
+"department": "INTER - DATA & AI PLATFORM GLOBAL MG",
+"company": "Inter Carreiras",
+"lang": "pt"
+},
+{
+"id": "ashby:uipath:5b4163c3-4911-4fcc-acf0-cddc37778a9f",
+"title": "Technical Account Manager - Federal",
+"department": "Services",
+"company": "UiPath",
+"lang": "en"
+},
+{
+"id": "greenhouse:talkspacetherapist:5585681004",
+"title": "Wisconsin - Contract Therapist",
+"department": "Clinical - Independent Contract (1099)",
+"company": "Talkspace Therapy",
+"lang": "en"
+},
+{
+"id": "greenhouse:stone:8219927003",
+"title": "Executivo(a) Comercial Externo | Teresina/PI",
+"department": "Comercial",
+"company": "Stone - Linkedin",
+"lang": "pt"
+},
+{
+"id": "teamtailor:pret:8239321",
+"title": "Shift Leader - Front of House",
+"department": "Pret Shop Team",
+"company": "K&Z Holdings - Pret A Manger",
+"lang": "en"
+},
+{
+"id": "greenhouse:lonestarcircleofcare:4014055009",
+"title": "Child and Adult Therapist - LCSW/LPC",
+"department": "Provider/Clinician ",
+"company": "Lone Star Circle of Care",
+"lang": "en"
+},
+{
+"id": "greenhouse:inmobi:7977028",
+"title": "Senior Manager - Product Marketing – Ads Representation Business",
+"department": "Abhay Singhal (Exchange Product,Product Marketing and Solution Engineering Team)",
+"company": "InMobi",
+"lang": "en"
+},
+{
+"id": "teamtailor:knowmadmood:8608669",
+"title": "Gerente comercial",
+"department": "Comunidad Comercial",
+"company": "knowmad mood",
+"lang": "es"
+},
+{
+"id": "teamtailor:ingeteam:7041767",
+"title": "HEALTH AND SAFETY PLANT LEAD",
+"department": "General Services",
+"company": "Ingeteam",
+"lang": "es"
+},
+{
+"id": "greenhouse:agibank:5493742008",
+"title": "Supervisor de Atendimento ao Cliente - Campinas/SP",
+"department": "Plataforma de Atendimento",
+"company": "Agibank",
+"lang": "pt"
+},
+{
+"id": "greenhouse:cloudflare:8219758",
+"title": "Deal Desk Manager, APAC",
+"department": "Accounting and Finance",
+"company": "Cloudflare",
+"lang": "en"
+},
+{
+"id": "teamtailor:ingeteam:8540032",
+"title": "BECA REMUNERADA ADMINISTRATIVO/A",
+"department": "Manufacturing & Supply Chain Operations",
+"company": "Ingeteam",
+"lang": "es"
+},
+{
+"id": "lever:bfsaulhotels:4b57946d-2439-47e8-a052-61c9f212b0f5",
+"title": "FT Front Desk Agent- DoubleTree by Hilton Mclean Tysons, Weekly Pay",
+"department": "Front Office",
+"company": "Bfsaulhotels",
+"lang": "en"
+},
+{
+"id": "ashby:code-metal:dc50052e-a6c3-4858-b046-a8c1675c305d",
+"title": "Director of FP&A (Financial Planning & Analysis)",
+"department": "Operations",
+"company": "Code Metal",
+"lang": "en"
+},
+{
+"id": "teamtailor:leroymerlinspain:8813535",
+"title": "Vendedor/a Jardín Indefinido 40h Rotativo Tarragona",
+"department": "Área Negocio - Puestos Tienda (Vendedor / Reponedor / Logístico / ARC)",
+"company": "Leroy Merlin España",
+"lang": "es"
+},
+{
+"id": "greenhouse:rackner:4756336005",
+"title": "Senior Software Engineer-Top Secret",
+"department": "Engineering",
+"company": "Rackner",
+"lang": "en"
+},
+{
+"id": "recruitee:natuvion:2635871",
+"title": "Sales Administrative Support",
+"department": "Sales",
+"company": "Natuvion GmbH",
+"lang": "en"
+},
+{
+"id": "greenhouse:platformscience:6787020003",
+"title": "Banco de Talentos - Afirmativo para Mulheres",
+"department": "Brazil Mobility",
+"company": "Platform Science",
+"lang": "pt"
+},
+{
+"id": "recruitee:ballastnedam:2778883",
+"title": "Junior Project Engineer Wind",
+"department": "Ballast Nedam Wind & Marine",
+"company": "Ballast Nedam",
+"lang": "en"
+},
+{
+"id": "lever:ciandt:cae07a3b-b6bd-482d-a99f-4cdc949ef6e1",
+"title": "[Job-32836] Sr AI Developer | Java & Artificial Intelligence, Brazil",
+"department": "Prod_GU2",
+"company": "Ciandt",
+"lang": "pt"
+},
+{
+"id": "ashby:lambda:891ce8c8-3803-4f8b-b8f3-1d133b3f315d",
+"title": "Solution Engineering Manager",
+"department": "Sales & Marketing",
+"company": "Lambda",
+"lang": "en"
+},
+{
+"id": "greenhouse:cssmerge:8923980002",
+"title": "Director of Business Development - LATAM",
+"department": "Mining - Operations",
+"company": "ATOMS",
+"lang": "pt"
+},
+{
+"id": "greenhouse:unitedfirm:8445530002",
+"title": "Criminal Defense Attorney (Misdeneanor)",
+"department": "Criminal Defense",
+"company": "The United Firm | La Liga Defensora, APC",
+"lang": "en"
+},
+{
+"id": "workable:community-sports-partners:F4D46E80AE",
+"title": "Youth Soccer Coach Manager",
+"department": "Management",
+"company": "Community Sports Partners",
+"lang": "en"
+},
+{
+"id": "recruitee:easyapplyrekluti:2707418",
+"title": "INGENIERO DE INFRAESTRUCTURA Y SEGURIDAD ORACLE",
+"department": "ReKluti",
+"company": "Kruger NearShore LLC - Rekluti",
+"lang": "es"
+},
+{
+"id": "ashby:rehire:293ff648-122c-4eb7-8232-c9a5a03c65e0",
+"title": "Asesor comercial Hipotecario",
+"department": "Operations",
+"company": "Rehire",
+"lang": "es"
+},
+{
+"id": "teamtailor:qualacompany:8639571",
+"title": "CONSULTOR DE SELECCIÓN",
+"department": "Gestión Humana",
+"company": "Quala Internacional",
+"lang": "es"
+},
+{
+"id": "greenhouse:relativity:8960912002",
+"title": "Staff Fault Management & System Autonomy Engineer",
+"department": "Interplanetary",
+"company": "Relativity Space",
+"lang": "en"
+},
+{
+"id": "greenhouse:knowbe4:8796517002",
+"title": "Talent Acquisition Partner (Position located in Arlington, Virginia)",
+"department": "People Operations",
+"company": "KnowBe4",
+"lang": "en"
+},
+{
+"id": "greenhouse:instalilyai:4403400009",
+"title": "Recruiter, Sales",
+"department": "General and Administrative",
+"company": "INSTALILY.AI",
+"lang": "en"
+},
+{
+"id": "greenhouse:gympass:8949825002",
+"title": "Senior Product Designer | Engagement (Exclusiva para Pessoas com Deficiência)",
+"department": "Technology and Product",
+"company": "Wellhub",
+"lang": "pt"
+},
+{
+"id": "teamtailor:knowmadmood:8692433",
+"title": "DESARROLLADOR/A .NET",
+"department": "",
+"company": "knowmad mood",
+"lang": "es"
+},
+{
+"id": "teamtailor:puntonet:8325866",
+"title": "EJECUTIVO DE CALL CENTER - QUITO",
+"department": "ATENCIÓN AL CLIENTE",
+"company": "Puntonet S.A.",
+"lang": "es"
+},
+{
+"id": "ashby:airwallex:1c60c816-badc-426e-a6f0-8c7a1a0e253b",
+"title": "Talent Acquisition Partner, Product and Design",
+"department": "People & Talent",
+"company": "Airwallex",
+"lang": "en"
+},
+{
+"id": "greenhouse:cabify:8889458002",
+"title": "Manager de operaciones - Contact Center",
+"department": "Customer Experience & Operations",
+"company": "Cabify",
+"lang": "es"
+},
+{
+"id": "recruitee:kodland:2563064",
+"title": "Latam | Digital Creativity Tutor",
+"department": "LatAm",
+"company": "Kodland",
+"lang": "es"
+},
+{
+"id": "ashby:glinttglobal:b415eda6-3a5a-4e8a-8e52-a78b4c244e00",
+"title": "Account Manager (Banking)",
+"department": "Digital & Technology",
+"company": "Glinttglobal",
+"lang": "es"
+},
+{
+"id": "teamtailor:ingeteam:8088759",
+"title": "BECA EN SISTEMAS EMBEBIDOS Y SINCROFASORES",
+"department": "Business & Technical Activities",
+"company": "Ingeteam",
+"lang": "es"
+},
+{
+"id": "ashby:coram-ai:0995f65b-6b3e-4762-85d8-7afdcf7e45ce",
+"title": "HR Director and Business Partner",
+"department": "G&A",
+"company": "Coram Ai",
+"lang": "en"
+},
+{
+"id": "recruitee:baobabinsurancegmbh:2581896",
+"title": "Business Development Specialist (m/f/d)",
+"department": "Distribution",
+"company": "Baobab Insurance GmbH",
+"lang": "en"
+},
+{
+"id": "recruitee:easyapplyrekluti:2411381",
+"title": "ACCOUNT MANAGER QUITO",
+"department": "Sales",
+"company": "Kruger NearShore LLC - Rekluti",
+"lang": "es"
+},
+{
+"id": "teamtailor:knowmadmood:8788122",
+"title": "Líder Técnico IA | Arquitectura Software & Soluciones Empresariales",
+"department": "Hub AI Generative",
+"company": "knowmad mood",
+"lang": "es"
+},
+{
+"id": "greenhouse:capco:8128662",
+"title": "Técnico de Segurança do Trabalho - Híbrido 3x - Rio de Janeiro - RJ",
+"department": "Business Consulting",
+"company": "Capco",
+"lang": "pt"
+},
+{
+"id": "ashby:doctoralia-brasil:14b0d240-7f5e-4f1b-acc3-df764c046d39",
+"title": "Inside Sales Upsell - First Class",
+"department": "Doctoralia Brasil",
+"company": "Doctoralia Brasil",
+"lang": "pt"
+},
+{
+"id": "ashby:delinea:9e838678-126c-4e79-b2e8-e637d2329900",
+"title": "Advanced Support Engineer I",
+"department": "Technical Support",
+"company": "Delinea",
+"lang": "en"
+},
+{
+"id": "teamtailor:virtasant:8507852",
+"title": "Growth Engineer - SEO, SEM & AI Search",
+"department": "",
+"company": "Virtasant",
+"lang": "en"
+},
+{
+"id": "workable:commonwealth-medical-services:FAD2BA239B",
+"title": "Urologist - Rutland, Vermont",
+"department": "Health Care Provider",
+"company": "Commonwealth Medical Services",
+"lang": "en"
+},
+{
+"id": "teamtailor:innovamat:8661194",
+"title": "Sales Strategy - CDMX",
+"department": "",
+"company": "Innovamat",
+"lang": "es"
+},
+{
+"id": "greenhouse:helsing:5032474101",
+"title": "Mecanizador/a Senior y Responsable de Taller",
+"department": "Hardware",
+"company": "Helsing",
+"lang": "es"
+},
+{
+"id": "recruitee:easyapplyrekluti:2695899",
+"title": "ARQUITECTO DE SOFTWARE SENIOR",
+"department": "ReKluti",
+"company": "Kruger NearShore LLC - Rekluti",
+"lang": "es"
+},
+{
+"id": "ashby:vegatech:b0d32102-e3fb-44b6-94bf-f32be4784f66",
+"title": "Founding Implementation Manager",
+"department": "R&D",
+"company": "Vegatech",
+"lang": "en"
+},
+{
+"id": "ashby:camunda:56525bef-ab3c-4d4c-9811-333dcb381c7a",
+"title": "Senior Customer Success Enablement Business Partner",
+"department": "Revenue Operations",
+"company": "Camunda",
+"lang": "en"
+},
+{
+"id": "workable:side:2D65F15F66",
+"title": "Game Producer - Talent Pool (EU)",
+"department": "",
+"company": "Side",
+"lang": "en"
+},
+{
+"id": "teamtailor:knowmadmood:8825324",
+"title": "Architect IA | Java, Angular y Arquitecturas Cloud",
+"department": "Hub AI Generative",
+"company": "knowmad mood",
+"lang": "es"
+},
+{
+"id": "greenhouse:successacademycharterschool:5437596008",
+"title": "Leader, Cloud Engineering",
+"department": "Engineering & Automation",
+"company": "Success Academy Charter Schools",
+"lang": "en"
+},
+{
+"id": "greenhouse:justworks:8368766",
+"title": "Senior Director, Chief of Staff to the CEO",
+"department": "Corporate & Finance",
+"company": "Justworks",
+"lang": "en"
+},
+{
+"id": "greenhouse:formlabs:8414498",
+"title": "Workplace Experience Program Manager",
+"department": "People & Culture",
+"company": "Formlabs",
+"lang": "en"
+},
+{
+"id": "greenhouse:advancedtechnologyservices:4715707006",
+"title": "Técnico De Mantenimiento Predictivo",
+"department": "Maintenance Technician",
+"company": "Advanced Technology Services",
+"lang": "es"
+},
+{
+"id": "workable:futurex:3909B269E4",
+"title": "Arquitecto de Soluciones (Solutions Architect II)",
+"department": "",
+"company": "Futurex",
+"lang": "es"
+},
+{
+"id": "teamtailor:airtificial:8675946",
+"title": "Facility Manager Junior",
+"department": "INF - Environment & Energy",
+"company": "AIRTIFICIAL",
+"lang": "es"
+},
+{
+"id": "workable:metova:A98298524B",
+"title": "Representante de ventas B2B en Aguascalientes",
+"department": "Sales",
+"company": "Metova",
+"lang": "es"
+},
+{
+"id": "teamtailor:puntonet:8627031",
+"title": "LIDER DE AGENDAMIENTO - GYE",
+"department": "TÉCNICA",
+"company": "Puntonet S.A.",
+"lang": "es"
+},
+{
+"id": "ashby:clarasight:b109e8d7-7ce9-494e-8a80-673cf6c8b433",
+"title": "Lead, Forward Deployed Engineering",
+"department": "Engineering",
+"company": "Clarasight",
+"lang": "en"
+},
+{
+"id": "ashby:writer:02acc8ae-76ae-41c5-b5b0-f0b7d6bfd3fc",
+"title": "Senior AI transformation lead (Central)",
+"department": "Delivery & customer success",
+"company": "Writer",
+"lang": "en"
+},
+{
+"id": "greenhouse:wpp:8634054002",
+"title": "Burson | Account Executive (GCI Health), Japan",
+"department": "Medical & Healthcare",
+"company": "WPP",
+"lang": "en"
+},
+{
+"id": "ashby:lendable:47c4e5a2-5c4a-4dc1-8869-10019f51b4b4",
+"title": "Senior Growth Manager",
+"department": "Growth & Analytics",
+"company": "Lendable",
+"lang": "en"
+},
+{
+"id": "lever:despegar:7f51a28c-a6e1-4333-9710-6907e586ef54",
+"title": "Agente de Viagem Front/Back",
+"department": "Operaciones",
+"company": "Despegar",
+"lang": "pt"
+},
+{
+"id": "greenhouse:block:5251731008",
+"title": "Senior Manager, Strategic Finance, Sales",
+"department": "30421 Foundational - Guidance - Strategic Finance",
+"company": "Block",
+"lang": "en"
+},
+{
+"id": "ashby:holywater:3627a78f-08ac-4fd9-885a-53fef73bb401",
+"title": "Digital Creator / AI Artist",
+"department": "Content",
+"company": "Holywater",
+"lang": "pt"
+},
+{
+"id": "ashby:lexroom:3a22c39f-d4ff-4cce-8316-cfae12628140",
+"title": "Security & Compliance Lead",
+"department": "Tech",
+"company": "Lexroom",
+"lang": "en"
+},
+{
+"id": "workable:access-services:F63B651C98",
+"title": "Lifesharing Provider for Adults w/ Intellectual Disabilities, Schuylkill Region",
+"department": "",
+"company": "Access Services",
+"lang": "en"
+},
+{
+"id": "greenhouse:quintoandar:4486042009",
+"title": "Grupo QuintoAndar | Especialista de Auditoria Interna com foco em Data Analytics",
+"department": "FinOps",
+"company": "Grupo QuintoAndar",
+"lang": "pt"
+},
+{
+"id": "teamtailor:groupeetam:8685106",
+"title": "Reponedor/a Textil Rambla (refuerzo)",
+"department": "Magasins Etam Espagne",
+"company": "Groupe ETAM",
+"lang": "es"
+},
+{
+"id": "ashby:gallatin:72a48a00-fd2b-4cdc-8ad0-38ae79e361c6",
+"title": "Governance, Risk & Compliance (GRC) Analyst",
+"department": "Engineering",
+"company": "Gallatin",
+"lang": "en"
+},
+{
+"id": "greenhouse:databricks:8860669002",
+"title": "Director, Event Techology",
+"department": "Marketing",
+"company": "Databricks",
+"lang": "en"
+},
+{
+"id": "ashby:bland:681dfcda-f016-4bda-826e-7e813fae0083",
+"title": "Machine Learning Researcher, Multimodal LLMs",
+"department": "Engineering",
+"company": "Bland",
+"lang": "en"
+},
+{
+"id": "greenhouse:ennoblecare:4724866006",
+"title": "Hospice Social Worker (Dayton, OH)",
+"department": "Hospice - Direct Care",
+"company": "Ennoble Care",
+"lang": "en"
+},
+{
+"id": "teamtailor:hesperiaworld:8097404",
+"title": "Jefe de Partida Cocina - Secrets Lanzarote Resort & Spa",
+"department": "Cocina",
+"company": "Hesperia World",
+"lang": "es"
+},
+{
+"id": "greenhouse:exame:6225717004",
+"title": "Analista de Business Analytics Sênior",
+"department": "BI - 63228",
+"company": "Exame | Saint Paul",
+"lang": "pt"
+},
+{
+"id": "lever:ninjavan:5f5944a2-0bd2-4d28-bdfc-641e922acf5f",
+"title": "Sales Executive (B2B / Logistics)  เจ้าหน้าที่ฝ่ายขาย (B2B)",
+"department": "B2B",
+"company": "Ninjavan",
+"lang": "en"
+},
+{
+"id": "workable:itecor:417F96D9F4",
+"title": "Join us in Mexico",
+"department": "",
+"company": "Itecor",
+"lang": "es"
+},
+{
+"id": "ashby:skalar:537f03e6-8b01-44e8-a634-7039aa537060",
+"title": "Senior Software Engineer (w/m/d)",
+"department": "Engineering",
+"company": "Skalar",
+"lang": "en"
+},
+{
+"id": "greenhouse:c6bank:4758841005",
+"title": "Pessoa Arquiteta Corporativa | Enterprise Architect",
+"department": "TECNOLOGIA E PRODUTOS ",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "greenhouse:xpinc:8904162002",
+"title": "Coordenador(a) de Parcerias Estratégicas | Live Marketing",
+"department": "Branding & Communication",
+"company": "XP Inc.",
+"lang": "pt"
+},
+{
+"id": "teamtailor:horse:8470480",
+"title": "Internship Beca Coordinador del Plan de Durabilidad I Supply Chain",
+"department": "Supply Chain",
+"company": "Horse Powertrain",
+"lang": "es"
+},
+{
+"id": "greenhouse:fairsteadescllc:5133249008",
+"title": "Assistant Community Manager (Bilingual) - Affordable Housing",
+"department": "Operations - Site",
+"company": "Fairstead ESC LLC",
+"lang": "en"
+},
+{
+"id": "greenhouse:c6bank:4684488005",
+"title": "Pessoa Assessora de Investimentos Pleno | Assessoria PJ",
+"department": "INVESTIMENTOS",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "greenhouse:spacex:8893008002",
+"title": "Global Supply Manager, Software",
+"department": "Purchasing",
+"company": "SpaceX",
+"lang": "en"
+},
+{
+"id": "teamtailor:knowmadmood:8667578",
+"title": "Responsable Desarrollo de Negocio – AI for Software Engineering",
+"department": "Desarrollo de negocio",
+"company": "knowmad mood",
+"lang": "es"
+},
+{
+"id": "recruitee:joinready:2665209",
+"title": "LT Data Integration Engineer + Inglés",
+"department": "NTT",
+"company": "Join ready",
+"lang": "es"
+},
+{
+"id": "greenhouse:trace3:8175578",
+"title": "Director, Digital Consulting | Enterprise Architecture",
+"department": "Modern Infrastructure",
+"company": "Trace3",
+"lang": "en"
+},
+{
+"id": "greenhouse:quintoandar:4400445009",
+"title": "Grupo QuintoAndar | Supervisor(a) de Operações – Canais Críticos",
+"department": "Post Contract B2C",
+"company": "Grupo QuintoAndar",
+"lang": "pt"
+},
+{
+"id": "teamtailor:knowmadmood:8592598",
+"title": "Project Manager (Administración pública) - Hibrido A Coruña",
+"department": "Comunidad Project Manager",
+"company": "knowmad mood",
+"lang": "es"
+},
+{
+"id": "greenhouse:btgpactual:6268411004",
+"title": "Coordenador de Finanças | Gerencial Commodities",
+"department": "G&O - BACK OFFICE - 69637",
+"company": "BTG Pactual",
+"lang": "pt"
+},
+{
+"id": "greenhouse:northpointtechnology:8925753002",
+"title": "Linux Systems Engineer (Top Secret/SCI with agreement to obtain CI Poly Clearance Required)",
+"department": "Project X",
+"company": "North Point Technology",
+"lang": "en"
+},
+{
+"id": "greenhouse:btgpactual:5985085004",
+"title": "Analista de Operações | Cessão de Crédito",
+"department": "OPERATIONS - 11066",
+"company": "BTG Pactual",
+"lang": "pt"
+},
+{
+"id": "greenhouse:ifoodcarreiras:8950210002",
+"title": "Gerente de Business Development",
+"department": "PROSUS TOQAN ROUTER | BU FINT",
+"company": "iFood",
+"lang": "pt"
+},
+{
+"id": "teamtailor:groupeetam:8704340",
+"title": "Vendedor.a Artea Bilbao 20h/sem Campaña de Navidad",
+"department": "Magasins Etam Espagne",
+"company": "Groupe ETAM",
+"lang": "es"
+},
+{
+"id": "ashby:rehire:575a1dd4-f438-4fb4-a3ca-45c2a21ca9bb",
+"title": "Gerente de Cuentas– (El Salvador)",
+"department": "Operations",
+"company": "Rehire",
+"lang": "es"
+},
+{
+"id": "teamtailor:hesperiaworld:8354444",
+"title": "Prácticas Agente de Reservas - Hyatt Regency Barcelona Tower",
+"department": "Reservas",
+"company": "Hesperia World",
+"lang": "es"
+},
+{
+"id": "ashby:levelpath:05f30191-528e-43f0-8dff-fe37d08c9992",
+"title": "Solutions Consultant (Chicago)",
+"department": "GTM",
+"company": "Levelpath",
+"lang": "en"
+},
+{
+"id": "greenhouse:spin:4747259005",
+"title": "Experimentation Specialist",
+"department": "00 - Departamento Genérico - Seleccionar está opción roles de Marzo 2026 en adelante",
+"company": "Spin - Job Board External",
+"lang": "es"
+},
+{
+"id": "ashby:rehire:4bc2dd95-dd99-4e3b-9844-6e1b2a1e85ca",
+"title": "Strategy Lead – Líder de Estrategia (El Salvador)",
+"department": "Digital Marketing & Graphic Design",
+"company": "Rehire",
+"lang": "es"
+},
+{
+"id": "greenhouse:toshibaglobalcommercesolutions:5286221007",
+"title": "Soporte Técnico de Campo (Equipos TPV)",
+"department": "411620 - Maintenance Delivery",
+"company": "Toshiba Global Commerce Solutions - External",
+"lang": "es"
+},
+{
+"id": "teamtailor:leroymerlinspain:8811035",
+"title": "Coordinador/a Proyectos Cliente Tienda Oiartzun",
+"department": "Área Negocio - Puestos de Tienda",
+"company": "Leroy Merlin España",
+"lang": "es"
+},
+{
+"id": "greenhouse:c6bank:4737652005",
+"title": "Pessoa Desenvolvedora Sênior Back-end Java/Kotlin | Cheque Especial",
+"department": "TECNOLOGIA E PRODUTOS ",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "teamtailor:autohellasgroup:8118772",
+"title": "Accounting Manager / Chief Accountant",
+"department": "Autohellas Group",
+"company": "Autohellas Group",
+"lang": "en"
+},
+{
+"id": "greenhouse:c6bank:4679139005",
+"title": "Gerente de Negócios Veículos | Blumenau - Santa Catarina",
+"department": "VEÍCULOS",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "teamtailor:leroymerlinspain:8813517",
+"title": "Vendedor/a Cocinas Sustitución 40h Rotativo Dos Hermanas",
+"department": "Área Negocio - Puestos Tienda (Vendedor / Reponedor / Logístico / ARC)",
+"company": "Leroy Merlin España",
+"lang": "es"
+},
+{
+"id": "teamtailor:leroymerlinspain:8800826",
+"title": "Coordinador/a Proyectos Cliente - Leroy Merlin Plaza Cataluña",
+"department": "Área de Negocio - Puestos de Tienda TAS",
+"company": "Leroy Merlin España",
+"lang": "es"
+},
+{
+"id": "greenhouse:certifiedgroup:4471207009",
+"title": "Logistics Lead",
+"department": "Courier  ",
+"company": "Certified Group",
+"lang": "en"
+},
+{
+"id": "greenhouse:c6bank:4755117005",
+"title": "Technical Lead Specialist | Seguros",
+"department": "TECNOLOGIA E PRODUTOS ",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "teamtailor:airtificial:7773847",
+"title": "Robotics Team Leader – HQ (Sant Fruitós de Bages, Spain)",
+"department": "#INTELLIGENT ROBOTS",
+"company": "AIRTIFICIAL",
+"lang": "es"
+},
+{
+"id": "ashby:lunar:caa7adea-06ae-474c-9016-dbb596dcb7eb",
+"title": "Clinical Workflow Informaticist",
+"department": "Hospital Operations ",
+"company": "Lunar",
+"lang": "en"
+},
+{
+"id": "greenhouse:xpinc:8892583002",
+"title": "Analista Auditoria de Processos Pleno",
+"department": "Auditoria de Processos, Negócios e Operações",
+"company": "XP Inc.",
+"lang": "pt"
+},
+{
+"id": "lever:filevine:ae118171-5f26-4160-a7b1-c9127a8baf36",
+"title": "Account Solution Manager",
+"department": "Account Solutions",
+"company": "Filevine",
+"lang": "en"
+},
+{
+"id": "workable:alten-mexico:8298A9E6F3",
+"title": "Ingeniero de Diseño en Sistemas Hidráulicos y Routing QRO (2074)",
+"department": "",
+"company": "ALTEN MÉXICO",
+"lang": "es"
+},
+{
+"id": "greenhouse:btgpactual:6118249004",
+"title": "Talent Attraction Lead - IT",
+"department": "HR ATTRACTION - 16933",
+"company": "BTG Pactual",
+"lang": "pt"
+},
+{
+"id": "greenhouse:agibank:5476621008",
+"title": "Supervisor de Vendas - São José do Rio Pardo/SP",
+"department": "Vendas",
+"company": "Agibank",
+"lang": "pt"
+},
+{
+"id": "ashby:openai:596e543a-0ab9-471e-a1ff-40fd55c74fce",
+"title": "Software Engineer, Ads Integrity",
+"department": "Applied AI",
+"company": "OpenAI",
+"lang": "en"
+},
+{
+"id": "workable:jack-brown-s-beer-burger-joint:DBBD725922",
+"title": "PM Line Cook",
+"department": "",
+"company": "Jack Brown's Beer & Burger Joint",
+"lang": "en"
+},
+{
+"id": "lever:despegar:6335f756-f68d-47d3-a732-0d40c077d6b6",
+"title": "Supervisor de Atendimento - Back Office",
+"department": "Operaciones",
+"company": "Despegar",
+"lang": "pt"
+},
+{
+"id": "teamtailor:qualacompany:8294288",
+"title": "Asistente de Servicios y Proveeduría",
+"department": "Gestión Humana",
+"company": "Quala Internacional",
+"lang": "es"
+},
+{
+"id": "ashby:applied:0a16ffe2-ee5c-4275-96de-2a24fb8ac2a6",
+"title": "Software Integration Engineer, Self-Driving",
+"department": "Software Engineering - Vehicle Systems",
+"company": "Applied",
+"lang": "en"
+},
+{
+"id": "ashby:rehire:256dfbd0-4098-49e8-82f9-12b7512b53cf",
+"title": "Store Manager & Sales Associate",
+"department": "Operations",
+"company": "Rehire",
+"lang": "es"
+},
+{
+"id": "teamtailor:leroymerlinspain:8802173",
+"title": "Asistente Relación Cliente (Cajas) Indefinido 30h Rotativo Figueres",
+"department": "Área Negocio - Puestos Tienda (Vendedor / Reponedor / Logístico / ARC)",
+"company": "Leroy Merlin España",
+"lang": "es"
+},
+{
+"id": "greenhouse:cottinghambutlerinsuranceservicesinc:5290712008",
+"title": "RN Case Manager",
+"department": "Wellness HealthCorp",
+"company": "Cottingham & Butler",
+"lang": "en"
+},
+{
+"id": "jazzhr:bitovi:c5sNbQqNp8",
+"title": "AI Enablement Practice Owner",
+"department": "",
+"company": "Bitovi",
+"lang": "en"
+},
+{
+"id": "ashby:maneuver-marketing:3575f28e-09ad-42fe-9f10-bb86f0c4ede5",
+"title": "Quality & Regulatory Affairs Specialist",
+"department": "Operations",
+"company": "Maneuver Marketing",
+"lang": "en"
+},
+{
+"id": "lever:payjoy:b5b70178-6d05-4ca9-abd6-392837d30d0a",
+"title": "Clerk Support Supervisor",
+"department": "Global Clerk Support",
+"company": "Payjoy",
+"lang": "es"
+},
+{
+"id": "teamtailor:ingeteam:8313708",
+"title": "SALES AREA MANAGER",
+"department": "Business & Technical Activities",
+"company": "Ingeteam",
+"lang": "es"
+},
+{
+"id": "greenhouse:corcepttherapeutics:6227271004",
+"title": "Manager, Internal Events and Community",
+"department": "Corporate Functions",
+"company": "Corcept Therapeutics",
+"lang": "en"
+},
+{
+"id": "ashby:1password:cc415c4c-b0c5-4170-9dc3-08d94df7d98e",
+"title": "Senior Staff Performance Marketing Manager",
+"department": "Marketing",
+"company": "1Password",
+"lang": "en"
+},
+{
+"id": "greenhouse:cloudflare:8305918",
+"title": "Product Cost Analyst",
+"department": "Accounting and Finance",
+"company": "Cloudflare",
+"lang": "en"
+},
+{
+"id": "ashby:samet-corporation:06a467b6-2597-44c5-940f-236d72c4edda",
+"title": "Summer 2027 Internship Program - Wilmington, NC",
+"department": "Interns",
+"company": "Samet Corporation",
+"lang": "en"
+},
+{
+"id": "greenhouse:quintoandar:4476095009",
+"title": "Grupo QuintoAndar I Key Account Manager - Farmer",
+"department": " Classifieds ROL",
+"company": "Grupo QuintoAndar",
+"lang": "es"
+},
+{
+"id": "greenhouse:btgpactual:6194798004",
+"title": "Product Owner - Canal de Atendimento WhatsApp",
+"department": "DIGITAL PLATFORMS - 79236",
+"company": "BTG Pactual",
+"lang": "pt"
+},
+{
+"id": "teamtailor:puntonet:8056344",
+"title": "EJECUTIVO DE BACK OFFICE (PERSONAS CON DISCAPACIDAD)",
+"department": "ATENCIÓN AL CLIENTE",
+"company": "Puntonet S.A.",
+"lang": "es"
+},
+{
+"id": "ashby:voize:53da2c7c-9621-40e4-8c73-a5bf122bf16b",
+"title": "Field Marketing Manager (m/f/d)",
+"department": "Marketing",
+"company": "Voize",
+"lang": "en"
+},
+{
+"id": "greenhouse:arcoeducacao:6263416004",
+"title": "Coordenador(a) de Projetos Logísticos",
+"department": "Arco ",
+"company": "Arco Educação",
+"lang": "pt"
+},
+{
+"id": "greenhouse:genetixbiotherapeutics:8180147",
+"title": "Sr. Manager - IT Commercial and Medical Systems",
+"department": "General & Admin",
+"company": "Genetix Biotherapeutics",
+"lang": "en"
+},
+{
+"id": "greenhouse:cribl:6256099004",
+"title": "Director of Security Research, Cribl Detect",
+"department": "Engineering",
+"company": "Cribl",
+"lang": "en"
+},
+{
+"id": "greenhouse:c6bank:4678451005",
+"title": "Gerente de Relacionamento | C6 Empresas - Pessoa Jurídica | Brasília - Distrito Federal",
+"department": "PJ",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "workable:pro-med-healthcare-services:901D86A32D",
+"title": "Surgical Tech-CVOR",
+"department": "",
+"company": "Pro Med Healthcare Services",
+"lang": "en"
+},
+{
+"id": "greenhouse:btgpactual:6218024004",
+"title": "Collateral & Middle l Manager",
+"department": "OPERATIONS - 11066",
+"company": "BTG Pactual",
+"lang": "pt"
+},
+{
+"id": "greenhouse:similarweb:8273657",
+"title": "Product Manager – AI Transformation",
+"department": "Operations",
+"company": "Similarweb",
+"lang": "en"
+},
+{
+"id": "greenhouse:capco:8429889",
+"title": "HR Operations Senior Analyst",
+"department": "Human Resources",
+"company": "Capco",
+"lang": "en"
+},
+{
+"id": "lever:despegar:309545ef-20c3-49d5-a5ee-900c2bd3fae5",
+"title": "Market Associate II",
+"department": "Key Accounts",
+"company": "Despegar",
+"lang": "es"
+},
+{
+"id": "teamtailor:grupoysondos:8220039",
+"title": "Comercial | Estabilidad | Pintura - (H/M/X)",
+"department": "INDUSTRIA Y FABRICACION",
+"company": "yETT",
+"lang": "es"
+},
+{
+"id": "teamtailor:qualacompany:8262645",
+"title": "Representante de ventas | Base Toluca",
+"department": "MX  - Bonice",
+"company": "Quala Internacional",
+"lang": "es"
+},
+{
+"id": "ashby:marqeta-inc:5a846442-3054-4249-94d7-380b29cffc79",
+"title": "Lead Product Manager - Stablecoins",
+"department": "All Cost Centers",
+"company": "Marqeta Inc",
+"lang": "en"
+},
+{
+"id": "greenhouse:lumbermens:5493031008",
+"title": "Production Fabricator",
+"department": "Counter Solutions",
+"company": "Lumbermen's",
+"lang": "en"
+},
+{
+"id": "greenhouse:verkada:5297849007",
+"title": "Enterprise Account Executive, Public Sector North - UK",
+"department": "International",
+"company": "Verkada",
+"lang": "en"
+},
+{
+"id": "greenhouse:c6bank:4757009005",
+"title": "Analista de ESG Pleno | Social",
+"department": "MARKETING",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "greenhouse:capco:8421300",
+"title": "Especialista de FP&A / Híbrido - Barueri - SP",
+"department": "Finance",
+"company": "Capco",
+"lang": "pt"
+},
+{
+"id": "teamtailor:qualacompany:8527747",
+"title": "Jefe de Ventas canal Preventa VDM Sur",
+"department": "Ventas",
+"company": "Quala Internacional",
+"lang": "es"
+},
+{
+"id": "teamtailor:grupoelcastillo-agroalimentario:8504070",
+"title": "PERSONAL DE MANIPULADO Y ENVASADO",
+"department": "Producción",
+"company": "Grupo El Castillo",
+"lang": "es"
+},
+{
+"id": "greenhouse:voyagertechnologiesinc:4391376009",
+"title": "Systems Engineer – Project Engineer III",
+"department": "Systems Engineering",
+"company": "Voyager Technologies, Inc.",
+"lang": "en"
+},
+{
+"id": "teamtailor:vdh:8756997",
+"title": "Gerente Comercial - Mercados Industriales",
+"department": "Comercial",
+"company": "VON DER HEIDE",
+"lang": "es"
+},
+{
+"id": "teamtailor:construccionsrubau:8704118",
+"title": "Jefe de Obra (H/M) - Obra Civil",
+"department": "Producción",
+"company": "CONSTRUCCIONES RUBAU",
+"lang": "es"
+},
+{
+"id": "teamtailor:grupoysondos:8631367",
+"title": "Mozo/a Almacén | Estabilidad - (H/M/X)",
+"department": "04 TRANSPORTE_Y_LOGISTICA",
+"company": "yETT",
+"lang": "es"
+},
+{
+"id": "workable:eram-talent:7A564E9C14",
+"title": "Data Quality Development Analyst",
+"department": "Information Technology",
+"company": "Eram Talent",
+"lang": "en"
+},
+{
+"id": "greenhouse:resultspt:5252985007",
+"title": "Clinic Director",
+"department": "Region 63",
+"company": "Results Physiotherapy",
+"lang": "en"
+},
+{
+"id": "greenhouse:tanium:8375742",
+"title": "Value Engineering Manager",
+"department": "Value Engineering",
+"company": "Tanium",
+"lang": "en"
+},
+{
+"id": "recruitee:accso:2848134",
+"title": "Senior Agentic AI Engineer Cape Town*",
+"department": "",
+"company": "Accso – Accelerated Solutions GmbH",
+"lang": "en"
+},
+{
+"id": "greenhouse:c6bank:4677516005",
+"title": "Gerente de Negócios Veículos | Grande Vitória (Vitória, Vila Velha ou Serra) - Espírito Santo",
+"department": "VEÍCULOS",
+"company": "C6 Bank",
+"lang": "pt"
+},
+{
+"id": "teamtailor:bmesproductionaccount:8663719",
+"title": "Vendedor/a experto/a en electricidad_ALMACEN HOSPITALET",
+"department": "Comercio (Almacén)",
+"company": "OBRAMAT ES",
+"lang": "es"
+},
+{
+"id": "greenhouse:truebill:7782669003",
+"title": "Senior Full Stack Engineer, Premium",
+"department": "Engineering",
+"company": "Rocket Money",
+"lang": "en"
+},
+{
+"id": "teamtailor:tfbank:8038686",
+"title": "QA Lead – Core Ledgers",
+"department": "Technology",
+"company": "Avarda Group",
+"lang": "en"
+},
+{
+"id": "greenhouse:humanagency:7658408003",
+"title": "Chief Revenue Officer - Austin",
+"department": "Agency",
+"company": "Human Agency",
+"lang": "en"
+},
+{
+"id": "ashby:skydio:7deee7d6-c547-446d-9b09-1288a10469c9",
+"title": "Key Account Leader, Small Cities West",
+"department": "Operations",
+"company": "Skydio",
+"lang": "en"
+},
+{
+"id": "teamtailor:horse:7959904",
+"title": "Internship Beca Ciberseguridad Automotriz e Ingeniería de Producto",
+"department": "Technology",
+"company": "Horse Powertrain",
+"lang": "es"
+},
+{
+"id": "greenhouse:altentechnologyusa:5282282007",
+"title": "Staff SDET, Embedded Platform Software",
+"department": "Automotive",
+"company": "ALTEN Technology USA",
+"lang": "en"
+},
+{
+"id": "greenhouse:trueanomalyinc:5136303007",
+"title": "Engineering Manager Test and Launch Site",
+"department": "Production",
+"company": "True Anomaly",
+"lang": "en"
+},
+{
+"id": "teamtailor:leroymerlinspain:8792771",
+"title": "Logístico/a Sustitución 40h Rotativo Vinarós",
+"department": "Área Negocio - Puestos Tienda (Vendedor / Reponedor / Logístico / ARC)",
+"company": "Leroy Merlin España",
+"lang": "es"
+},
+{
+"id": "lever:brillio-2:358a3b72-7222-4738-9861-9cc726c079e0",
+"title": "Senior Software Development Lead - R01563364",
+"department": "Digital Engineering : Digital Engineering",
+"company": "Brillio 2",
+"lang": "en"
+}
+]

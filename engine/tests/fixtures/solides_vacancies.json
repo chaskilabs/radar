@@ -1,0 +1,252 @@
+{
+ "totalPages": 1,
+ "currentPage": 1,
+ "count": 2,
+ "data": [
+  {
+   "id": 962436,
+   "title": "FATURISTA",
+   "description": "<p>Na Paraibuna Embalagens, somos referência nacional na produção de papéis para embalagens e papelão ondulado, figurando entre os 10 maiores fabricantes do Brasil. Desenvolvemos soluções que vão além da proteção do produto — cuidamos também do planeta.<br /><br />Nossas embalagens, feitas a partir de matéria-prima reciclada, recicláveis e biodegradáveis, garantem segurança no armazenamento, transporte e exposição, com design que valoriza cada marca.<br /><br />Aqui, reciclamos o presente para garantir o futuro — e isso começa pelas pessoas. Valorizamos talentos que compartilham de um propósit",
+   "currentState": "em_andamento",
+   "referenceId": 74118,
+   "companyName": "INDUSTRIA DE PAPEIS SUDESTE LTDA ",
+   "companyLogo": "https://c5gwmsmjx1.execute-api.us-east-1.amazonaws.com/prod/empresa/logo/74118/logo_paraibuna.png",
+   "state": {
+    "id": 19,
+    "name": "Rio de Janeiro",
+    "code": "RJ"
+   },
+   "city": {
+    "id": 3255,
+    "name": "Sapucaia",
+    "stateId": 19
+   },
+   "address": {
+    "id": 113259998,
+    "neighborhood": "Anta",
+    "number": "S/N",
+    "latitude": null,
+    "longitude": null,
+    "city": {
+     "id": 3255,
+     "name": "Sapucaia",
+     "stateId": 19
+    },
+    "state": {
+     "id": 19,
+     "name": "Rio de Janeiro",
+     "code": "RJ"
+    },
+    "country": {
+     "id": 30,
+     "name": "Brasil",
+     "code": "BR"
+    },
+    "zipCode": "25882-000",
+    "streetAddress": "Rodovia BR 393 - KM 141",
+    "foreignCity": null,
+    "foreignState": null,
+    "additionalInformation": ""
+   },
+   "slug": "paraibunaembalagens",
+   "redirectLink": "https://paraibunaembalagens./vacancies/962436?origem=portal",
+   "type": "mista",
+   "isHiddenJob": false,
+   "homeOffice": false,
+   "jobType": "presencial",
+   "openPositions": 1,
+   "salary": {
+    "type": "simple",
+    "showRangeToApplicant": true,
+    "initialRange": 0,
+    "finalRange": 0,
+    "negotiable": false
+   },
+   "hasSpecialNeeds": false,
+   "peopleWithDisabilities": true,
+   "disabilityType": null,
+   "pcdOnly": false,
+   "videoUrl": null,
+   "seniority": [],
+   "recruitmentContractType": [
+    {
+     "id": 10,
+     "name": "CLT",
+     "level": null
+    }
+   ],
+   "language": [],
+   "hardSkills": [],
+   "education": [
+    {
+     "id": 44,
+     "name": "Ensino Médio",
+     "level": null
+    }
+   ],
+   "createdAt": "2026-12-03",
+   "availablePositions": 1,
+   "affirmative": [],
+   "occupationAreas": [
+    {
+     "id": 349581,
+     "name": "Administrativo",
+     "level": null
+    }
+   ],
+   "isGoogleForJobsEnabled": true,
+   "receivingResume": true,
+   "showSkillsLevel": true,
+   "showModality": true,
+   "shift": [
+    {
+     "id": 42,
+     "name": "Integral",
+     "level": null
+    }
+   ],
+   "date": {
+    "due": "2026-12-10",
+    "show": true
+   },
+   "preApplyEnabled": false,
+   "startSolidesEnabled": false,
+   "indicationEnabled": true,
+   "publishers": null,
+   "isDisabled": false
+  },
+  {
+   "id": 960269,
+   "title": "PREPARADOR DE TINTAS",
+   "description": "<p>Na Paraibuna Embalagens, somos referência nacional na produção de papéis para embalagens e papelão ondulado, figurando entre os 10 maiores fabricantes do Brasil. Desenvolvemos soluções que vão além da proteção do produto — cuidamos também do planeta.<br /><br />Nossas embalagens, feitas a partir de matéria-prima reciclada, recicláveis e biodegradáveis, garantem segurança no armazenamento, transporte e exposição, com design que valoriza cada marca.<br /><br />Aqui, reciclamos o presente para garantir o futuro — e isso começa pelas pessoas. Valorizamos talentos que compartilham de um propósit",
+   "currentState": "em_andamento",
+   "referenceId": 74118,
+   "companyName": "INDUSTRIA DE PAPEIS SUDESTE LTDA",
+   "companyLogo": "https://c5gwmsmjx1.execute-api.us-east-1.amazonaws.com/prod/empresa/logo/74118/logo_paraibuna.png",
+   "state": {
+    "id": 19,
+    "name": "Rio de Janeiro",
+    "code": "RJ"
+   },
+   "city": {
+    "id": 3255,
+    "name": "Sapucaia",
+    "stateId": 19
+   },
+   "address": {
+    "id": 113116664,
+    "neighborhood": "Anta",
+    "number": "S/N",
+    "latitude": null,
+    "longitude": null,
+    "city": {
+     "id": 3255,
+     "name": "Sapucaia",
+     "stateId": 19
+    },
+    "state": {
+     "id": 19,
+     "name": "Rio de Janeiro",
+     "code": "RJ"
+    },
+    "country": {
+     "id": 30,
+     "name": "Brasil",
+     "code": "BR"
+    },
+    "zipCode": "25882-000",
+    "streetAddress": "Rodovia BR 393 - KM 141",
+    "foreignCity": null,
+    "foreignState": null,
+    "additionalInformation": ""
+   },
+   "slug": "paraibunaembalagens",
+   "redirectLink": "https://paraibunaembalagens./vacancies/960269?origem=portal",
+   "type": "mista",
+   "isHiddenJob": false,
+   "homeOffice": false,
+   "jobType": "presencial",
+   "openPositions": 1,
+   "salary": {
+    "type": "simple",
+    "showRangeToApplicant": true,
+    "initialRange": 0,
+    "finalRange": 0,
+    "negotiable": false
+   },
+   "hasSpecialNeeds": false,
+   "peopleWithDisabilities": true,
+   "disabilityType": null,
+   "pcdOnly": false,
+   "videoUrl": null,
+   "seniority": [],
+   "recruitmentContractType": [
+    {
+     "id": 10,
+     "name": "CLT",
+     "level": null
+    }
+   ],
+   "language": [],
+   "hardSkills": [
+    {
+     "id": 29327,
+     "name": "Orientação para resultados",
+     "level": 1
+    },
+    {
+     "id": 31245,
+     "name": "Comunicação clara e objetiva",
+     "level": 1
+    },
+    {
+     "id": 44529,
+     "name": "Orientação para qualidade",
+     "level": 1
+    },
+    {
+     "id": 30515,
+     "name": "Trabalho em equipe",
+     "level": 1
+    }
+   ],
+   "education": [
+    {
+     "id": 44,
+     "name": "Ensino Médio",
+     "level": null
+    }
+   ],
+   "createdAt": "2026-11-30",
+   "availablePositions": 1,
+   "affirmative": [],
+   "occupationAreas": [
+    {
+     "id": 349583,
+     "name": "Produção",
+     "level": null
+    }
+   ],
+   "isGoogleForJobsEnabled": true,
+   "receivingResume": true,
+   "showSkillsLevel": true,
+   "showModality": true,
+   "shift": [
+    {
+     "id": 42,
+     "name": "Integral",
+     "level": null
+    }
+   ],
+   "date": {
+    "due": "2026-12-14",
+    "show": false
+   },
+   "preApplyEnabled": false,
+   "startSolidesEnabled": false,
+   "indicationEnabled": true,
+   "publishers": null,
+   "isDisabled": false
+  }
+ ]
+}

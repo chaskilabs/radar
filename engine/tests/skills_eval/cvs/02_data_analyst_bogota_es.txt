@@ -1,0 +1,22 @@
+Persona Ejemplo Dos
+Analista de Datos
+Bogotá, Colombia
+
+Resumen
+Analista de datos con 3 años de experiencia en retail y banca. Manejo de SQL, Python (pandas) y Power BI.
+Construcción de dashboards, análisis estadístico y pruebas A/B.
+
+Experiencia
+Analista de Business Intelligence, Supermercados Ejemplo S.A. (2022 - hoy)
+- Desarrollo de reportes en Power BI y modelos de datos en SQL Server.
+- Automatización de procesos ETL con Python y Airflow.
+- Excel avanzado: tablas dinámicas y BUSCARV.
+
+Practicante de Analítica, Banco Ficticio (2021 - 2022)
+- Limpieza de datos y visualización en Tableau.
+
+Educación
+Ingeniería Industrial, Universidad Ejemplo
+
+Herramientas: SQL, Python, pandas, Power BI, Tableau, Excel, Google Sheets, BigQuery, Looker Studio
+Idiomas: Español (nativo), Inglés (intermedio B2)

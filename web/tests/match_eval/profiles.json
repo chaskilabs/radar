@@ -1,0 +1,247 @@
+{
+ "01_react_dev_lima_es.txt": {
+  "l": [
+   "lang_es",
+   "lang_en"
+  ],
+  "n": "senior",
+  "p": "PE",
+  "s": [
+   "react",
+   "typescript",
+   "css",
+   "nextjs",
+   "unit_testing",
+   "cypress",
+   "javascript",
+   "redux",
+   "html",
+   "tailwind",
+   "frontend_dev",
+   "accessibility",
+   "aws",
+   "rest_api",
+   "graphql",
+   "nodejs",
+   "cicd",
+   "github_actions",
+   "docker",
+   "wordpress",
+   "shopify",
+   "git",
+   "figma",
+   "scrum"
+  ],
+  "t": [
+   "frontend_developer",
+   "software_engineer"
+  ],
+  "y": 6
+ },
+ "02_data_analyst_bogota_es.txt": {
+  "l": [
+   "lang_es",
+   "lang_en"
+  ],
+  "n": "mid",
+  "p": "CO",
+  "s": [
+   "excel",
+   "python",
+   "powerbi",
+   "sql",
+   "pandas",
+   "tableau",
+   "data_visualization",
+   "statistics",
+   "ab_testing",
+   "bi",
+   "data_modeling",
+   "sqlserver",
+   "process_automation",
+   "etl",
+   "airflow",
+   "data_quality",
+   "google_sheets",
+   "bigquery",
+   "looker"
+  ],
+  "t": [
+   "data_analyst"
+  ],
+  "y": 3
+ },
+ "03_ux_designer_cdmx_es.txt": {
+  "l": [
+   "lang_es",
+   "lang_en"
+  ],
+  "n": "senior",
+  "p": "MX",
+  "s": [
+   "user_research",
+   "figma",
+   "ux_design",
+   "design_systems",
+   "illustrator",
+   "photoshop",
+   "miro",
+   "wireframing",
+   "prototyping",
+   "agile",
+   "interaction_design",
+   "information_architecture",
+   "ios",
+   "android",
+   "branding",
+   "illustration",
+   "social_media",
+   "adobe_xd",
+   "user_testing_tools"
+  ],
+  "t": [
+   "ux_designer",
+   "graphic_designer"
+  ],
+  "y": 5
+ },
+ "04_sdr_buenos_aires_es.txt": {
+  "l": [
+   "lang_es",
+   "lang_en"
+  ],
+  "n": "mid",
+  "p": "AR",
+  "s": [
+   "sales_engagement",
+   "salesforce",
+   "customer_service",
+   "b2b_sales",
+   "prospecting",
+   "cold_calling",
+   "lead_generation",
+   "sales_navigator",
+   "sales_methodology",
+   "complaint_handling",
+   "hubspot",
+   "google_workspace"
+  ],
+  "t": [
+   "sdr"
+  ],
+  "y": 2
+ },
+ "05_support_bilingual_santiago_en.txt": {
+  "l": [
+   "lang_en",
+   "lang_es"
+  ],
+  "n": "mid",
+  "p": "CL",
+  "s": [
+   "customer_support",
+   "call_center",
+   "helpdesk_tools",
+   "knowledge_base",
+   "jira",
+   "ecommerce",
+   "technical_support",
+   "sla_kpi",
+   "customer_service",
+   "complaint_handling",
+   "slack",
+   "google_workspace",
+   "excel"
+  ],
+  "t": [
+   "customer_support"
+  ],
+  "y": 4
+ },
+ "06_nurse_madrid_es.txt": {
+  "l": [
+   "lang_es",
+   "lang_en"
+  ],
+  "n": "senior",
+  "p": "ES",
+  "s": [
+   "critical_care",
+   "medication_admin",
+   "vital_signs",
+   "bls",
+   "patient_care",
+   "wound_care",
+   "ehr",
+   "infection_control",
+   "patient_safety",
+   "triage",
+   "phlebotomy",
+   "nursing"
+  ],
+  "t": [
+   "nurse"
+  ],
+  "y": 7
+ },
+ "07_accountant_quito_es.txt": {
+  "l": [
+   "lang_es"
+  ],
+  "n": "senior",
+  "p": "EC",
+  "s": [
+   "audit",
+   "tax",
+   "month_end",
+   "ifrs",
+   "accounting",
+   "general_ledger",
+   "ap",
+   "ar",
+   "financial_reporting",
+   "payroll",
+   "budgeting",
+   "financial_analysis",
+   "sap",
+   "fin_software",
+   "excel"
+  ],
+  "t": [
+   "accountant"
+  ],
+  "y": 8
+ },
+ "08_logistics_coordinator_sao_paulo_pt.txt": {
+  "l": [
+   "lang_pt",
+   "lang_en",
+   "lang_es"
+  ],
+  "n": "lead",
+  "p": "BR",
+  "s": [
+   "warehouse",
+   "wms",
+   "sap",
+   "transport",
+   "demand_planning",
+   "inventory",
+   "sla_kpi",
+   "process_improvement",
+   "lean",
+   "picking",
+   "negotiation",
+   "freight",
+   "supply_chain",
+   "customs",
+   "excel",
+   "powerbi"
+  ],
+  "t": [
+   "logistics_coordinator",
+   "supply_chain"
+  ],
+  "y": 6
+ }
+}
