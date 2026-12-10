@@ -7,6 +7,7 @@ import http.client
 import os
 import re
 import json
+import time
 import os
 import shutil
 import sqlite3
@@ -267,7 +268,7 @@ class TestEscaping(Base):
     def test_original_link_attributes(self):
         out = R.detail_page(Q.get_job(self.con, "ashby:acme:1"), Q.public_stats(self.con), NOW)
         self.assertIn('rel="noopener nofollow noreferrer"', out)
-        self.assertIn("https://jobs.example.com/ashby:acme:1", out)
+        self.assertIn('href="/ir?id=ashby%3Aacme%3A1"', out)  # counted, then 302 to the job page (test_usage)
 
     def test_link_only_has_no_description(self):
         j = Q.get_job(self.con, "getonbrd:x:9")
@@ -1110,6 +1111,27 @@ class TestHttpPanelEngine(HttpBase):
             con.execute("DROP TABLE crawl_runs")
             con.commit()
             con.close()
+
+    def test_panel_async_never_blocks(self):
+        """Production mode: the slow catalogue numbers come from a background thread; the page answers at once."""
+        app = self.srv.RequestHandlerClass.app
+        app.panel_async, app.panel_cache, app.panel_busy = True, (None, 0.0), False
+        try:
+            r, body = self.req("/panel", headers=self.basic())
+            self.assertEqual(r.status, 200)
+            self.assertIn("Estamos calculando", body)
+            self.assertIn("Uso (anónimo)", body)              # usage shows while waiting
+            for _ in range(100):
+                if app.panel_cache[0] is not None:
+                    break
+                time.sleep(0.05)
+            _, body = self.req("/panel", headers=self.basic())
+            self.assertIn("Posible fantasma", body)
+            self.assertIn("calculadas hace menos de un minuto", body)
+            _, body = self.req("/api/panel", headers=self.basic())
+            self.assertFalse(json.loads(body)["computing"])
+        finally:
+            app.panel_async, app.panel_cache = False, (None, 0.0)
 
 
 class TestAtlasUnits(unittest.TestCase):

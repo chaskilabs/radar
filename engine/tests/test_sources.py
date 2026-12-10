@@ -160,3 +160,13 @@ class Charset(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_workday_underscore_location_names_country():
+    """goddardenterprisesltd.wd5/gcggroup lists "GCG_Colombia_Bogota": without detail, the country must
+    still be readable from the listing."""
+    from sources import workday
+    j = workday.normalize({"title": "Cocinero", "locationsText": "GCG_Colombia_Bogota",
+                           "externalPath": "/job/GCG_Colombia_Bogota/Cocinero_R1"}, "goddardenterprisesltd.wd5/gcggroup")
+    assert j["eligibility_countries"] == ["CO"]
+    assert j["location_raw"] == "GCG Colombia Bogota"

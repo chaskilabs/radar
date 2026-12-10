@@ -129,7 +129,7 @@ class Normalize(unittest.TestCase):
         self.assertEqual(j["employment_type"], "Full-time, Contractor")
         self.assertEqual((j["salary_min"], j["salary_max"], j["salary_currency"], j["salary_period"]),
                          (4000.0, 5500.0, "USD", "month"))
-        self.assertEqual(j["location_raw"], "Santiago, RM, Chile")
+        self.assertEqual(j["location_raw"], "Santiago, Chile")  # a short region next to a country is dropped
         self.assertEqual(j["eligibility_countries"], ["CL"])
         self.assertEqual(j["posted_precision"], "approx")  # a day only
         self.assertEqual(j["apply_url"], "https://globex.example/apply?job=graph2")

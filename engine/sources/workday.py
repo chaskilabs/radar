@@ -111,6 +111,8 @@ def normalize(raw, slug, company_name=None, now=None):
     d = raw.get("_detail") or {}
     locs = []
     for loc in [d.get("location")] + list(d.get("additionalLocations") or []) + [raw.get("locationsText")]:
+        if isinstance(loc, str) and "_" in loc:  # "GCG_Colombia_Bogota": underscores hide the country words
+            loc = loc.replace("_", " ")
         if loc and not _MULTI_RX.match(loc.strip()) and loc not in locs:
             locs.append(loc)
     hints = []

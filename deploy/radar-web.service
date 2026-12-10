@@ -12,6 +12,7 @@ Environment=RADAR_DB=/var/lib/radar/jobs.db
 Environment=RADAR_HOST=127.0.0.1
 Environment=RADAR_PORT=8080
 Environment=RADAR_INDEX_CACHE=/var/lib/radar/cache/jobindex.pickle
+Environment=RADAR_USAGE_DB=/var/lib/radar/usage.db
 Environment=PYTHONDONTWRITEBYTECODE=1
 Environment=PYTHONUNBUFFERED=1
 # Fewer malloc arenas: the request threads otherwise keep freed snapshot memory in their own arenas.

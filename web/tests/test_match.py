@@ -449,7 +449,7 @@ class TestHttpParaTi(unittest.TestCase):
         self.assertIn('accept=".pdf,.docx,.docm,.doc,.odt,.rtf,.txt,', text)
         self.assertEqual("image/webp" in text and 'data-ocr="/static/ocr/"' in text, bool(R.OCR_DIR))
         self.assertIn("<noscript>", text)
-        self.assertIn("clasificación ESCO de la Comisión Europea", text)
+        self.assertNotIn("clasificación ESCO", text)  # attribution lives on /creditos and the FAQ
         self.assertNotIn("—", text)
         r, _ = self.req("/", conn=c)      # same kept-alive connection: back to the strict policy
         self.assertNotIn("worker-src", r.getheader("Content-Security-Policy"))

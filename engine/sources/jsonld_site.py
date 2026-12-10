@@ -60,6 +60,8 @@ _APPLY_RX = re.compile(r"\b(?:apply|aplicar|aplica|postular|post[uú]late|postul
 _A_RX = re.compile(r"<a\b([^>]*)>(.*?)</a>", re.S | re.I)
 _HREF_RX = re.compile(r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", re.I)
 _TAG_RX = re.compile(r"<[^>]+>")
+_LANG_RX = re.compile(r"""<html\b[^>]*\blang=["']?([a-zA-Z]{2})\b""", re.I)
+_OG_TITLE_RX = re.compile(r"""<meta\s+property=["']og:title["']\s+content=(?:"([^"<>]{1,300})"|'([^'<>]{1,300})')""", re.I)
 _SM_BLOCK_RX = re.compile(r"<(url|sitemap)\b[^>]*>(.*?)</\1>", re.S | re.I)
 _LOC_RX = re.compile(r"<loc>\s*(.*?)\s*</loc>", re.S | re.I)
 _MOD_RX = re.compile(r"<lastmod>\s*(.*?)\s*</lastmod>", re.S | re.I)
@@ -254,7 +256,16 @@ def raw_for_page(url, page):
     ld = _pick(jsonld.postings(page), url)
     if not ld:
         return None
-    return {"id": job_id_for(url), "url": url, "ld": _trim(ld), "apply_url": apply_link(page, url)}
+    d = _trim(ld)
+    if not (isinstance(d.get("title"), str) and d["title"].strip()):
+        m = _OG_TITLE_RX.search(page or "")  # some SuccessFactors sites omit itemprop="title"
+        if m:
+            d["title"] = _html.unescape(m.group(1) or m.group(2)).strip()
+    out = {"id": job_id_for(url), "url": url, "ld": d, "apply_url": apply_link(page, url)}
+    m = _LANG_RX.search(page or "")
+    if m:
+        out["lang"] = m.group(1).lower()
+    return out
 
 
 def expired(raw, now=None):
@@ -425,6 +436,8 @@ def _country_names():
 
 
 _NAME_OF = None
+# SuccessFactors streetAddress: "Tumbes, PE", "Callao, PE, 07001" (postal code) or a bare "NI".
+_SF_CC_RX = re.compile(r"^(?:(.{1,80}?),\s*)?([A-Z]{2})(?:,\s*\d[\d-]{2,9})?$")
 
 
 def _place_name(x):
@@ -445,8 +458,9 @@ def _place_name(x):
     return x[:120], None
 
 
-def _job_locations(ld):
-    """(location strings, country hints) from jobLocation: 'City, Region, Country'."""
+def _job_locations(ld, lang=None):
+    """(location strings, country hints) from jobLocation: 'City, Region, Country'. `lang`: the page's
+    language (2 letters), used only to read an ambiguous SuccessFactors "City, CO" as a country."""
     locs, hints = [], []
     for place in jsonld._as_list(ld.get("jobLocation")):
         addr = place.get("address") if isinstance(place, dict) else None
@@ -463,10 +477,26 @@ def _job_locations(ld):
         if isinstance(country, dict):
             country = country.get("name") or country.get("identifier")
         cname, code = _place_name(country) if country else (None, None)
-        parts = [addr.get("addressLocality"), addr.get("addressRegion"), cname]
+        if cname and not code:  # a country written out ("Colombia", "United States") is also a hint
+            tok = geo.PHRASES.get(cname.strip().lower())
+            code = tok if isinstance(tok, str) and tok in geo.ISO2 else None
+        region = addr.get("addressRegion")
+        if cname and isinstance(region, str) and len(region.strip()) <= 4:
+            # Next to a country, a short region is noise that the classifier misreads as a US state:
+            # SuccessFactors truncates regions to 4 letters ("Bogota, DC, Colombia", "Perth, WA, Australia").
+            region = None
+        parts = [addr.get("addressLocality"), region, cname]
         name = ", ".join(_html.unescape(str(p)) for p in parts if isinstance(p, str) and p.strip())
         if not name and isinstance(addr.get("streetAddress"), str):
             name = _html.unescape(addr["streetAddress"].strip())  # SuccessFactors: streetAddress "Peru" only
+            # SuccessFactors also writes "Tumbes, PE" / "Bogota, CO" (city + ISO-2 country). A code that can also
+            # be a US state or Canadian province ("Denver, CO") is read as the country only on a Spanish or
+            # Portuguese page.
+            m = _SF_CC_RX.match(name)
+            amb = m and (m.group(2) in geo.US_STATES or m.group(2) in geo.CA_PROVINCES)
+            if m and m.group(2) in geo.ISO2 and (not amb or lang in ("es", "pt")):
+                cname, code = _place_name(m.group(2))
+                name = f"{m.group(1).strip()}, {cname}" if m.group(1) else cname
         if name:
             locs.append(name[:200])
         if code:
@@ -483,7 +513,7 @@ def _employment(v):
 def normalize(raw, slug, company_name=None):
     ld = raw.get("ld") or {}
     is_remote = jsonld.remote(ld) == "remote"
-    office, hints = _job_locations(ld)
+    office, hints = _job_locations(ld, raw.get("lang"))
     applicant, codes = [], []
     for req in jsonld._as_list(ld.get("applicantLocationRequirements")):
         name, code = _place_name(req)

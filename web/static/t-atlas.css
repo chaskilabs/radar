@@ -506,6 +506,9 @@ button:hover { background: var(--accent-hover); }
   text-decoration: none;
 }
 .cta:hover { background: var(--accent-hover); }
+.apply-soon { margin: -26px 0 40px; font-size: 14px; }
+.apply-soon a { color: var(--meta); text-decoration: underline; text-underline-offset: 3px; }
+.apply-soon a:hover { color: var(--ink); }
 .go { flex: none; }
 .facts { margin: 0 0 36px; border-top: 1px solid var(--rule); }
 .facts div { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--rule); }
@@ -626,6 +629,7 @@ button:hover { background: var(--accent-hover); }
       pointer-events: none;
       -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade));
       mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade));
+      opacity: 0;   /* rest state: a page too short to scroll has an inactive timeline, so no paper over the art */
       animation: atlas-rise linear both;
       animation-timeline: scroll(root);
       animation-range: 0 10vh;

@@ -170,3 +170,74 @@ def test_caps_bound_work_on_hostile_pages():
     t0 = time.time()
     MD.items(big) if hasattr(MD, "items") else MD.parse(big)
     assert time.time() - t0 < 5
+
+
+def test_successfactors_city_and_iso2_street_address():
+    """CSB writes streetAddress "Tumbes, PE": the ISO-2 code is the country, unless it could be a US state
+    or Canadian province ("Denver, CO" stays as written)."""
+    def locs(street, lang=None):
+        return jsonld_site._job_locations({"jobLocation": {"@type": "Place", "address": {
+            "@type": "PostalAddress", "streetAddress": street}}}, lang)
+    assert locs("Tumbes, PE") == (["Tumbes, Peru"], ["PE"])
+    assert locs("Aguascalientes, MX") == (["Aguascalientes, Mexico"], ["MX"])
+    assert locs("Denver, CO") == (["Denver, CO"], [])          # could be Colorado: left to the classifier
+    assert locs("Denver, CO", "en") == (["Denver, CO"], [])
+    assert locs("Barranquilla, CO", "es") == (["Barranquilla, Colombia"], ["CO"])  # Spanish page: Colombia
+    assert locs("Neuquen, AR", "es") == (["Neuquen, Argentina"], ["AR"])
+    assert locs("Peru") == (["Peru"], [])
+    assert locs("Callao, PE, 07001") == (["Callao, Peru"], ["PE"])        # postal code dropped
+    assert locs("Monterrey, NLE, MX, 64400") == (["Monterrey, NLE, Mexico"], ["MX"])
+    assert locs("NI") == (["Nicaragua"], ["NI"])                           # bare country code (empleos.grupoq.com)
+    assert locs("CO") == (["CO"], [])
+    assert locs("CO", "es") == (["Colombia"], ["CO"])
+    page = ('<html lang="es-AR"><head></head><body><div itemscope itemtype="http://schema.org/JobPosting">'
+            '<span itemprop="title">Analista</span><span itemprop="jobLocation" itemscope '
+            'itemtype="http://schema.org/Place"><span itemprop="address" itemscope '
+            'itemtype="http://schema.org/PostalAddress"><meta itemprop="streetAddress" content="CABA, AR">'
+            '</span></span></div></body></html>')
+    raw_ = jsonld_site.raw_for_page(SITE + "/job/x/9/", page)
+    assert raw_["lang"] == "es"
+    assert jsonld_site.normalize(raw_, SLUG)["eligibility_countries"] == ["AR"]
+    j = jsonld_site.normalize({"id": "1", "url": SITE + "/job/x/1/", "ld": {
+        "@type": "JobPosting", "title": "Asesor de Atención", "jobLocation": {"@type": "Place", "address": {
+            "@type": "PostalAddress", "streetAddress": "Tumbes, PE"}}}}, SLUG)
+    assert j["eligibility_countries"] == ["PE"]
+
+
+def test_title_falls_back_to_og_title():
+    """A CSB page without itemprop="title" (jobs.pan-american-energy.com) takes the og:title."""
+    page = ('<html><head><meta property="og:title" content="Ingeniero/a de Seguridad de Procesos- Campana" />'
+            '</head><body><div itemscope itemtype="http://schema.org/JobPosting">'
+            '<span itemprop="jobLocation" itemscope itemtype="http://schema.org/Place"><span itemprop="address" '
+            'itemscope itemtype="http://schema.org/PostalAddress"><meta itemprop="streetAddress" '
+            'content="Buenos Aires, AR"></span></span></div></body></html>')
+    r = jsonld_site.raw_for_page(SITE + "/job/x/1452959033/", page)
+    assert r["ld"]["title"] == "Ingeniero/a de Seguridad de Procesos- Campana"
+    page2 = page.replace('content="Ingeniero', 'content="Jefe\'s Ingeniero')
+    assert jsonld_site.raw_for_page(SITE + "/job/x/1/", page2)["ld"]["title"].startswith("Jefe's")
+    assert jsonld_site.raw_for_page(SITE + "/job/x/2/", page.replace(
+        'itemtype="http://schema.org/JobPosting">', 'itemtype="http://schema.org/JobPosting"><span itemprop="title">Analista</span>'))["ld"]["title"] == "Analista"
+
+
+def test_structured_address_short_region_and_country_name():
+    """SuccessFactors truncates addressRegion to 4 letters; next to a country it is dropped so "DC" / "WA"
+    are not read as US states, and a written-out country also gives its code as a hint."""
+    def locs(city, region, country):
+        return jsonld_site._job_locations({"jobLocation": {"@type": "Place", "address": {
+            "@type": "PostalAddress", "addressLocality": city, "addressRegion": region, "addressCountry": country}}})
+    assert locs("Bogotá", "DC", "Colombia") == (["Bogotá, Colombia"], ["CO"])
+    assert locs("Perth", "WA", "Australia") == (["Perth, Australia"], ["AU"])
+    assert locs("Grand Prairie", "TX", "United States") == (["Grand Prairie, United States"], ["US"])
+    assert locs("Lima", "Lima", "PE") == (["Lima, Peru"], ["PE"])
+    assert locs("Monterrey", "Nuevo León", "MX") == (["Monterrey, Nuevo León, Mexico"], ["MX"])
+    j = jsonld_site.normalize({"id": "1", "url": SITE + "/job/x/1/", "ld": {
+        "@type": "JobPosting", "title": "Supervisor", "jobLocation": {"@type": "Place", "address": {
+            "@type": "PostalAddress", "addressLocality": "Bogotá", "addressRegion": "DC",
+            "addressCountry": "Colombia"}}}}, SLUG)
+    assert j["eligibility_countries"] == ["CO"]
+
+
+def test_description_given_twice_is_joined():
+    """careers.nemak.com repeats itemprop="description": the reader returns a list, the text joins it."""
+    assert jsonld.description({"description": ["<p>Uno</p>", "<p>Dos</p>"]}).split() == ["Uno", "Dos"]
+    assert jsonld.description({"description": None}) == ""

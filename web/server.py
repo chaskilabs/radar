@@ -17,6 +17,10 @@ Public:  /  (search; ?empresa=<source>:<slug> narrows it to one company)  /empre
          / with the request header "X-Radar-Partial: 1" returns only the hero and the results (same escaped
          markup, minimal document) for the in-place filter update in static/app.*.js; / always answers
          with Vary: Cookie, X-Radar-Partial so no cache mixes the two.
+         /ir?id=<job id> | /ir?portal=<name>&q=&pais=  (302 to the job's own page or to the portal search,
+         rebuilt here from the database or portals.py: never an arbitrary URL; counts the click)
+Usage:   anonymous per-day counters (usage.py): page views, unique visitors (daily-salted hash, never stored),
+         search terms, /para-ti queries, clicks out, where visitors came from. No IP, cookie or profile is kept.
 Owner:   /panel  /api/panel   (HTTP Basic auth; 404 unless RADAR_USER and RADAR_PASS_HASH are set)
 
 Environment:
@@ -28,6 +32,7 @@ Environment:
   RADAR_RATE        requests per minute per IP for search, /empresas and /api/* (default 60)
   RADAR_SITE        public origin for canonical, Open Graph and sitemap URLs (default https://jobs.chaskilabs.com)
   RADAR_SKILLS      skills taxonomy directory for /para-ti (default ../engine/skills)
+  RADAR_USAGE_DB    SQLite file for the usage counters (unset: kept in memory only)
 
 Make a hash:  python server.py hash     (asks for the password, prints the value for RADAR_PASS_HASH)
 """
@@ -54,11 +59,14 @@ import globo as G  # noqa: E402
 import jobindex as J  # noqa: E402
 import match as M  # noqa: E402
 import queries as Q  # noqa: E402
+import portals as P  # noqa: E402
 import render as R  # noqa: E402
+import usage as U  # noqa: E402
 
 DEFAULT_DB = os.path.normpath(os.path.join(HERE, "..", "engine", "data", "jobs.db"))
 MAX_TARGET = 2048          # longest accepted path + query string
 MAX_CONCURRENT = 16        # requests handled at once; the rest get 503
+PANEL_TTL = 15 * 60          # owner panel catalogue numbers are recomputed at most this often
 STATIC_TYPES = {".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".woff2": "font/woff2",
                 ".avif": "image/avif", ".webp": "image/webp", ".jpg": "image/jpeg", ".png": "image/png",
                 ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8",
@@ -243,13 +251,18 @@ class RateLimiter:
 # ---------------------------------------------------------------- app
 
 class App:
-    def __init__(self, db_path, auth, rate_per_minute=60, skills_dir=None):
+    def __init__(self, db_path, auth, rate_per_minute=60, skills_dir=None, usage_db=None):
         self.db_path = db_path
+        self.usage = U.Usage(usage_db)
         self.taxo = M.load_taxo(skills_dir or M.SKILLS_DIR)  # None: /para-ti answers 503, the rest works
         self.auth = auth
         self.rate = RateLimiter(rate_per_minute)
         self.auth_fail = RateLimiter(10)  # failed logins per IP per minute
         self.slots = threading.BoundedSemaphore(MAX_CONCURRENT)
+        self.panel_async = False          # main() turns it on: owner stats in the background (see owner_stats)
+        self.panel_lock = threading.Lock()
+        self.panel_cache = (None, 0.0)
+        self.panel_busy = False
         self.index = J.JobIndex(db_path, taxo=self.taxo)  # in-memory index, rebuilt in the background (jobindex.py)
         self.static = {}
         sdir = os.path.join(HERE, "static")
@@ -304,6 +317,35 @@ class App:
 
     def stats(self, con):
         return self.index.stats(con) if self.index.ready else Q.public_stats(con)
+
+    def owner_stats(self, con):
+        """The owner panel's catalogue numbers. Q.owner_stats scans every job (minutes on the small production
+        box), so with panel_async it runs in a background thread and the panel shows the last result: (stats or
+        None while the first one is being computed, unix time it was computed). Never more than one at a time."""
+        if not self.panel_async:
+            return Q.owner_stats(con), time.time()
+        with self.panel_lock:
+            stats, at = self.panel_cache
+            stale = stats is None or time.time() - at > PANEL_TTL
+            if stale and not self.panel_busy:
+                self.panel_busy = True
+                threading.Thread(target=self._compute_panel, name="panel-stats", daemon=True).start()
+        return stats, at
+
+    def _compute_panel(self):
+        try:
+            con = Q.connect_ro(self.db_path)
+            try:
+                stats = Q.owner_stats(con)
+            finally:
+                con.close()
+            with self.panel_lock:
+                self.panel_cache = (stats, time.time())
+        except Exception as ex:  # keep the last good numbers; log the type only
+            print(f"panel stats failed: {type(ex).__name__}", flush=True)
+        finally:
+            with self.panel_lock:
+                self.panel_busy = False
 
     def con(self):
         """A fresh read-only connection per request (cheap for SQLite, nothing left open)."""
@@ -377,6 +419,30 @@ class Handler(BaseHTTPRequestHandler):
 
     def log_message(self, fmt, *args):
         sys.stderr.write("%s %s\n" % (time.strftime("%Y-%m-%dT%H:%M:%S"), fmt % args))
+
+    # -- anonymous usage counts (usage.py): GET/POST from browsers only
+
+    def human(self):
+        return self.command != "HEAD" and not U.is_bot(self.headers.get("User-Agent") or "")
+
+    def count(self, kind, key=""):
+        if self.human():
+            self.app.usage.hit(kind, key)
+
+    def page_view(self, path, qs, ip):
+        """A full page: the view, the visitor (hashed for today only) and where it came from."""
+        if not self.human():
+            return
+        u = self.app.usage
+        u.hit("vista", path)
+        u.visitor(ip, self.headers.get("User-Agent") or "")
+        src = (qs.get("utm_source") or [""])[0]
+        if not src:
+            ref = urlsplit(self.headers.get("Referer") or "").hostname or ""
+            own = urlsplit(R.SITE).hostname or ""
+            src = "" if not ref or ref == own or ref.endswith("." + own) else ref.removeprefix("www.")
+        if src:
+            u.hit("origen", src)
 
     def log_request(self, code="-", size="-"):
         path = urlsplit(self.path).path[:120]
@@ -492,6 +558,10 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/":
             f = Q.parse_filters(qs)
             total, jobs = app.search(con, f)
+            if f.get("q") and f.get("pagina", 1) == 1:
+                self.count("busqueda", f["q"])
+            if self.headers.get(PARTIAL_HEADER) != "1":
+                self.page_view(path, qs, ip)
             if self.proto and f.get("pais") in geo_es.COUNTRIES:
                 R.CTX.globe = G.summary(con, f["pais"])
             vary = {"Vary": VARY_SEARCH}
@@ -501,6 +571,8 @@ class Handler(BaseHTTPRequestHandler):
                              extra=vary)
         if path == "/empresas":
             f = Q.parse_company_filters(qs)
+            if self.headers.get(PARTIAL_HEADER) != "1":
+                self.page_view(path, qs, ip)
             rows = app.companies(con, f)
             least = int(f.get("min", 1))
             if least > 1:
@@ -523,12 +595,24 @@ class Handler(BaseHTTPRequestHandler):
             job = Q.get_job(con, (qs.get("id") or [""])[0])
             if not job:
                 return self.fail(404, "No encontramos esa oferta.")
+            self.page_view(path, qs, ip)
             pais = Q.parse_filters({"pais": qs.get("pais") or [""]}).get("pais", "")
             return self.send(200, R.detail_page(job, None, pais=pais),
                              cache="public, max-age=300")
         if path == "/para-ti":
             self.csp = CSP_PARATI_OCR if R.OCR_DIR else CSP_PARATI
+            self.page_view(path, qs, ip)
             return self.send(200, R.parati_page(app.taxo), cache="public, max-age=300")
+        if path in ("/creditos", "/fuentes"):
+            self.page_view(path, qs, ip)
+        if path == "/ir":
+            return self.go_out(qs, con)
+        if path == "/postular":  # fake door: count the interest, nothing about the person
+            job_id = (qs.get("id") or [""])[0]
+            job = Q.get_job(con, job_id) if job_id else None
+            self.count("postular")
+            return self.send(200, R.postular_page(job["id"] if job else ""), cache="no-store",
+                             extra={"X-Robots-Tag": "noindex"})
         if path == "/creditos":
             return self.send(200, R.credits_page(), cache="public, max-age=3600")
         if path == "/fuentes":
@@ -553,6 +637,29 @@ class Handler(BaseHTTPRequestHandler):
             return self.owner(path, con, ip)
         return self.fail(404, "Esta página no existe.", api=path.startswith("/api/"))
 
+    def go_out(self, qs, con):
+        """/ir: count the click, then 302 to a URL rebuilt here (the job's own page from the database, or a
+        portals.py search link). Never redirects to a URL taken from the request."""
+        dest, kind, key = "", "", ""
+        job_id = (qs.get("id") or [""])[0]
+        portal = (qs.get("portal") or [""])[0]
+        if job_id:
+            job = Q.get_job(con, job_id)
+            url = (job or {}).get("url") or ""
+            if url.startswith(("https://", "http://")):
+                dest, kind = url, "clic_oferta"
+        elif portal:
+            q, pais = (qs.get("q") or [""])[0], (qs.get("pais") or [""])[0] or None
+            for name, url in P.links(q, pais) + P.referral_links(q):
+                if name == portal:
+                    dest, kind, key = url, "clic_portal", name
+                    break
+        if not dest:
+            return self.fail(404, "Este enlace no existe.")
+        self.count(kind, key)
+        return self.send(302, "", "text/plain; charset=utf-8", cache="no-store",
+                         extra={"Location": quote(dest, safe=LOCATION_SAFE + "#"), "X-Robots-Tag": "noindex"})
+
     def para_ti(self, body, con):
         """POST /api/para-ti: the profile (ids only) -> the ranked results fragment. The body is parsed, used and
         dropped: never logged (log_request prints the path only; errors log the exception type only), never
@@ -571,6 +678,8 @@ class Handler(BaseHTTPRequestHandler):
         if snap is None or getattr(snap, "match", None) is None:
             return self.send(503, R.match_message("Estamos preparando las ofertas. Prueba en unos segundos."),
                              cache="no-store", extra={**nores, "Retry-After": "10"})
+        if prof.pagina == 1:
+            self.count("parati")   # that a query happened; nothing about the profile
         ok = J.JobIndex._ok_combos(snap, prof.pais)
         total, res = M.rank(snap, snap.match, prof, ok, limit=M.PER_PAGE * M.MAX_PAGES)
         first = (prof.pagina - 1) * M.PER_PAGE
@@ -607,18 +716,23 @@ class Handler(BaseHTTPRequestHandler):
         else:
             return self.send(401, "Se necesita usuario y contraseña.", "text/plain; charset=utf-8",
                              extra={"WWW-Authenticate": 'Basic realm="radar panel", charset="UTF-8"'})
-        s = Q.owner_stats(con)
+        stats, at = app.owner_stats(con)
+        usage = app.usage.report()
         if path == "/api/panel":
-            return self.send_json(200, s, cache="private, no-store")
-        return self.send(200, R.panel_page(s), cache="private, no-store")
+            return self.send_json(200, {**(stats or {}), "usage": usage, "computed_at": at if stats else None,
+                                        "computing": stats is None}, cache="private, no-store")
+        if stats is None:
+            return self.send(200, R.panel_wait_page(usage), cache="private, no-store")
+        return self.send(200, R.panel_page({**stats, "usage": usage, "computed_at": at}), cache="private, no-store")
 
 
-def make_server(db_path, host, port, auth, rate_per_minute=60, index="thread", index_cache=None, skills_dir=None):
+def make_server(db_path, host, port, auth, rate_per_minute=60, index="thread", index_cache=None, skills_dir=None,
+                usage_db=None):
     """index: "thread" (build in the background, refresh every jobindex.REFRESH_SECONDS), "sync" (build once
     now, for tests) or "off" (SQL path only)."""
     if not os.path.exists(db_path):
         raise SystemExit(f"DB not found: {db_path}")
-    app = App(db_path, auth, rate_per_minute, skills_dir)
+    app = App(db_path, auth, rate_per_minute, skills_dir, usage_db)
     app.index.cache_path = index_cache
     if index == "thread":
         app.index.start()
@@ -656,14 +770,22 @@ def main(argv=None):
             raise SystemExit("RADAR_SITE must be an origin like https://jobs.chaskilabs.com")
         R.SITE = site
     srv = make_server(db, host, port, auth, rate, index_cache=os.environ.get("RADAR_INDEX_CACHE") or None,
-                      skills_dir=os.environ.get("RADAR_SKILLS") or None)
+                      skills_dir=os.environ.get("RADAR_SKILLS") or None,
+                      usage_db=os.environ.get("RADAR_USAGE_DB") or None)
+    srv.RequestHandlerClass.app.panel_async = True
     print(f"radar web on http://{host}:{port}  db={db}  panel={'on' if auth.enabled else 'off (404)'}",
           flush=True)
+    def _stop(*_):
+        raise KeyboardInterrupt  # systemd stop: leave serve_forever and flush the usage counts
+
+    import signal
+    signal.signal(signal.SIGTERM, _stop)
     try:
         srv.serve_forever()
     except KeyboardInterrupt:
         pass
     finally:
+        srv.RequestHandlerClass.app.usage.flush()
         srv.server_close()
 
 

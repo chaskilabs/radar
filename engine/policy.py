@@ -123,6 +123,9 @@ EXCLUDED_BOARDS = {
     # TransPerfect publishes the same 803 postings under three Recruitee slugs: keep 'transperfect'.
     ("recruitee", "tgs"): "duplicate of recruitee:transperfect (the same 803 postings, same URLs on transperfect.com)",
     ("recruitee", "transperfect4"): "duplicate of recruitee:transperfect (the same 803 postings, same URLs on transperfect.com)",
+    # Terms forbid reuse, owner decision 2026-12-05: never use, not even link_only.
+    ("jsonld", "empleos.somoscmi.com"): "terms (somoscmi.com/es/terminos-de-uso, read 2026-12-05): no part of the site "
+                                        "may be incorporated in any other website; owner: do not use",
 }
 
 LINK_ONLY_KEEP = {"id", "source", "company_slug", "company_name", "title", "url", "apply_url",

@@ -200,4 +200,7 @@ def remote(ld):
 
 
 def description(ld):
-    return html_to_text(ld.get("description"))
+    d = ld.get("description")
+    if isinstance(d, list):  # microdata with itemprop="description" on several elements (careers.nemak.com)
+        d = " ".join(x for x in d if isinstance(x, str))
+    return html_to_text(d if isinstance(d, str) else None)

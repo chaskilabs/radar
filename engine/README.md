@@ -267,6 +267,8 @@ Niuro (niuro.io), first run 2026-12-04: robots allows `*` except `/cdn-cgi/` (Co
 
 Microdata (SAP SuccessFactors Career Site Builder): if a page has no `JobPosting` in JSON-LD, `sources/microdata.py` reads `itemscope`/`itemtype`/`itemprop` (stdlib HTMLParser) and returns the same dict, so `jsonld_site` works for both. Antamina (mastalento.antamina.com), first run 2026-12-04: robots only forbids `/applybutton/`, `/talentcommunity/`, `/services/`, `/preapply/` and similar; `/sitemap.xml` lists the 6 postings, all 6 in Peru and in Spanish. Added with `--jobs-sitemap https://mastalento.antamina.com/sitemap.xml --job-pattern '^/job/'`.
 
+SuccessFactors location quirks (2026-12-05, from 30+ LATAM CSB sites): a `streetAddress` of the form "Tumbes, PE" (also "Callao, PE, 07001" with a postal code, or a bare "NI") is read as city + ISO-2 country; a code that is also a US state or Canadian province ("Barranquilla, CO", "Neuquen, AR") counts as the country only when the page is in Spanish or Portuguese (`<html lang>`, kept in the raw posting as `lang`). Next to a country, an `addressRegion` of 4 letters or less is dropped (CSB truncates regions: "Bogota, DC, Colombia" was read as Washington DC, "Perth, WA, Australia" as Washington state), and a written-out `addressCountry` ("Colombia") is also passed as a country hint. A page without `itemprop="title"` takes its `og:title`; a repeated `itemprop="description"` is joined.
+
 URLs: `net.Client` sends every URL encoded (`net.safe_url`: path and query in UTF-8 with %, host in IDNA, idempotent if already encoded); robots.txt rules are compared against that encoded path.
 
 ## Robots and skipped sources
@@ -323,7 +325,7 @@ Source and license: ESCO (European Skills, Competences, Qualifications and Occup
 ## Known limits
 
 - The slug guess can hit another company that uses the same slug (Greenhouse `board_name` is stored for review).
-- Workday: the undocumented API may change; the listing is capped at 2000; `posted_at` is only the day. It answers 429 even at 1 request per second: in the 2026-12-02 run, 14 of 18 sites stayed partial (nothing was closed). Without detail there is no description and many postings have no location ("2 Locations"), which is why its `needs_review` is high. An ISO code at the start ("PH, Taguig") is used as the country.
+- Workday: the undocumented API may change; the listing is capped at 2000; `posted_at` is only the day. It answers 429 even at 1 request per second: in the 2026-12-02 run, 14 of 18 sites stayed partial (nothing was closed). Without detail there is no description and many postings have no location ("2 Locations"), which is why its `needs_review` is high. An ISO code at the start ("PH, Taguig") is used as the country. Underscores in a location name are read as spaces ("GCG_Colombia_Bogota", Goddard Catering Group), so the country is found without detail.
 - Personio, Teamtailor and Recruitee by slug guess over YC: 6 boards in 212 companies, and generic slugs (`escape`, `picnic`, `joy`) may be another company. A nonexistent Personio tenant answers robots `Disallow: /` and is stored as `blocked`.
 - JazzHR and JOIN: without detail (due to the `--details` cap) there is no description; eligibility comes only from the location.
 - Free-text salary is only taken if there is a range with a currency symbol, context words and a clear period.

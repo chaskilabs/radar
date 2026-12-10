@@ -5,6 +5,7 @@ Job text is untrusted (it can carry HTML or prompt injection): it is only ever e
 never interpreted. No inline scripts or styles anywhere, so the CSP can stay strict.
 """
 import html
+import time
 import json
 import threading
 from datetime import datetime, timezone
@@ -354,6 +355,40 @@ def _panel_runs(rows):
     return out
 
 
+def _panel_usage(u):
+    """Anonymous usage (usage.py): per day, then the last 7 days' searches, origins and pages."""
+    if not u:
+        return ""
+    days = [(d["day"], num(d["visitantes"]), num(d["vistas"]), num(d["busquedas"]), num(d["parati"]),
+             num(d["clic_oferta"]), num(d["clic_portal"]), num(d.get("postular", 0))) for d in u["days"]]
+    table = (_table(("Día (UTC)", "Visitantes", "Páginas vistas", "Búsquedas", "Para ti", "Clics a ofertas",
+                     "Clics a portales", "Ayúdame a postular"), days) if days else '<p class="muted">Todavía no hay visitas contadas.</p>')
+    return f"""<section><h2>Uso (anónimo)</h2>{table}
+<div class="panel-grid">
+  <section><h2>Búsquedas, 7 días</h2>{_table(("Búsqueda", "Veces"), u["busquedas"])}</section>
+  <section><h2>De dónde llegan, 7 días</h2>{_table(("Origen", "Visitas"), u["origenes"])}</section>
+  <section><h2>Páginas, 7 días</h2>{_table(("Página", "Vistas"), u["paginas"])}</section>
+</div></section>"""
+
+
+def _panel_age(at, now=None):
+    if not at:
+        return ""
+    mins = max(0, int(((now if now is not None else time.time()) - at) // 60))
+    when = "hace menos de un minuto" if mins == 0 else f"hace {mins} min"
+    return f'<p class="muted">Cifras del catálogo calculadas {when}; se recalculan cada 15 minutos al abrir el panel.</p>'
+
+
+def panel_wait_page(usage):
+    """The first panel visit after a restart: catalogue numbers are being computed in the background."""
+    body = f"""<div class="panel">
+<h1 class="panel-h">Ver todo</h1>
+<p>Estamos calculando las cifras del catálogo (tarda unos minutos). Recarga la página en un rato.</p>
+{_panel_usage(usage)}
+</div>"""
+    return atlas_page("Ver todo", body, "")
+
+
 def panel_page(s, now=None):
     fresh_rows = [(src, ago(mx, now), date_full(mx), date_full(mn), n) for src, mx, mn, n in s["crawl_freshness"]]
     rev_jobs = "".join(
@@ -377,6 +412,7 @@ def panel_page(s, now=None):
         qual = '<p class="muted">Sin datos de job_quality (la tabla no existe todavía).</p>'
     body = f"""<div class="panel">
 <h1 class="panel-h">Ver todo</h1>
+{_panel_age(s.get("computed_at"), now)}
 <dl class="totals">
   <div><dt>Visibles</dt><dd>{num(s['open_jobs'])}</dd></div>
   <div><dt>Abiertas (incl. sin ver 72 h)</dt><dd>{num(s['open_all'])}</dd></div>
@@ -384,6 +420,7 @@ def panel_page(s, now=None):
   <div><dt>Empresas con ofertas</dt><dd>{num(s['companies'])}</dd></div>
   <div><dt>Por revisar</dt><dd>{num(s['needs_review_total'])}</dd></div>
 </dl>
+{_panel_usage(s.get("usage"))}
 <section><h2>Últimas ejecuciones del crawl</h2>{runs_html}</section>
 <section><h2>Calidad</h2>{qual}</section>
 <div class="panel-grid">
@@ -425,7 +462,7 @@ def atlas_href(path, params=None):
 
 
 NAV = [("/", "Buscar", "n-buscar"), ("/para-ti", "Para ti", "n-parati"), ("/empresas", "Empresas", "n-empresas"),
-       ("/fuentes", "Cómo funciona", "n-fuentes"), ("/creditos", "Créditos", "n-creditos")]
+       ("/fuentes", "Preguntas", "n-fuentes"), ("/creditos", "Créditos", "n-creditos")]
 
 
 def atlas_page(title, body, active, preload="", head="", foot_extra=""):
@@ -466,10 +503,8 @@ def atlas_page(title, body, active, preload="", head="", foot_extra=""):
 {body}
 </main>
 <footer class="foot">
-  <p>Datos tomados de las páginas públicas de empleo de cada empresa. Siempre enlazamos la oferta original.
-  <a href="{e(atlas_href("/fuentes"))}">Cómo funciona</a>.
-  ¿Ves un error? Escríbenos a <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
-  <p>Las pinturas son de dominio público, cortesía de sus museos. <a href="{e(atlas_href("/creditos"))}">Ver créditos</a>.</p>
+  <p>Ofertas tomadas de la página de empleo de cada empresa.
+  <a href="{e(atlas_href("/fuentes"))}">Preguntas frecuentes</a> · <a href="mailto:{CONTACT}">{CONTACT}</a></p>
   {foot_extra}
   {atlas_auto_link()}
 </footer>
@@ -707,16 +742,18 @@ def atlas_portals(f):
     if not found:
         return ""
     refs = P.referral_links(f.get("q"))
-    items = "".join(f'<li><a href="{e(u)}" target="_blank" rel="nofollow noopener noreferrer">{e(name)}</a></li>'
+    def out(name):  # through /ir (counts the click, rebuilds the same URL server side)
+        return href("/ir", {"portal": name, "q": f.get("q") or "", **({"pais": f["pais"]} if f.get("pais") else {})})
+    items = "".join(f'<li><a href="{e(out(name))}" target="_blank" rel="nofollow noopener noreferrer">{e(name)}</a></li>'
                     for name, u in found)
-    items += "".join(f'<li><a href="{e(u)}" target="_blank" rel="sponsored nofollow noopener noreferrer">{e(name)}</a>'
+    items += "".join(f'<li><a href="{e(out(name))}" target="_blank" rel="sponsored nofollow noopener noreferrer">{e(name)}</a>'
                      f' <span class="portals-ref">(enlace de referido)</span></li>' for name, u in refs)
-    ref_note = (" El enlace de " + ", ".join(e(n) for n, _ in refs) + " es de referido: si te contratan, radar puede "
-                "recibir una comisión. Para ti no cambia nada y no altera el orden de los resultados.") if refs else ""
+    ref_note = (" Con el de referido, radar puede recibir una comisión "
+                f'(<a href="{e(atlas_href("/fuentes"))}#referidos">más</a>).') if refs else ""
     return f"""<aside class="portals" aria-label="Otros portales">
     <p class="portals-h">Busca «{e(" ".join(f["q"].split())[:P.MAX_Q])}» también en otros portales</p>
     <ul class="portals-l">{items}</ul>
-    <p class="portals-n">Se abren en una pestaña nueva. No son parte de radar: el enlace solo abre su búsqueda.{ref_note}</p>
+    <p class="portals-n">Se abren en otra pestaña.{ref_note}</p>
   </aside>"""
 
 
@@ -841,9 +878,11 @@ def atlas_detail_page(j, now=None, pais=""):
                         '<p class="muted small">Extracto de la oferta. El texto completo está en la página de la empresa.</p></section>')
     link = ""
     if j.get("url"):
-        link = (f'<p class="cta-row"><a class="cta" href="{e(j["url"])}" rel="noopener nofollow noreferrer" '
+        link = (f'<p class="cta-row"><a class="cta" href="{e(href("/ir", {"id": j["id"]}))}" rel="noopener nofollow noreferrer" '
                 f'target="_blank">Ver oferta original{ARROW}</a> <span class="muted small">Se abre en el sitio de '
-                f'{e(co or "la empresa")}</span></p>')
+                f'{e(co or "la empresa")}</span></p>'
+                f'<p class="apply-soon"><a href="{e(href("/postular", {"id": j["id"]}))}" rel="nofollow">'
+                'Ayúdame a postular (pronto)</a></p>')
     closed = "" if j.get("is_open", 1) else '<p class="note">Esta oferta ya no aparece en el sitio de la empresa.</p>'
     fresh = j.get("posted_at") or j.get("first_seen")
     back = atlas_href("/", {"pais": pais} if pais else None)
@@ -871,31 +910,51 @@ def atlas_detail_page(j, now=None, pais=""):
 
 
 def atlas_sources_page():
+    cred = e(atlas_href("/creditos"))
     body = f"""{atlas_band("heade-marshes")}
-<article class="prose">
-<h1>De dónde salen las ofertas</h1>
-<p>Cada oferta viene de la página de empleo pública de la propia empresa, publicada en su sistema de
-reclutamiento. No copiamos bolsas de trabajo de terceros.</p>
-<h2>Quién puede postular</h2>
-<p>Leemos la ubicación y el texto de cada oferta y anotamos desde qué países o regiones se puede postular.
-Junto a cada resultado mostramos la frase exacta de la oferta que lo justifica, para que puedas comprobarlo
-sin abrirla. Cuando la oferta es ambigua la marcamos como <em>por revisar</em>.</p>
-<p>Si filtras por país, ves las ofertas abiertas a todo el mundo, las que nombran tu país y las que nombran
-una región que lo incluye (por ejemplo Latinoamérica).</p>
-<h2>Frescura</h2>
-<p>Revisamos cada empresa varias veces al día. Mostramos cuándo la empresa publicó la oferta y cuándo la vimos
-por primera vez. Si una oferta desaparece de la página de la empresa, sale de los resultados.</p>
-<h2>Siempre la oferta original</h2>
-<p>Solo mostramos un extracto corto. Para leer la oferta completa y postular, usa el enlace
+<article class="prose faq">
+<h1>Preguntas frecuentes</h1>
+<h2 id="origen">¿De dónde salen las ofertas?</h2>
+<p>De la página de empleo pública de cada empresa, publicada en su sistema de reclutamiento. No copiamos bolsas
+de trabajo de terceros. Solo mostramos un extracto corto: para leer la oferta completa y postular, usa
 <em>Ver oferta original</em>, que lleva al sitio de la empresa.</p>
-<h2>Las pinturas</h2>
-<p>Cada país o región tiene una pintura de paisaje de dominio público. La lista completa, con su museo y
-su ficha, está en <a href="{e(atlas_href("/creditos"))}">Créditos</a>.</p>
-<h2>Errores y retiros</h2>
-<p>Si algo está mal, o eres una empresa y quieres que retiremos tus ofertas, escríbenos a
-<a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
+<h2 id="quien">¿Cómo sé si puedo postular desde mi país?</h2>
+<p>Leemos la ubicación y el texto de cada oferta y anotamos desde qué países o regiones se puede postular, con la
+frase exacta de la oferta que lo justifica. Si es ambigua la marcamos como <em>por revisar</em>. Al filtrar por
+país ves las ofertas abiertas a todo el mundo, las que nombran tu país y las que nombran una región que lo incluye
+(por ejemplo Latinoamérica).</p>
+<h2 id="frescura">¿Qué tan actualizadas están?</h2>
+<p>Revisamos cada empresa varias veces al día. Mostramos cuándo la empresa publicó la oferta y cuándo la vimos por
+primera vez. Si una oferta desaparece de la página de la empresa, sale de los resultados.</p>
+<h2 id="encaje">¿Cómo funciona Ofertas para ti?</h2>
+<p>Lees tu CV en tu navegador, confirmas tus habilidades, cargos, áreas, nivel e idiomas, y comparamos eso con cada
+oferta. Las habilidades poco comunes pesan más que las muy comunes. Mostramos hasta 100 ofertas, de mayor a menor
+encaje, con el porqué de cada una. Es una guía: lee siempre la oferta.</p>
+<p>Está en beta: la seguimos midiendo y afinando.</p>
+<h2 id="formatos">¿Qué formatos de CV acepta?</h2>
+<p>PDF, Word (DOCX o DOC), ODT, RTF, TXT y Pages, hasta 10 MB. También una foto o un escaneo del CV (JPG, PNG
+o WEBP): el texto se reconoce en tu navegador. Si algo falla, puedes pegar el texto del CV.</p>
+<h2 id="privacidad">¿Qué pasa con mi CV?</h2>
+<p>Tu CV no sale de tu computadora: se lee en tu navegador. Al servidor solo llega una lista anónima de
+habilidades para buscar ofertas, y no la guardamos.</p>
+<p>Para saber qué mejorar contamos visitas, búsquedas y clics de forma anónima: sin cookies, sin guardar tu IP y
+sin nada de tu perfil.</p>
+<p>Si marcas <em>Recordar mi perfil</em>, el perfil (sin el CV) queda guardado en este navegador por 30 días.
+En una computadora compartida, desmárcalo o usa <em>Borrar mi perfil</em>.</p>
+<h2 id="habilidades">¿De dónde sale la lista de habilidades?</h2>
+<p>{e(ESCO_NOTE)} Usamos una selección de sus etiquetas, combinada con términos escritos a mano. Detalles y
+licencia en <a href="{cred}#habilidades">Créditos</a>.</p>
+<h2 id="pinturas">¿Y las pinturas?</h2>
+<p>Cada país o región tiene una pintura de paisaje de dominio público, cortesía de su museo. La lista completa
+está en <a href="{cred}">Créditos</a>.</p>
+<h2 id="referidos">¿Ganan algo con los enlaces a otros portales?</h2>
+<p>Con la mayoría no. Los enlaces marcados como <em>enlace de referido</em> pueden darnos una comisión si
+postulas por ahí; no cambian el orden de los resultados.</p>
+<h2 id="errores">Encontré un error o soy una empresa</h2>
+<p>Escríbenos a <a href="mailto:{CONTACT}">{CONTACT}</a>. Si eres una empresa y quieres que retiremos tus
+ofertas, también.</p>
 </article>"""
-    return atlas_page("Fuentes y método", body, "/fuentes")
+    return atlas_page("Preguntas frecuentes", body, "/fuentes")
 
 
 def atlas_credits_page():
@@ -944,6 +1003,17 @@ todas con licencia SIL Open Font License 1.1, servidas desde este mismo sitio.</
 </section>
 </article>"""
     return atlas_page("Créditos: pinturas y tipografías", body, "/creditos")
+
+
+def postular_page(job_id):
+    """Fake door for an 'apply help' feature: /postular only counts the click (usage kind "postular")."""
+    back = href("/oferta", {"id": job_id}) if job_id else atlas_href("/")
+    body = ('<div class="empty empty-page"><h1>Estamos preparando esto</h1>'
+            '<p>Queremos ayudarte a postular más rápido: una carta de presentación adaptada a cada oferta y una '
+            'lista de tus postulaciones, todo dentro de tu navegador, sin guardar tus datos.</p>'
+            '<p>Todavía no está listo. Gracias por tocar el botón: así sabemos que te serviría.</p>'
+            f'<p><a href="{e(back)}">Volver a la oferta</a></p></div>')
+    return atlas_page("Ayuda para postular", body, "")
 
 
 def atlas_error_page(code, msg):
@@ -1209,7 +1279,7 @@ def sitemap_xml(countries, lastmod=None):
 
 
 def robots_txt():
-    return ("User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /panel\nDisallow: /modo\n"
+    return ("User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /panel\nDisallow: /modo\nDisallow: /ir\nDisallow: /postular\n"
             f"\nSitemap: {SITE}/sitemap.xml\n")
 
 
@@ -1238,8 +1308,7 @@ def parati_page(taxo=None):
     off = "" if taxo is not None and SKILLMATCH_JS and PARATI_JS and MATCH_JSON and CVREAD_JS else " data-off=\"1\""
     ocr = f' data-ocr="{e(OCR_DIR)}"' if OCR_DIR else ""
     accept = CV_ACCEPT + (CV_ACCEPT_IMG if OCR_DIR else "")
-    kinds = ("PDF, Word (DOCX o DOC), ODT, RTF, TXT, Pages o una foto del CV (JPG, PNG o WEBP)" if OCR_DIR
-             else "PDF, Word (DOCX o DOC), ODT, RTF, TXT o Pages")
+    kinds = "PDF, Word o una foto del CV" if OCR_DIR else "PDF o Word"
     hero = f"""<section class="hero hero-short tone-{tone}" aria-label="Ofertas para ti">
 <div class="plate art-{e(key)}">
   {A.blur_picture(key, e)}
@@ -1247,8 +1316,7 @@ def parati_page(taxo=None):
   <div class="finder pt-finder">
     <div class="copy">
       <h1 class="picker pt-h">Ofertas para ti <span class="pt-beta">beta</span></h1>
-      <p class="lede">Suelta tu CV y te mostramos las ofertas abiertas que encajan contigo, con el porqué de cada una.
-      Es una versión beta: la seguimos midiendo y afinando.</p>
+      <p class="lede">Suelta tu CV y te mostramos las ofertas que encajan contigo.</p>
     </div>
     <div class="card pt-card">
       <noscript><p class="pt-nojs">Esta página necesita JavaScript para leer tu CV en tu navegador.
@@ -1262,7 +1330,7 @@ def parati_page(taxo=None):
         <p class="pt-saved" id="pt-saved" hidden>Recuperamos tu perfil guardado en este navegador.
           <button type="button" class="pt-saved-clear" id="pt-saved-clear">Borrar</button></p>
         <label class="pt-remember"><input type="checkbox" id="pt-remember" checked>
-          Recordar mi perfil en este navegador por 30 días. Desmárcalo en una computadora compartida.</label>
+          Recordar mi perfil (30 días)</label>
         <p class="pt-msg" id="pt-msg" role="status" aria-live="polite"></p>
         <details class="pt-paste">
           <summary>Pegar el texto del CV</summary>
@@ -1317,15 +1385,13 @@ def parati_page(taxo=None):
     </div>
     <fieldset class="pt-langs" id="pt-langs"><legend>Idiomas en los que puedes trabajar</legend>{langs}</fieldset>
   </div>
-  <p class="pt-actions"><button type="button" class="pt-clear" id="pt-clear">Borrar mi perfil</button>
-  <span>Tu perfil (sin el CV) se guarda solo en este navegador.</span></p>
+  <p class="pt-actions"><button type="button" class="pt-clear" id="pt-clear">Borrar mi perfil</button></p>
 </section>
 <p class="sr-only" id="anuncio" role="status" aria-live="polite"></p>
 <section class="cat pt-cat" id="pt-results" aria-label="Ofertas para ti" hidden></section>
 </div>"""
     pre = A.hero_preload(key, e, ATLAS_SIZES_WIDE, ATLAS_SIZES_TALL)
-    foot = (f'<p>{e(ESCO_NOTE)} <a href="{e(atlas_href("/creditos"))}#habilidades">Licencia CC BY 4.0</a>.</p>')
-    return atlas_page(PARATI_TITLE, body, "/para-ti", preload=pre, foot_extra=foot,
+    return atlas_page(PARATI_TITLE, body, "/para-ti", preload=pre,
                       head='<meta name="description" content="Sube tu CV y mira las ofertas abiertas que encajan '
                            'contigo, con el porqué de cada una. Tu CV se lee en tu navegador y no sale de tu computadora.">')
 
@@ -1462,9 +1528,7 @@ def match_partial(prof, total, shown, page, jobs, taxo, now=None):
   {hint}
   {listing}
   {nav}
-  <p class="co-note">Mostramos hasta 100 ofertas. El encaje compara las habilidades que confirmaste con las que pide
-  cada oferta (las más raras pesan más), tu cargo, tus áreas, tu nivel y tus idiomas. Es una guía: lee siempre la oferta.
-  <a href="{e(atlas_href("/creditos"))}#habilidades">{e(ESCO_NOTE)}</a></p>
+  <p class="co-note"><a href="{e(atlas_href("/fuentes"))}#encaje">Cómo calculamos el encaje</a></p>
 </section>"""
     return f"""<!doctype html>
 <html lang="es">

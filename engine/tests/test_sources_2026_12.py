@@ -223,6 +223,64 @@ class HiringRoom(unittest.TestCase):
         self.assertEqual(hiringroom.probe("x", c)[0], 404)
 
 
+class HiringRoomPortal(unittest.TestCase):
+    """New template: /jobs redirects to /portal; /portal/jobs?page=n carries a JSON-LD ItemList."""
+    BASE = "https://axionlog.hiringroom.com"
+    NOW = "2026-12-05T12:00:00Z"
+
+    def routes(self):
+        return {self.BASE + "/jobs": (200, "<html><title>Axionlog | Portal externo</title></html>"),
+                self.BASE + "/portal/jobs?page=1": (200, raw("hiringroom_portal_p1.html")),
+                self.BASE + "/portal/jobs?page=2": (200, raw("hiringroom_portal_p2.html"))}
+
+    def test_fetch_pages(self):
+        c = FakeClient(self.routes())
+        jobs = hiringroom._fetch_portal("axionlog", c, now=self.NOW)
+        # 12 listed, the OTR DRIVER posting has validThrough 2025-08-30: dropped
+        self.assertEqual(len(jobs), 11)
+        self.assertTrue(jobs.complete)
+        self.assertNotIn("OTR DRIVER", [x["title"] for x in jobs])
+        self.assertNotIn(("GET", self.BASE + "/portal/jobs?page=3"), c.calls)
+        by_id = {x["id"]: x for x in jobs}
+        mx = by_id["6ada3ee4247d830262b22320"]
+        self.assertEqual(mx["title"], "Supervisor de almacén")
+        self.assertEqual(mx["company"], "Axionlog")
+        j = hiringroom.normalize(mx, "axionlog")
+        self.assertEqual(j["distribution"], "link_only")
+        self.assertEqual(j["description_text"], "")
+        self.assertEqual(j["eligibility_countries"], ["MX"])
+        self.assertEqual(j["posted_precision"], "approx")
+        self.assertTrue(j["posted_at"].startswith("2026-10-22"))
+        self.assertEqual(j["url"], self.BASE + "/jobs/get_vacancy/6ada3ee4247d830262b22320")
+        pe = hiringroom.normalize(by_id["64cd47dfddaa31581f15ff2c"], "axionlog")
+        self.assertEqual(pe["eligibility_countries"], ["PE"])
+
+    def test_fetch_falls_back_to_portal(self):
+        jobs = hiringroom.fetch("axionlog", FakeClient(self.routes()))
+        self.assertGreaterEqual(len(jobs), 11)
+
+    def test_missing_page_is_partial(self):
+        r = self.routes()
+        del r[self.BASE + "/portal/jobs?page=2"]
+        jobs = hiringroom._fetch_portal("axionlog", FakeClient(r), now=self.NOW)
+        self.assertEqual(len(jobs), 9)
+        self.assertFalse(jobs.complete)
+
+    def test_probe(self):
+        self.assertEqual(hiringroom.probe("axionlog", FakeClient(self.routes())), (200, "Axionlog"))
+        # neither template: not a board
+        c = FakeClient({"https://x.hiringroom.com/jobs": (200, "<html>landing</html>"),
+                        "https://x.hiringroom.com/portal/jobs?page=1": (200, "<html>no list</html>")})
+        self.assertEqual(hiringroom.probe("x", c)[0], 404)
+
+    def test_empty_board_is_complete(self):
+        page = ('<script type="application/ld+json">{"@type":"ItemList","numberOfItems":0,'
+                '"itemListElement":[]}</script>')
+        c = FakeClient({self.BASE + "/portal/jobs?page=1": (200, page)})
+        jobs = hiringroom._fetch_portal("axionlog", c)
+        self.assertEqual((len(jobs), jobs.complete), (0, True))
+
+
 class WorkableFeedGzipSniff(unittest.TestCase):
     def test_gzip_without_header_is_decompressed(self):
         import gzip

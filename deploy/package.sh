@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the upload bundle on the build machine:  bash radar/deploy/package.sh [--with-db]
+# Build the upload bundle on Leo's machine:  bash radar/deploy/package.sh [--with-db]
 # Output: radar/dist/radar-bundle.tgz with engine/, web/, deploy/. With --with-db it also holds a
 # consistent snapshot of jobs.db (SQLite backup API, safe while a crawl is writing); without it the
 # database travels separately (python engine/db.py slim, then scp; see DEPLOY.md). No secrets.
