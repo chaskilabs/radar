@@ -26,6 +26,10 @@ deploy/   systemd units (web, crawl every 15 min, daily backup) and packaging
 
 See [engine/README.md](engine/README.md) for sources, crawl rules and the data model.
 
+## Source scout agent
+
+`.claude/agents/source-scout.md` is a Claude Code subagent that finds new job sources (company career sites and ATS boards, LATAM focus). For each candidate it checks `robots.txt` and the terms of service, confirms real open jobs and structured data, runs one bounded local test crawl, and writes a ranked, evidence-backed report. It never deploys and never touches production. Candidates that fail the checks are listed with the reason so nobody re-checks them.
+
 ## Tests
 
 ```
