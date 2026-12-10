@@ -1,5 +1,5 @@
 [Unit]
-Description=radar daily DB snapshot (keeps 7, gzip)
+Description=radar daily DB snapshot (keeps 4, gzip)
 
 [Service]
 Type=oneshot

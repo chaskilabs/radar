@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Daily consistent snapshot of /var/lib/radar/jobs.db (SQLite online backup API, safe while the
-# crawl writes), gzip -1, keep the newest 7. Runs as user radar from radar-backup.service.
+# crawl writes), gzip -1, keep the newest 4 (7 did not fit the 19 GB disk). Runs as user radar from radar-backup.service.
 #
 # The snapshot is first written uncompressed (about the size of the database) and then gzipped, so the
 # disk needs roughly 1.35 x the database size free. A full disk takes the website down too (2026-12-10:
@@ -11,7 +11,7 @@
 set -euo pipefail
 DB="${DB:-/var/lib/radar/jobs.db}"
 DIR="${DIR:-/var/lib/radar/backups}"
-KEEP="${KEEP:-7}"
+KEEP="${KEEP:-4}"
 mkdir -p "$DIR"
 
 rm -f "$DIR"/.jobs-*.db "$DIR"/.jobs-*.db-shm "$DIR"/.jobs-*.db-wal "$DIR"/.jobs-*.db-journal "$DIR"/*.part
